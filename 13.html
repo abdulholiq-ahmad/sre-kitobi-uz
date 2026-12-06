@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13-bob. Favqulodda vaziyatlarga javob berish — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li class="current"><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">III qism · Amaliyotlar</div>
+<h1><span class="chnum">13-bob</span>Favqulodda vaziyatlarga javob berish</h1>
+<div class="orig-title">Emergency Response · ~16 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h2"><a href="#what-to-do-when-systems-break">Tizimlar buzilganda nima qilish kerak</a></li><li class="h2"><a href="#test-induced-emergency">Sinov keltirib chiqargan favqulodda vaziyat</a></li><li class="h2"><a href="#details">Tafsilotlar</a></li><li class="h2"><a href="#response">Javob</a></li><li class="h2"><a href="#findings">Xulosalar</a></li><li class="h3"><a href="#what-went-well">Nima yaxshi ketdi</a></li><li class="h3"><a href="#what-we-learned">Nimalarni o&#x27;rgandik</a></li><li class="h2"><a href="#change-induced-emergency">Konfiguratsiya o&#x27;zgarishi keltirib chiqargan favqulodda vaziyat</a></li><li class="h2"><a href="#details">Tafsilotlar</a></li><li class="h2"><a href="#response">Javob</a></li><li class="h2"><a href="#findings-1">Xulosalar</a></li><li class="h3"><a href="#what-went-well-1">Nima yaxshi ketdi</a></li><li class="h3"><a href="#what-we-learned-2">Nimalarni o&#x27;rgandik</a></li><li class="h2"><a href="#process-induced-emergency">Jarayon keltirib chiqargan favqulodda vaziyat</a></li><li class="h2"><a href="#details-2">Tafsilotlar</a></li><li class="h2"><a href="#response-2">Javob</a></li><li class="h2"><a href="#findings-3">Xulosalar</a></li><li class="h3"><a href="#what-went-well-3">Nima yaxshi ketdi</a></li><li class="h3"><a href="#what-we-learned-3">Nimalarni o&#x27;rgandik</a></li><li class="h2"><a href="#all-problems-have-solutions-2">Barcha muammolarning yechimi bor</a></li><li class="h2"><a href="#learn-from-the-past-dont-repeat-it">O&#x27;tmishdan saboq oling. Uni takrorlamang.</a></li><li class="h2"><a href="#keep-a-history-of-outages">Uzilishlar tarixini yuritish</a></li><li class="h2"><a href="#ask-the-big-even-improbable-questions-what-if">Katta, hatto ehtimolsiz savollar bering: Nima bo&#x27;lsa…?</a></li><li class="h2"><a href="#encourage-proactive-testing">Proaktiv sinovlarni rag&#x27;batlantiring</a></li><li class="h2"><a href="#conclusion">Xulosa</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Corey Adam Baye<br/>Muharrir: Diane Bates</p>
+<p>Narsalar buziladi; hayot shunday.</p>
+<p>Xavf qanchalik katta yoki tashkilot qanchalik yirik bo'lishidan qat'i nazar, tashkilotning uzoq muddatli sog'lig'i uchun hayotiy ahamiyatga ega va shu bilan uni boshqalardan ajratib turadigan bitta xususiyat — bu unda ishtirok etayotgan odamlarning favqulodda vaziyatga qanday munosabat bildirishi. Ko'pchilikimiz favqulodda vaziyatda tabiiy ravishda yaxshi javob bera olmaymiz. To'g'ri javob berish tayyorgarlik va muntazam, mazmunli, amaliy mashg'ulotlarni talab qiladi. Puxta o'quv va sinov jarayonlarini o'rnatish va ularni saqlab turish xodimlarning sinchkov e'tiboridan tashqari, kengash va rahbariyatning qo'llab-quvvatlashini ham talab qiladi. Bu elementlarning barchasi shunday muhit yaratish uchun zarurki, unda jamoalar pul, vaqt, kuch va ehtimol ishlash vaqtini (uptime) ham sarflashi mumkin — tizimlar, jarayonlar va odamlar favqulodda vaziyatda samarali javob berishi uchun.</p>
+<p>Eslatib o'tamiz, postmortem madaniyati haqidagi bobda postmortemlarni qanday yozish kerakligi batafsil muhokama qilinadi, shunda favqulodda javobni talab qiladigan hodisalar ham o'rganish imkoniyatiga aylanadi (<a href="15.html">Postmortem madaniyati: xatolardan o'rganish</a> bobiga qarang). Ushbu bob bunday hodisalarning yanada aniq misollarini beradi.</p>
+<h2 id="what-to-do-when-systems-break">Tizimlar buzilganda nima qilish kerak</h2>
+<p>Avvalo, vahimaga tushmang! Siz yolg'iz emassiz va osmon ustimizga qulab tushgani yo'q. Siz professionalsiz va bunday vaziyatlarni hal qilishga o'rgatilgansiz. Odatda hech kim jismoniy xavf ostida emas — faqat o'sha bechora elektronlar xavf ostida. Eng yomon holatda ham internetning yarmi ishlamay qolgan bo'lishi mumkin. Shuning uchun chuqur nafas oling… va ishni davom ettiring.</p>
+<p>Agar o'zingizni ortiqcha yuklangandek his qilsangiz, ko'proq odamni jalb qiling. Ba'zan butun kompaniyani pager orqali chaqirish ham zarur bo'lishi mumkin. Agar kompaniyangizda hodisaga javob berish jarayoni bo'lsa (<a href="14.html">Hodisalarni boshqarish</a> bobiga qarang), uning bilan tanish bo'lishingiz va shu jarayonga amal qilishingiz kerak.</p>
+<h2 id="test-induced-emergency">Sinov keltirib chiqargan favqulodda vaziyat</h2>
+<p>Google dezastrlar va favqulodda vaziyatlarni sinashga proaktiv yondashuvni qabul qilgan (<a href="https://sre.google/sre-book/bibliography/#Kri12" rel="noopener" target="_blank">[Kri12]</a> ga qarang). SRE muhandislari o'z tizimlarimizni buzamiz, ular qanday ishdan chiqishini kuzatamiz va ishonchlilikni oshirish hamda nosozliklarning takrorlanishini oldini olish uchun o'zgartirishlar kiritamiz. Ko'pincha bu nazorat ostidagi nosozliklar rejalashtirilganidek o'tadi va nishon tizim hamda unga bog'liq tizimlar taxminan kutilgan tarzda ishlaydi. Biz ba'zi zaif joylarni yoki yashirin bog'liqliklarni aniqlaymiz va topilgan kamchiliklarni tuzatish bo'yicha keyingi harakatlarni hujjatlashtiramiz. Biroq ba'zan bizning taxminlarimiz va haqiqiy natijalar bir-biridan juda uzoq bo'ladi.</p>
+<p>Mana, kutilmagan bir qancha bog'liqliklarni fosh qilgan sinovga bir misol.</p>
+<h2 id="details">Tafsilotlar</h2>
+<p>Biz katta taqsimlangan MySQL ma'lumotlar bazalarimizdan biri ichidagi sinov bazasidagi yashirin bog'liqliklarni aniqlamoqchi edik. Reja yuzta ma'lumotlar bazasidan faqat bittasiga bo'lgan barcha kirishni bloklash edi. Hech kim keyin yuzaga keladigan natijalarni oldindan ko'ra olmadi.</p>
+<h2 id="response">Javob</h2>
+<p>Sinov boshlanganidan bir necha daqiqa o'tib, ko'plab bog'liq xizmatlar ham tashqi, ham ichki foydalanuvchilar asosiy tizimlarga kira olmayotgani haqida xabar berdi. Ba'zi tizimlar vaqti-vaqti bilan yoki faqat qisman ochiq edi.</p>
+<p>Sinov sabab bo'lgan deb taxmin qilib, SRE mashqni darhol to'xtatdi. Biz ruxsatlar o'zgarishini orqaga qaytarishga urindik, ammo muvaffaqiyatsiz bo'ldi. Vahimaga tushish o'rniga, biz darhol to'g'ri kirishni qanday tiklash mumkinligini o'yladik. Oldin sinovdan o'tgan yondashuvdan foydalanib, replikalar va failoverlarga ruxsatlarni tikladik. Parallel ravishda biz ma'lumotlar bazasi ilova qatlamidagi kutubxonaning nuqsonini tuzatish uchun asosiy dasturchilar bilan bog'landik.</p>
+<p>Dastlabki qaror qabul qilinganidan bir soat o'tib, barcha kirish to'liq tiklandi va barcha xizmatlar yana ulana oldi. Bu sinovning keng ko'lamli ta'siri kutubxonalarga tezkor va puxta tuzatish kiritishga hamda bunday jiddiy nuqsonning takrorlanmasligi uchun davriy qayta sinovlar rejasini tuzishga turtki bo'ldi.</p>
+<h2 id="findings">Xulosalar</h2>
+<h3 id="what-went-well">Nima yaxshi ketdi</h3>
+<p>Hodisadan zarar ko'rgan bog'liq xizmatlar muammolarni darhol kompaniya ichida eskalatsiya qilishdi. Biz to'g'ri taxmin qildikki, nazorat ostidagi tajribamiz nazoratdan chiqib ketgan va testni darhol to'xtatdik.</p>
+<p>Birinchi xabardan keyin bir soat ichida ruxsatlarni to'liq tiklay oldik, shundan so'ng tizimlar to'g'ri ishlay boshladi. Ba'zi jamoalar boshqacha yondashdi va tizimlarini sinov bazasidan qochish uchun qayta sozladi. Bu parallel harakatlar xizmatni imkon qadar tezroq tiklashga yordam berdi.</p>
+<p>Shunga o'xshash uzilishning oldini olish uchun keyingi harakat bandlari tez va puxta hal qilindi, shuningdek, o'xshash kamchiliklar takrorlanmasligi uchun davriy sinovlar joriy etildi.</p>
+<h3 id="what-we-learned">Nimalarni o'rgandik</h3>
+<p>Bu sinov puxta ko'rib chiqilgan va ko'lami yaxshi o'ylangan deb hisoblangan bo'lsa-da, haqiqat shuni ko'rsatdiki, bog'liq tizimlar o'rtasidagi ushbu o'ziga xos o'zaro ta'sirni yetarlicha tushunmagan ekanmiz.</p>
+<p>Biz hodisaga javob berish jarayoniga amal qilmadik. U bir necha hafta oldin joriy etilgan edi va yetarlicha tarqatilmagan edi. Bu jarayon barcha xizmatlar va mijozlar uzilish haqida xabardor bo'lishini ta'minlagan bo'lardi. Kelgusida shunga o'xshash vaziyatlarning oldini olish uchun SRE hodisaga javob berish vositalari va jarayonlarini doimiy ravishda takomillashtiradi va sinovdan o'tkazadi hamda hodisalarni boshqarish tartiblaridagi yangilanishlar barcha tegishli tomonlarga aniq yetkazilishini ta'minlaydi.</p>
+<p>Rollback tartiblarimizni test muhitida sinab ko'rmaganimiz uchun bu tartiblar nuqsonli edi va uzilish muddatini uzaytirdi. Endi biz bunday keng ko'lamli sinovlardan oldin rollback tartiblarini puxta sinovdan o'tkazishni talab qilamiz.</p>
+<h2 id="change-induced-emergency">Konfiguratsiya o'zgarishi keltirib chiqargan favqulodda vaziyat</h2>
+<p>Tasavvur qilishingiz mumkinki, Google'da juda ko'p konfiguratsiya bor — murakkab konfiguratsiya — va biz bu konfiguratsiyaga doimiy ravishda o'zgarishlar kiritamiz. Tizimlarni to'g'ridan-to'g'ri buzmaslik uchun biz konfiguratsiya o'zgarishlarida ko'plab sinovlar o'tkazamiz, ular kutilmagan va istalmagan xatti-harakatlarga olib kelmasligiga ishonch hosil qilish uchun. Biroq Google infratuzilmasining miqyosi va murakkabligi har bir bog'liqlik yoki o'zaro ta'sirni oldindan ko'rishni imkonsiz qiladi; ba'zan konfiguratsiya o'zgarishlari rejadagidek ketmaydi.</p>
+<p>Quyida shunday bir misol keltirilgan.</p>
+<h2 id="details">Tafsilotlar</h2>
+<p>Xizmatlarimizni suiiste'moldan himoya qilishga yordam beradigan infratuzilmaga konfiguratsiya o'zgarishi juma kuni global miqyosda joriy etildi. Bu infratuzilma deyarli barcha tashqi tizimlarimiz bilan o'zaro ta'sir qiladi va o'zgarish ushbu tizimlarda crash-loop nuqsonini keltirib chiqardi, bu esa butun serverlar parkini deyarli bir vaqtda crash-loop holatiga tushirib qo'ydi. Google'ning ichki infratuzilmasi ham o'z xizmatlarimizga bog'liq bo'lgani uchun, ko'plab ichki ilovalar ham birdan ishlamay qoldi.</p>
+<h2 id="response">Javob</h2>
+<p>Bir necha soniya ichida monitoring alertlari ishga tushib, ba'zi saytlar ishlamayotganini ko'rsata boshladi. Ba'zi on-call muhandislar bir vaqtning o'zida kompaniya tarmog'ida nosozlik yuz berdi deb o'ylab, xavfsiz xonalarga (panic rooms) ko'chib o'tdilar, u yerda ishlab chiqarish muhitiga zaxira kirish imkoniyati bor edi. Ularga kompaniya kirishida qiynalayotgan boshqa muhandislar ham qo'shildi.</p>
+<p>Birinchi konfiguratsiya joriy etilganidan besh daqiqa o'tib, uni joriy etgan muhandis kompaniya miqyosidagi uzilishdan xabardor bo'lgan, ammo kengroq uzilishdan hali bexabar holda, birinchi o'zgarishni orqaga qaytarish uchun yana bir konfiguratsiya o'zgarishini joriy etdi. Shu paytda xizmatlar tiklana boshladi.</p>
+<p>Birinchi joriy etishdan 10 daqiqa o'tib, on-call muhandislar hodisa e'lon qilishdi va hodisaga javob berishning ichki tartiblariga amal qila boshladilar. Ular vaziyat haqida kompaniyaning qolgan qismiga xabar bera boshladilar. Joriy etgan muhandis on-call muhandislarga uzilish, ehtimol, joriy etilgan o'zgarishdan kelib chiqqanini aytdi va keyinroq o'zgarish <span>orqaga qaytarildi</span>. Shunga qaramay, ba'zi xizmatlar boshlang'ich hodisa tufayli yuzaga kelgan bog'liq bo'lmagan nuqsonlar yoki noto'g'ri konfiguratsiyalarni boshdan kechirdi va bir soatgacha to'liq tiklanmadi.</p>
+<h2 id="findings-1">Xulosalar</h2>
+<h3 id="what-went-well-1">Nima yaxshi ketdi</h3>
+<p>Bu hodisa Google'ning ko'plab ichki tizimlarida uzoq muddatli uzilishga olib kelmasligiga bir necha omil sabab bo'ldi.</p>
+<p>Birinchidan, monitoring muammoni deyarli darhol aniqladi va bizni ogohlantirdi. Shu bilan birga, bu holatda monitoringimiz ideal emasligini ta'kidlash kerak: alertlar qayta-qayta va uzluksiz ishga tushib, on-call muhandislarni charchatib qo'ydi va oddiy hamda favqulodda aloqa kanallarini spamga to'ldirdi.</p>
+<p>Muammo aniqlangandan so'ng hodisani boshqarish umuman yaxshi ketdi va yangilanishlar tez-tez va aniq yetkazib berildi. Bizning out-of-band (asosiy kanaldan tashqari) aloqa tizimlarimiz, ba'zi murakkab dasturiy stacklar ishlamay qolgan paytda ham, hamma bilan bog'lanishni saqlab turdi. Bu tajriba bizga nega SRE juda ishonchli, kam xarajatli zaxira tizimlarini saqlab turishini yana bir bor eslatdi va biz ularni muntazam ishlatamiz.</p>
+<p>Bu out-of-band aloqa tizimlaridan tashqari, Google'da buyruq satri vositalari va muqobil kirish usullari bor, ular boshqa interfeyslar ishlamay qolganda ham yangilanishlarni bajarish va o'zgarishlarni orqaga qaytarish imkonini beradi. Bu vositalar va kirish usullari uzilish paytida yaxshi ishladi, ammo muhandislar vositalarni yaxshiroq bilishlari va ularni muntazamroq sinab ko'rishlari kerakligi ham ma'lum bo'ldi.</p>
+<p>Google'ning infratuzilmasi yana bir himoya qatlamini ta'minladi: ta'sirlangan tizim yangi klientlarga to'liq yangilanishlarni qanchalik tez berishini cheklab qo'ydi. Bu xatti-harakat crash-loop'ni sekinlashtirgan bo'lishi va to'liq uzilishning oldini olgan bo'lishi mumkin — jarayonlar har bir ishdan chiqish orasida bir necha so'rovga xizmat ko'rsatish uchun yetarlicha uzoq ishlab turgan.</p>
+<p>Nihoyat, bu hodisaning tez hal etilishidagi omadni ham e'tibordan qochirmasligimiz kerak: joriy etgan muhandis real vaqtdagi aloqa kanallarini kuzatib borgan edi — bu relizlar jarayonining odatiy qismi bo'lmagan qo'shimcha ehtiyotkorlik darajasi edi. Joriy etgan muhandis joriy etishdan keyin korporativ kirish bo'yicha ko'plab shikoyatlarni payqadi va o'zgarishni deyarli darhol orqaga qaytardi. Agar bu tezkor orqaga qaytarish bo'lmaganida, uzilish ancha uzoq davom etishi va bartaraf etish ancha qiyin bo'lishi mumkin edi.</p>
+<h3 id="what-we-learned-2">Nimalarni o'rgandik</h3>
+<p>Yangi funksiyaning oldingi joriy etilishi puxta canary sinovidan o'tgan, ammo bir xil nuqsonni keltirib chiqarmagan, chunki u juda kam uchraydigan va o'ziga xos konfiguratsiya kalit so'zini yangi funksiya bilan birga sinamagan edi. Nuqsonni keltirib chiqargan aniq o'zgarish xavfli deb hisoblanmagan va shuning uchun kamroq qat'iy canary jarayonidan o'tgan. O'zgarish global miqyosda joriy etilganda, u sinovdan o'tmagan kalit so'z/funksiya kombinatsiyasidan foydalangan va uzilishni keltirib chiqargan.</p>
+<p>Ajablanarlisi shundaki, canary va avtomatlashtirishni takomillashtirish keyingi chorakda yuqoriroq ustuvorlikka ega bo'lishi rejalashtirilgan edi. Bu hodisa ularning ustuvorligini darhol oshirdi va qabul qilingan xavf darajasidan qat'i nazar, puxta canary sinovlarining zarurligini mustahkamladi.</p>
+<p>Kutilganidek, bu hodisa paytida alertlar juda shovqinli bo'ldi, chunki har bir joy bir necha daqiqaga deyarli oflayn holatga tushib qoldi. Bu on-call muhandislarning haqiqiy ishini buzdi va hodisa ishtirokchilari o'rtasidagi muloqotni qiyinlashtirdi.</p>
+<p>Google o'z vositalariga tayanadi. Uzilishni bartaraf etish va aloqa qilish uchun ishlatiladigan dasturiy stackning katta qismi crash-loop holatiga tushgan jarayonlar ortida turadi. Agar bu uzilish yana uzoqroq davom etganida, nosozliklarni topish jiddiy qiyinlashardi.</p>
+<h2 id="process-induced-emergency">Jarayon keltirib chiqargan favqulodda vaziyat</h2>
+<p>Biz serverlar parkimizni boshqaradigan avtomatlashtirishga anchagina vaqt va kuch sarflaganmiz. Avtomatlashtirish orqali parkdagi ko'plab ishlarni juda kam kuch bilan ishga tushirish, to'xtatish yoki qayta sozlash mumkin. Ba'zan, reja bo'yicha ketmaganda, avtomatlashtirishimizning samaradorligi biroz qo'rqinchli bo'lib qoladi.</p>
+<p>Bu tez harakat qilish har doim ham yaxshi bo'lmagan holatga misol.</p>
+<h2 id="details-2">Tafsilotlar</h2>
+<p>Muntazam avtomatlashtirish sinovlari doirasida bir xil, endi o'chiriladigan server o'rnatilishi uchun ketma-ket ikkita turndown so'rovi yuborildi. Ikkinchi turndown so'rovi holatida avtomatlashtirishdagi nozik xato ushbu o'rnatishlarning barcha mashinalarini global miqyosda Diskerase navbatiga yubordi — bu yerda ularning qattiq disklaridagi ma'lumotlar o'chirilishi kerak edi. Batafsil ma'lumot uchun <a href="07.html#xref_automation_diskerase-sidebar">Avtomatlashtirish: keng ko'lamda nosozliklarga imkon berish</a> bo'limiga qarang.</p>
+<h2 id="response-2">Javob</h2>
+<p>Ikkinchi turndown so'rovi yuborilganidan ko'p o'tmay, on-call muhandislar birinchi kichik server o'rnatilishi o'chirish uchun offlayn qilinayotganda pager xabarini oldilar. Ularning tekshiruvi mashinalar Diskerase navbatiga o'tkazilganini aniqladi, shuning uchun odatdagi tartibga ko'ra, on-call muhandislar joydagi trafikni olib tashladilar (drain). Bu joydagi mashinalar tozalangani sababli, ular so'rovlarga javob bera olmasdi. Shu so'rovlarni to'liq muvaffaqiyatsiz qilmaslik uchun on-call muhandislar trafikni o'sha joydan boshqa joyga olib o'tdilar. Trafik so'rovlarga to'g'ri javob bera oladigan joylarga yo'naltirildi.</p>
+<p>Ko'p o'tmay, dunyo bo'ylab barcha shunday server o'rnatilishlari uchun pagerlar ishga tushdi. Javoban, on-call muhandislar yanada zarar yetkazilmasligi uchun barcha jamoa avtomatlashtirishini o'chirib qo'ydilar. Ular qisqa vaqt o'tgach qo'shimcha avtomatlashtirish va ishlab chiqarish texnik xizmatini to'xtatdilar yoki muzlatdilar.</p>
+<p>Bir soat ichida barcha trafik boshqa joylarga yo'naltirildi. Foydalanuvchilar kechikishlarning ortganini sezgan bo'lishi mumkin, ammo ularning so'rovlari bajarildi. Uzilish rasman tugadi.</p>
+<p>Endi qiyin qism boshlandi: tiklash. Ba'zi tarmoq ulanishlari tiqilib qolganini ko'rsatardi, shuning uchun tarmoq muhandislari tiqilish nuqtalari paydo bo'lgan sari yumshatish choralarini ko'rdilar. Bunday joylardan birida joylashgan server o'rnatilishi ko'plab o'rnatilishlarning birinchisi sifatida "kullaridan ko'tarilishi" uchun tanlandi. Dastlabki uzilishdan uch soat o'tib, bir necha muhandisning matonati tufayli o'rnatish qayta tiklandi va yana bir bor foydalanuvchi so'rovlarini qabul qila boshladi.</p>
+<p>AQShdagi jamoalar vaziyatni Yevropadagi hamkasblariga topshirdilar va SRE soddalashtirilgan, ammo qo'lda bajariladigan jarayon yordamida qayta o'rnatishlarni ustuvorlashtirish rejasini tuzdi. Jamoa uch qismga bo'lindi, har bir qism qo'lda qayta o'rnatish jarayonining bitta bosqichi uchun javobgar edi. Uch kun ichida sig'imning katta qismi qayta ishga tushdi, qolgan orqada qolganlar esa keyingi bir-ikki oy ichida tiklanishi kerak edi.</p>
+<h2 id="findings-3">Xulosalar</h2>
+<h3 id="what-went-well-3">Nima yaxshi ketdi</h3>
+<p>Katta server o'rnatilishlardagi teskari proksilar (reverse proxy) kichik o'rnatilishlardagilardan butunlay boshqacha boshqariladi, shuning uchun katta o'rnatilishlarga ta'sir qilmadi. On-call muhandislar trafikni kichik o'rnatilishlardan katta o'rnatilishlarga tez ko'chira oldilar. Dizayni bo'yicha bu katta o'rnatilishlar to'liq yuklamani qiyinchiliksiz qayta ishlay oladi. Biroq ba'zi tarmoq ulanishlari tiqilib qoldi va shuning uchun tarmoq muhandislaridan muqobil yechimlar ishlab chiqish talab qilindi. Oxirgi foydalanuvchilarga ta'sirni kamaytirish uchun on-call muhandislar tiqilgan tarmoqlarni eng yuqori ustuvorlik sifatida nishonga oldilar.</p>
+<p>Kichik o'rnatilishlar uchun turndown jarayoni samarali va yaxshi ishladi. Boshidan oxirigacha, bunday ko'p sonli o'rnatilishlarni muvaffaqiyatli o'chirish va xavfsiz tozalash bir soatdan kamroq vaqt oldi.</p>
+<p>Garchi turndown avtomatizatsiyasi kichik o'rnatilishlar monitoringini darhol o'chirib tashlagan bo'lsa-da, on-call muhandislar bu monitoring o'zgarishlarini tezda qaytara oldilar. Bu zararning hajmini baholashga yordam berdi.</p>
+<p>Muhandislar hodisaga javob berish protokollariga tez amal qildilar; bu protokollar ushbu bobda tasvirlangan birinchi uzilishdan keyingi yil ichida ancha yetilgan edi. Kompaniya va jamoalar o'rtasidagi aloqa va hamkorlik a'lo darajada bo'ldi — bu hodisani boshqarish dasturi va o'qitishning haqiqiy isboti. Har bir jamoaning barcha a'zolari o'zlarining katta tajribasini ishga solib, yordam berdilar.</p>
+<h3 id="what-we-learned-3">Nimalarni o'rgandik</h3>
+<p>Asosiy sabab shu ediki, turndown avtomatizatsiya serverida u yuborgan buyruqlarda mantiqiy tekshiruv (sanity check) mexanizmlari yo'q edi. Dastlabki muvaffaqiyatsiz turndown tufayli server qayta ishga tushganda, mashinalar javoni (rack) uchun bo'sh javob oldi. Javobni filtrlash o'rniga, u bo'sh filterni mashinalar ma'lumotlar bazasiga uzatdi va ma'lumotlar bazasiga ushbu jarayonda ishtirok etgan barcha mashinalarni Diskerase qilishni buyurdi. Ha, ba'zan nol ham "hammasi" degani bo'ladi. Mashinalar ma'lumotlar bazasi buyruqqa bo'ysundi, shuning uchun turndown ish oqimi mashinalarni iloji boricha tez qayta ishlashni boshladi.</p>
+<p>Mashinalarni qayta o'rnatish sekin va ishonchsiz edi. Bu xatti-harakat asosan uzoq joylardan tarmoqning eng past xizmat sifati (Quality of Service, QoS) darajasida Trivial File Transfer Protocol (TFTP) dan foydalanish bilan bog'liq edi. Tizimdagi har bir mashinaning BIOS'i nosozliklarni yomon qabul qildi.<sup><a href="#id-Zo9unImIkIdTbUa" id="id-Zo9unImIkIdTbUa-marker">77</a></sup> Tarmoq kartalariga qarab, BIOS yo to'xtab qolar yoki doimiy qayta yuklash siklida qolar edi. Ular har bir siklda yuklash fayllarini uzata olmay, o'rnatuvchilarni yanada zo'riqtirardilar. On-call muhandislar o'rnatish trafigini biroz yuqoriroq ustuvorlikka qayta klassifikatsiya qilish va to'xtab qolgan mashinalarni qayta ishga tushirish uchun avtomatlashtirishdan foydalanish orqali bu qayta o'rnatish muammolarini tuzata oldilar.</p>
+<p>Mashinalarni qayta o'rnatish infratuzilmasi minglab mashinalarning bir vaqtdagi sozlanishini ko'tara olmadi. Bu qisman regressiya tufayli yuz berdi: u har bir ishchi mashinaga ikkitadan ortiq sozlash vazifasini ishga tushirishga yo'l qo'ymadi. Regressiya, shuningdek, fayllarni uzatish uchun noto'g'ri QoS sozlamalaridan foydalangan va yomon sozlangan timeoutlarga ega edi. U hatto to'g'ri kernelga ega bo'lgan va hali Diskerase qilinmagan mashinalarda ham kernelni qayta o'rnatishga majbur qildi. Bu vaziyatni tuzatish uchun on-call muhandislar bu infratuzilma uchun javobgar tomonlarga murojaat qildilar, ular uni bu g'ayrioddiy yuklamani qo'llab-quvvatlash uchun tezda qayta sozlay oldilar.</p>
+<h2 id="all-problems-have-solutions-2">Barcha muammolarning yechimi bor</h2>
+<p>Vaqt va tajriba shuni ko'rsatdiki, tizimlar nafaqat buziladi, balki shunday usullar bilan buziladiki, ularni oldin hech kim tasavvur qila olmagan. Google o'rgangan eng katta saboqlardan biri shuki, yechim mavjud — garchi u aniq bo'lmasa ham, ayniqsa pageri qichqirayotgan odam uchun. Agar yechimni o'ylab topa olmasangiz, qidiruv doirangizni kengaytiring. Jamoadoshlaringizni jalb qiling, yordam so'rang, nima qilish kerak bo'lsa, qiling, lekin buni tez qiling. Eng muhim vazifa — hal etilayotgan muammoni tez hal qilishdir. Ko'pincha eng ko'p holatni bilgan odam — hodisani qandaydir tarzda qo'zg'agan harakatlar egasidir. O'sha odamning bilimidan foydalaning.</p>
+<p>Juda muhimi, favqulodda vaziyat bartaraf etilgach, tozalash ishlariga, hodisani yozib chiqishga va…</p>
+<h2 id="learn-from-the-past-dont-repeat-it">O'tmishdan saboq oling. Uni takrorlamang.</h2>
+<h2 id="keep-a-history-of-outages">Uzilishlar tarixini yuritish</h2>
+<p>O'tmishda nima buzilgani haqida hujjat yozishdan yaxshiroq o'rganish yo'li yo'q. Tarix — bu hammaning xatolaridan saboq olish. Puxta va halol bo'ling, lekin eng muhimi, qiyin savollar bering. Shunday uzilishning takrorlanishini oldini oladigan aniq harakatlarni qidiring — nafaqat taktik, balki strategik jihatdan ham. Kompaniyadagi har bir kishi o'rgangan narsalaringizni <span>postmortemlar</span>ni e'lon qilish va tartibga solish orqali bilishiga ishonch hosil qiling.</p>
+<p>O'zingizni va boshqalarni bu postmortemlarda batafsil ko'rsatilgan aniq harakatlarni kuzatib borishga mas'ul qiling. Shunday qilish, allaqachon hujjatlashtirilgan uzilishga deyarli o'xshash va deyarli bir xil sabablar bilan yuzaga keladigan kelajakdagi uzilishning oldini oladi. O'tgan uzilishlardan o'rganishda mustahkam tajribaga ega bo'lgach, kelajakdagilarning oldini olish uchun nima qilish mumkinligini ko'ring.</p>
+<h2 id="ask-the-big-even-improbable-questions-what-if">Katta, hatto ehtimolsiz savollar bering: Nima bo'lsa…?</h2>
+<p>Haqiqatdan kattaroq sinov yo'q. O'zingizga katta, ochiq savollar bering. Bino quvvatidan ayrilsa nima bo'ladi…? Tarmoq uskunalari javonlari ikki fut suv ichida tursa-chi…? Asosiy ma'lumotlar markazi birdan qorong'i bo'lib qolsa-chi…? Kimdir veb-serveringizni buzib kirsa-chi…? Nima qilasiz? Kimga qo'ng'iroq qilasiz? Kim to'lovni amalga oshiradi? Rejangiz bormi? Qanday reaksiya bildirishni bilasizmi? Tizimlaringiz qanday reaksiya bildirishini bilasizmi? Agar bu hozir yuz bersa, ta'sirni kamaytira olarmidingiz? Yoningizdagi odam ham xuddi shunday qila oladimi?</p>
+<h2 id="encourage-proactive-testing">Proaktiv sinovlarni rag'batlantiring</h2>
+<p>Nosozliklar haqida gap ketganda, nazariya va haqiqat ikki xil olam. Tizim haqiqatda ishdan chiqmaguncha, o'sha tizim, unga bog'liq tizimlar yoki foydalanuvchilaringiz qanday reaksiya bildirishini haqiqatan bilmaysiz. Taxminlarga yoki sinab ko'rmagan narsalaringizga tayanmang. Nosozlik shanba kuni ertalab soat 2:00 da yuz berishini xohlaysizmi — kompaniyaning ko'p qismi jamoani birlashtirish uchun Qora o'rmon (Black Forest) dagi sayohatda bo'lganida — yoki eng yaxshi va eng iqtidorli xodimlaringiz yonida bo'lib, haftalar davomida sinchkovlik bilan ko'rib chiqqan sinovni kuzatib turganlarida?</p>
+<h2 id="conclusion">Xulosa</h2>
+<p>Biz tizimlarimizning qismlari buzilgan uchta holatni ko'rib chiqdik. Garchi uchala favqulodda vaziyat turlicha qo'zg'atilgan bo'lsa ham — biri proaktiv sinov, boshqasi konfiguratsiya o'zgarishi va yana biri turndown avtomatizatsiyasi tufayli — javoblar ko'p jihatdan o'xshash edi. Javob beruvchilar vahimaga tushmadilar. Zarur deb hisoblaganlarida boshqalarni jalb qildilar. Javob beruvchilar oldingi uzilishlarni o'rganib, tahlil qildilar. Shundan so'ng ular tizimlarini bunday turdagi uzilishlarga yaxshiroq javob berish uchun qurdilar. Har safar yangi nosozlik rejimlari paydo bo'lganida, javob beruvchilar bu nosozlik rejimlarini hujjatlashtirdilar. Bu kuzatuv boshqa jamoalarga muammolarni yaxshiroq bartaraf etishni va tizimlarini shunga o'xshash uzilishlarga qarshi mustahkamlashni o'rgatishga yordam berdi. Javob beruvchilar tizimlarini proaktiv sinovdan o'tkazdilar. Bunday sinovlar o'zgarishlar asosiy muammolarni tuzatganiga ishonch hosil qildi va ular uzilishlarga aylanishidan oldin boshqa zaif joylarni aniqladi.</p>
+<p>Tizimlarimiz rivojlanar ekan, sikl davom etadi: har bir uzilish yoki sinov jarayonlar va tizimlarga bosqichma-bosqich yaxshilanishlar kiritadi. Ushbu bobdagi keys-stadilar Google'ga xos bo'lsa-da, favqulodda vaziyatlarga javob berishning bu yondashuvi vaqt o'tishi bilan har qanday hajmdagi har qanday tashkilotga qo'llanilishi mumkin.</p>
+<div><p id="id-Zo9unImIkIdTbUa"><sup><a href="#id-Zo9unImIkIdTbUa-marker">77</a></sup>BIOS: Basic Input/Output System (asosiy kiritish/chiqarish tizimi). BIOS — operatsion tizim yuklanishidan oldin kiritish va chiqarishga imkon berib, apparat ta'minotiga oddiy ko'rsatmalar yuborish uchun kompyuterga o'rnatilgan dasturiy ta'minot.</p></div>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="12.html"><small>← Oldingi bob</small><span>12. Samarali nosozliklarni topish va bartaraf etish</span></a><a class="next" href="14.html"><small>Keyingi bob →</small><span>14. Hodisalarni boshqarish</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

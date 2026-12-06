@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10-bob. Amaliy ogohlantirish tizimi — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li class="current"><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">III qism · Amaliyotlar</div>
+<h1><span class="chnum">10-bob</span>Amaliy ogohlantirish tizimi</h1>
+<div class="orig-title">Practical Alerting · ~25 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h2"><a href="#the-rise-of-borgmon">Borgmon&#x27;ning yuksalishi</a></li><li class="h2"><a href="#instrumentation-of-applications">Ilovalarni instrumentatsiya qilish</a></li><li class="h2"><a href="#collection-of-exported-data">Eksport qilingan ma&#x27;lumotlarni yig&#x27;ish</a></li><li class="h2"><a href="#storage-in-the-time-series-arena">Vaqt qatorlari maydonida saqlash</a></li><li class="h2"><a href="#labels-and-vectors">Label&#x27;lar va vektorlar</a></li><li class="h2"><a href="#rule-evaluation">Qoidalarni baholash</a></li><li class="h2"><a href="#alerting">Ogohlantirish</a></li><li class="h2"><a href="#sharding-the-monitoring-topology">Monitoring topologiyasini shardlash</a></li><li class="h2"><a href="#black-box-monitoring">Black-box monitoring</a></li><li class="h2"><a href="#maintaining-the-configuration">Konfiguratsiyani saqlab turish</a></li><li class="h2"><a href="#ten-years-on">O&#x27;n yil o&#x27;tib…</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Jamie Wilkinson<br/>Muharrir: Kavita Guliani</p>
+<blockquote> <p class="quote">So'rovlar silliq oqsin, pager esa jim tursin.</p> <p class="quote-author">An'anaviy SRE duosi</p> </blockquote>
+<p>Monitoring — <em>Production ehtiyojlari ierarxiyasi (Hierarchy of Production Needs)</em>ning eng quyi qatlami — barqaror xizmatni ishga tushirish uchun asosiy ahamiyatga ega. Monitoring xizmat egalariga o'zgarishlarning xizmatga ta'sirini asosli baholash, hodisalarga javob berishda ilmiy usulni qo'llash imkonini beradi va, albatta, ularning mavjudligi maqsadini ta'minlaydi: xizmatning biznes maqsadlariga muvofiqligini o'lchash (qarang: <a href="/sre-book/monitoring-distributed-systems/ ">Taqsimlangan tizimlarni monitoring qilish</a>).</p>
+<p>Xizmatda SRE qo'llab-quvvatlashi bo'lishidan qat'i nazar, uni monitoring bilan simbiotik munosabatda ishlatish kerak. Lekin Google production uchun yakuniy mas'uliyat yuklatilgani sababli, SRE'lar o'z xizmatini qo'llab-quvvatlaydigan monitoring infratuzilmasini alohida chuqur bilishadi.</p>
+<p>Juda katta tizimni monitoring qilish bir necha sababga ko'ra qiyin:</p>
+<ul> <li>Tahlil qilinayotgan komponentlarning ulkan soni</li> <li>Tizim uchun javob beradigan muhandislarga nisbatan xizmat ko'rsatish yukini yetarlicha past darajada ushlab turish zarurati</li> </ul>
+<p>Google'ning <a href="06.html">monitoring tizimlari</a> faqat oddiy ko'rsatkichlarni o'lchamaydi, masalan, bo'sh Yevropa veb-serverining o'rtacha javob vaqtini; bizga, shuningdek, shu mintaqadagi barcha veb-serverlar bo'yicha bu javob vaqtlarining taqsimotini tushunish ham kerak. Bu bilim kechikish dumiga (latency tail) hissa qo'shayotgan omillarni aniqlashga imkon beradi.</p>
+<p>Bizning tizimlarimiz ishlaydigan miqyosda bitta mashina nosozligi haqida ogohlantirish olish qabul qilib bo'lmaydigan holat, chunki bunday ma'lumot juda shovqinli va amalga oshirish uchun foydasiz. Buning o'rniga biz o'zi bog'liq bo'lgan tizimlardagi nosozliklarga chidamli tizimlar yaratishga harakat qilamiz. Ko'plab alohida komponentlarni boshqarishni talab qilish o'rniga, katta tizim signallarni yig'ish va chetga chiqqan qiymatlarni filtrlash uchun loyihalanishi kerak. Bizga yuqori darajadagi xizmat maqsadlari bo'yicha ogohlantirish berishga imkon beradigan, lekin zarur bo'lganda alohida komponentlarni tekshirish uchun granularlikni saqlab qoladigan monitoring tizimlari kerak.</p>
+<p>Google'ning monitoring tizimlari 10 yil davomida an'anaviy modeldan — javoblarni tekshirib, ogohlantiradigan, tendensiyalarning vizual ko'rinishidan butunlay ajratilgan maxsus skriptlardan — yangi paradigmaga tomon rivojlandi. Bu yangi model vaqt qatorlarini yig'ishni monitoring tizimining asosiy vazifasiga aylantirdi va o'sha tekshiruv skriptlarini vaqt qatorlarini grafiklar va ogohlantirishlarga aylantiradigan boy til bilan almashtirdi.</p>
+<h2 id="the-rise-of-borgmon">Borgmon'ning yuksalishi</h2>
+<p>Borg <a href="https://sre.google/sre-book/bibliography/#Ver15" rel="noopener" target="_blank">[Ver15]</a> vazifa rejalashtirish infratuzilmasi 2003-yilda yaratilganidan ko'p o'tmay, unga qo'shimcha sifatida yangi monitoring tizimi — Borgmon — qurildi.</p>
+<h5 id="time-series-monitoring-outside-of-google">Google'dan tashqarida vaqt qatorlari monitoringi</h5>
+<p>Ushbu bob deyarli 10 yil davomida Google'ning o'sishi va ishonchliligi uchun asos bo'lgan ichki monitoring vositasining arxitekturasi va dasturlash interfeysini tasvirlaydi… lekin bu sizga, aziz o'quvchi, qanday foyda beradi?</p>
+<p>So'nggi yillarda monitoring «Kembriy portlashi (Cambrian Explosion)»ni boshdan kechirdi: Riemann, Heka, Bosun va Prometheus Borgmon'ning vaqt qatorlariga asoslangan ogohlantirishiga juda o'xshash ochiq manbali vositalar sifatida paydo bo'ldi. Xususan, Prometheus<sup><a href="#id-WakuESGIBIysp" id="id-WakuESGIBIysp-marker">42</a></sup> Borgmon bilan ko'p o'xshashliklarga ega, ayniqsa ikkala qoida tilini solishtirganda. O'zgaruvchilarni yig'ish va qoidalarni baholash tamoyillari barcha shu vositalarda bir xil bo'lib qoladi va ular ushbu bobda ilhomlangan g'oyalarni sinab ko'rish va umid qilamizki, production'ga joriy etish uchun muhit taqdim etadi.</p>
+<p>Tizim nosozliklarini aniqlash uchun maxsus skriptlarni ishga tushirish o'rniga, Borgmon ma'lumotlarning umumiy taqdim etish formatiga tayanadi; bu kam xarajat bilan ommaviy ma'lumot yig'ishga imkon beradi va kichik jarayonlarni ishga tushirish hamda tarmoq ulanishini o'rnatish xarajatlaridan qochadi. Biz buni <em>oq quti monitoringi (white-box monitoring)</em> deb ataymiz (oq quti va qora quti monitoringi solishtirmasi uchun <a href="06.html">Taqsimlangan tizimlarni monitoring qilish</a> ga qarang).</p>
+<p>Ma'lumotlardan ham grafiklarni chizish, ham ogohlantirishlar yaratish uchun foydalaniladi, bu oddiy arifmetika yordamida amalga oshiriladi. Yig'ish endi qisqa muddatli jarayonda bo'lmagani uchun, yig'ilgan ma'lumotlar tarixidan ham shu ogohlantirish hisoblashida foydalanish mumkin.</p>
+<p>Bu xususiyatlar <a href="06.html">Taqsimlangan tizimlarni monitoring qilish</a> da tasvirlangan soddalik maqsadiga erishishga yordam beradi. Ular tizim xarajatlarini past darajada ushlab turishga imkon beradi, shunda xizmatlarni boshqaradigan odamlar chaqqon bo'lib qoladi va tizim o'sgan sari uzluksiz o'zgarishlarga javob bera oladi.</p>
+<p>Ommaviy yig'ishni osonlashtirish uchun metrikalar formatini standartlashtirish kerak edi. Ichki holatni eksport qilishning avvalgi usuli (<em>varz</em> nomi bilan ma'lum)<sup><a href="#id-D04IaFPcKsX" id="id-D04IaFPcKsX-marker">43</a></sup> rasmiylashtirildi, shunda bitta nishondan barcha metrikalarni bitta HTTP so'rovi bilan yig'ish mumkin bo'ldi. Masalan, metrikalar sahifasini qo'lda ko'rish uchun quyidagi buyruqdan foydalanishingiz mumkin:</p>
+<pre> % <strong>curl https://webserver:80/varz</strong>
+
+<p>http_requests 37
+errors_total 12</p> </pre>
+<p>Borgmon boshqa Borgmon'dan ma'lumot yig'a oladi,<sup><a href="#id-kD2ukSmuvsW" id="id-kD2ukSmuvsW-marker">44</a></sup> shuning uchun xizmat topologiyasini takrorlaydigan ierarxiyalar qurishimiz mumkin: ma'lumotlar har bir darajada umumlashtiriladi va xulosalanadi, ba'zilari esa strategik ravishda tashlab yuboriladi. Odatda jamoa har bir klaster uchun bitta Borgmon, global darajada esa bir juft Borgmon ishlatadi. Ba'zi juda katta xizmatlar klaster darajasidan pastroqda ko'plab <em>scraper</em> Borgmon'larga shardlanadi, ular o'z navbatida klaster darajasidagi Borgmon'ga ma'lumot beradi.</p>
+<h2 id="instrumentation-of-applications">Ilovalarni instrumentatsiya qilish</h2>
+<p><code>/varz</code> HTTP ishlovchisi eksport qilingan barcha o'zgaruvchilarni oddiy matnda, har qatorda bittadan, bo'shliq bilan ajratilgan kalit va qiymatlar ko'rinishida sanab chiqadi. Keyinroq kengaytma <em>xaritali (map-valued)</em> o'zgaruvchini qo'shdi: u eksportyorga o'zgaruvchi nomiga bir nechta label belgilash va so'ng qiymatlar jadvalini yoki gistogrammani eksport qilish imkonini beradi. <em>Map-valued</em> o'zgaruvchining namunasi quyidagicha ko'rinadi, unda 25 ta HTTP 200 javob va 12 ta HTTP 500 ko'rsatilgan:</p>
+<pre>http_responses map:code 200:25 404:0 500:12</pre>
+<p>Dasturga metrika qo'shish uchun faqat metrika kerak bo'lgan kodda bitta e'lon yetarli.</p>
+<p>Orqaga qarab qaraganda, bu sxemasiz matnli interfeys yangi instrumentatsiya qo'shish to'siqlarini juda past qilishi ayon bo'ladi, bu esa dasturiy ta'minot muhandisligi va SRE jamoalari uchun ijobiy. Biroq, bu doimiy texnik xizmat ko'rsatish bilan murosa talab qiladi: o'zgaruvchi ta'rifining Borgmon qoidalarida ishlatilishidan ajratilishi ehtiyotkor o'zgarishlarni boshqarishni talab qiladi. Amalda bu murosa qoniqarli bo'ldi, chunki qoidalarni tekshirish va yaratish uchun vositalar ham yozilgan.<sup><a href="#id-ep2uzS2h7HQ" id="id-ep2uzS2h7HQ-marker">45</a></sup></p>
+<h5 id="exporting-variables">O'zgaruvchilarni eksport qilish</h5>
+<p>Google'ning veb ildizlari chuqur: Google'da ishlatiladigan har bir asosiy tilda eksport qilinadigan o'zgaruvchi interfeysining amalga oshirilishi bor va u har bir Google binarisiga standart tarzda o'rnatilgan HTTP serveriga avtomatik ravishda ro'yxatdan o'tadi.<sup><a href="#id-D04I1SWFGTjHG" id="id-D04I1SWFGTjHG-marker">46</a></sup> Eksport qilinadigan o'zgaruvchilar nusxalari server muallifiga joriy qiymatga miqdor qo'shish, kalitga aniq qiymat belgilash va shunga o'xshash ochiq amallarni bajarish imkonini beradi. Go <code>expvar</code> kutubxonasi<sup><a href="#id-4DBukIYFGTqHo" id="id-4DBukIYFGTqHo-marker">47</a></sup> va uning JSON chiqish shakli bu API'ning variantiga ega.</p>
+<h2 id="collection-of-exported-data">Eksport qilingan ma'lumotlarni yig'ish</h2>
+<p>O'z nishonlarini topish uchun Borgmon instansiyasi ko'plab nomlarni aniqlash usullaridan biri yordamida nishonlar ro'yxati bilan sozlanadi.<sup><a href="#id-WakuoFLFEfk" id="id-WakuoFLFEfk-marker">48</a></sup> Nishonlar ro'yxati ko'pincha dinamik bo'ladi, shuning uchun service discovery'dan foydalanish uni saqlash xarajatini kamaytiradi va monitoringni kengaytirish imkonini beradi.</p>
+<p>Oldindan belgilangan oraliqlarda Borgmon har bir nishondagi <code>/varz</code> URI'ni so'raydi, natijalarni dekodlaydi va qiymatlarni xotirada saqlaydi. Borgmon, shuningdek, nishonlar ro'yxatidagi har bir instansiyadan yig'ishni butun oraliq bo'ylab tarqatadi, shunda har bir nishondan yig'ish o'z tengdoshlari bilan qadam-baqadam (lockstep) bo'lmaydi.</p>
+<p>Borgmon, shuningdek, quyidagilarni aniqlash uchun har bir nishon uchun «sun'iy» (synthetic) o'zgaruvchilarni yozib boradi:</p>
+<ul> <li>Nomi host va portga aniqlanganmi</li> <li>Nishon yig'ish so'roviga javob berganmi</li> <li>Nishon health check so'roviga javob berganmi</li> <li>Yig'ish qachon tugaganligi</li> </ul>
+<p>Bu sun'iy o'zgaruvchilar kuzatilayotgan vazifalar mavjud emasligini aniqlaydigan qoidalarni yozishni osonlashtiradi.</p>
+<p>Qiziq tomoni shundaki, varz SNMP (Simple Network Management Protocol) dan juda farq qiladi; SNMP «[…] minimal transport talablariga ega bo'lish va boshqa ko'pchilik tarmoq ilovalari ishdan chiqqanda ham ishlashda davom etish uchun loyihalangan» <a href="https://sre.google/sre-book/bibliography/#Mic03" rel="noopener" target="_blank">[Mic03]</a>. Nishonlarni HTTP orqali scrape qilish bu loyihalash tamoyiliga zid ko'rinadi; ammo tajriba shuni ko'rsatadiki, bu kamdan-kam muammo tug'diradi.<sup><a href="#id-JJ7umIvcZfL" id="id-JJ7umIvcZfL-marker">49</a></sup> Tizimning o'zi tarmoq va mashina nosozliklariga chidamli bo'lib loyihalangan va Borgmon muhandislarga yig'ish nosozligining o'zini signal sifatida ishlatib, aqlliroq ogohlantirish qoidalarini yozish imkonini beradi.</p>
+<h2 id="storage-in-the-time-series-arena">Vaqt qatorlari maydonida saqlash</h2>
+<p>Xizmat odatda ko'plab klasterlarda, ko'plab mashinalarda, ko'plab vazifa sifatida ishlaydigan ko'plab binarilardan iborat bo'ladi. Borgmon barcha shu ma'lumotlarni tartibli saqlashi, shu bilan birga ularni moslashuvchan so'rash va bo'laklarga ajratish imkonini berishi kerak.</p>
+<p>Borgmon barcha ma'lumotlarni xotiradagi ma'lumotlar bazasida saqlaydi va uni muntazam ravishda diskka checkpoint qilib boradi. Ma'lumot nuqtalari <code>(timestamp, value)</code> ko'rinishida bo'ladi va <em>vaqt qatorlari</em> deb ataladigan xronologik ro'yxatlarda saqlanadi; har bir vaqt qatori <code>name=value</code> ko'rinishidagi noyob <em>label'lar</em> to'plami bilan nomlanadi.</p>
+<p><a href="#fig_structure_of_timeseries">10-1-rasm</a> da ko'rsatilganidek, vaqt qatori tushunchaviy jihatdan vaqt o'tishi bilan rivojlanadigan bir o'lchovli sonlar matritsasidir. Bu vaqt qatoriga label kombinatsiyalarini qo'shgan sari, matritsa ko'p o'lchovli bo'lib boradi.</p>
+<figure id="fig_structure_of_timeseries"> <img alt=".Xatoliklarning vaqt qatori, har biri dastlab qaysi host'dan yig'ilganiga qarab label'langan." loading="lazy" src="img/7b2ed28d20a5.webp"/> <figcaption><span class="label">10-1-rasm. </span>Xatoliklarning vaqt qatori, har biri dastlab qaysi host'dan yig'ilganiga qarab label'langan</figcaption> </figure>
+<p>Amalda tuzilma «vaqt qatorlari maydoni» (<em>time-series arena</em>) deb ataladigan belgilangan hajmdagi xotira bloki bo'lib, maydon to'lganda eng eski yozuvlarni muddati tugatuvchi axlat yig'uvchi (garbage collector) bilan ishlaydi. Maydondagi eng yangi va eng eski yozuvlar orasidagi vaqt oralig'i <em>horizon</em> deyiladi va u RAM'da qancha so'raladigan ma'lumot saqlanishini ko'rsatadi. Odatda datacenter va global Borgmon'lar konsollarni chizish uchun taxminan 12 soatlik ma'lumotni sig'diradigan qilib o'lchanadi<sup><a href="#id-JJ7umIpTASL" id="id-JJ7umIpTASL-marker">50</a></sup>, agar ular eng quyi darajadagi yig'uvchi shardlar bo'lsa, bu vaqt ancha kam bo'ladi. Bitta ma'lumot nuqtasi uchun xotira talabi taxminan 24 bayt, shuning uchun 1 million noyob vaqt qatorini, har 1 daqiqalik oraliqda 12 soat davomida, 17 GB dan kam RAM'ga sig'dirish mumkin.</p>
+<p>Vaqti-vaqti bilan xotiradagi holat Vaqt qatorlari ma'lumotlar bazasi (Time-Series Database, TSDB) deb ataladigan tashqi tizimga arxivlanadi. Borgmon eski ma'lumotlar uchun TSDB'ga so'rov yuborishi mumkin; u sekinroq bo'lsa-da, TSDB Borgmon RAM'idan arzonroq va kattaroq.</p>
+<h2 id="labels-and-vectors">Label'lar va vektorlar</h2>
+<p><a href="#fig_timestamp">10-2-rasm</a> dagi namunaviy vaqt qatorida ko'rsatilganidek, vaqt qatorlari <em>vektorlar</em> deb ataladigan sonlar va vaqt belgilari ketma-ketligi sifatida saqlanadi. Chiziqli algebradagi vektorlar kabi, bu vektorlar maydondagi ma'lumot nuqtalari ko'p o'lchovli matritsasining kesimlari va qirqimlaridir. Tushunchaviy jihatdan vaqt belgilarini e'tiborsiz qoldirish mumkin, chunki qiymatlar vektorga vaqt bo'yicha muntazam oraliqlarda — masalan, 1 soniya, 10 soniya yoki 1 daqiqa farq bilan — qo'shiladi.</p>
+<figure id="fig_timestamp"> <img alt="Namunaviy vaqt qatori." loading="lazy" src="img/4165b230ad7f.webp"/> <figcaption><span class="label">10-2-rasm. </span>Namunaviy vaqt qatori</figcaption> </figure>
+<p>Vaqt qatorining nomi <em>labelset</em> bo'ladi, chunki u <code>key=value</code> juftlari ko'rinishidagi label'lar to'plami sifatida amalga oshiriladi. Shu label'lardan biri — varz sahifasida ko'rinadigan kalit, ya'ni o'zgaruvchining nomining o'zi.</p>
+<p>Bir nechta label nomlari muhim deb e'lon qilingan. Vaqt qatori vaqt qatorlari ma'lumotlar bazasida aniqlanishi uchun kamida quyidagi label'larga ega bo'lishi kerak:</p>
+<dl> <dt><code>var</code></dt> <dd>O'zgaruvchining nomi </dd> <dt><code>job</code></dt> <dd>Kuzatilayotgan server turiga berilgan nom</dd> <dt><code>service</code></dt> <dd>Foydalanuvchilarga, ichki yoki tashqi, xizmat ko'rsatadigan job'larning erkin belgilangan to'plami</dd> <dt><code>zone</code></dt> <dd>Google konventsiyasi: bu o'zgaruvchini yig'ib bergan Borgmon'ning joylashuvini (odatda datacenter'ni) bildiradi</dd> </dl>
+<p>Bu o'zgaruvchilar birgalikda <em>o'zgaruvchi ifodasi (variable expression)</em> deb ataladigan quyidagiga o'xshash ko'rinishda bo'ladi:</p>
+<pre> {var=http_requests,job=webserver,instance=host0:80,service=web,zone=us-west}</pre>
+<p>Vaqt qatori so'rovi bu label'larning barchasini ko'rsatishni talab qilmaydi va <em>labelset</em> bo'yicha qidiruv vektorda mos keladigan barcha vaqt qatorlarini qaytaradi. Shunday qilib, agar klasterda bir nechta instansiya bo'lsa, oldingi so'rovdan <code>instance</code> label'ini olib tashlab, natijalar vektorini qaytarishimiz mumkin. Masalan:</p>
+<pre>        {var=http_requests,job=webserver,service=web,zone=us-west}</pre>
+<p>vektorda besh qatorli natijaga ega bo'lishi mumkin, vaqt qatoridagi eng so'nggi qiymat bilan, quyidagicha:</p>
+<pre>        {var=http_requests,job=webserver,instance=host0:80,service=web,zone=us-west} 10
+        {var=http_requests,job=webserver,instance=host1:80,service=web,zone=us-west} 9
+        {var=http_requests,job=webserver,instance=host2:80,service=web,zone=us-west} 11
+        {var=http_requests,job=webserver,instance=host3:80,service=web,zone=us-west} 0
+        {var=http_requests,job=webserver,instance=host4:80,service=web,zone=us-west} 10
+      </pre>
+<p>Vaqt qatoriga label'lar quyidagilardan qo'shilishi mumkin:</p>
+<ul> <li>Nishonning nomidan, masalan, job va instance</li> <li>Nishonning o'zidan, masalan, map-valued o'zgaruvchilar orqali</li> <li>Borgmon konfiguratsiyasidan, masalan, joylashuv haqidagi annotatsiyalar yoki relabeling orqali</li> <li>Baholanayotgan Borgmon qoidalaridan</li> </ul>
+<p>Shuningdek, o'zgaruvchi ifodasiga davomiylik ko'rsatish orqali vaqt qatorlarini vaqt bo'yicha so'rashimiz mumkin:</p>
+<pre> {var=http_requests,job=webserver,service=web,zone=us-west}[10m]</pre>
+<p>Bu ifodaga mos kelgan vaqt qatorining oxirgi 10 daqiqalik tarixini qaytaradi. Agar biz ma'lumot nuqtalarini daqiqada bir marta yig'sak, 10 daqiqalik oynada 10 ta ma'lumot nuqtasini qaytarishni kutardik, quyidagicha:<sup><a href="#id-gA2unS4IBieSg" id="id-gA2unS4IBieSg-marker">51</a></sup></p>
+<pre>        {var=http_requests,job=webserver,instance=host0:80, ...} 0 1 2 3 4 5 6 7 8 9 10
+        {var=http_requests,job=webserver,instance=host1:80, ...} 0 1 2 3 4 4 5 6 7 8 9
+        {var=http_requests,job=webserver,instance=host2:80, ...} 0 1 2 3 5 6 7 8 9 9 11
+        {var=http_requests,job=webserver,instance=host3:80, ...} 0 0 0 0 0 0 0 0 0 0 0
+        {var=http_requests,job=webserver,instance=host4:80, ...} 0 1 2 3 4 5 6 7 8 9 10
+      </pre>
+<h2 id="rule-evaluation">Qoidalarni baholash</h2>
+<p>Borgmon aslida dasturlanadigan kalkulyator bo'lib, unga ogohlantirishlar yaratish imkonini beradigan ba'zi sintaktik qulayliklar qo'shilgan. Yuqorida tasvirlangan ma'lumot yig'ish va saqlash komponentlari shu dasturlanadigan kalkulyatorni monitoring tizimi sifatida oxir-oqibat maqsadga mos qilish uchun zarur «yomonliklar» xolos. :)</p>
+<div id="id-2gUeI0F1"> <h6 id="note">Eslatma</h6> <p>Qoidalarni baholashni monitoring tizimida markazlashtirish, uni fork qilingan subprocess'larga topshirish o'rniga, hisob-kitoblarni ko'plab o'xshash nishonlarga qarshi parallel ravishda bajarish imkonini beradi. Bu amaliyot konfiguratsiyani nisbatan ixcham saqlaydi (masalan, kod takrorlanishini yo'q qilish orqali) va shu bilan birga ifodaliligi tufayli yanada kuchliroq bo'ladi.</p> </div>
+<p>Borgmon dasturi kodi, shuningdek <em>Borgmon qoidalari</em> deb ham ataladi, boshqa vaqt qatorlaridan vaqt qatorlarini hisoblaydigan oddiy algebraik ifodalardan iborat. Bu qoidalar juda kuchli bo'lishi mumkin, chunki ular bitta vaqt qatorining tarixini (ya'ni vaqt o'qi bo'yicha) so'rashi, ko'plab vaqt qatorlaridan label'larning turli kichik to'plamlarini bir vaqtning o'zida so'rashi (ya'ni fazoviy o'q bo'yicha) va ko'plab matematik amallarni qo'llashi mumkin.</p>
+<p>Qoidalar imkon bo'lsa parallel threadpool'da ishlaydi, lekin oldin aniqlangan qoidalarni kirish sifatida ishlatganda tartibga bog'liq bo'ladi. Ularning so'rov ifodalari qaytaradigan vektorlarning hajmi ham qoidaning umumiy ishlash vaqtini belgilaydi. Shuning uchun, odatda, sekin ishlayotgan Borgmon vazifasiga CPU resurslarini qo'shish mumkin. Batafsilroq tahlilga yordam berish uchun qoidalarning ishlash vaqti bo'yicha ichki metrikalar ishlashni debug qilish va monitoring'ning o'zini monitoring qilish uchun eksport qilinadi.</p>
+<p>Agregatsiya taqsimlangan muhitda qoidalarni baholashning asosidir. Agregatsiya job'ning vazifalaridan olingan vaqt qatorlari to'plamining yig'indisini olishni o'z ichiga oladi, shunda job butun bir narsa sifatida ko'riladi. Ushbu yig'indilardan umumiy tezliklarni hisoblash mumkin. Masalan, datacenter'dagi job'ning umumiy soniyasiga so'rovlar darajasi (queries-per-second) — barcha so'rov hisoblagichlarining barcha o'zgarish tezliklari<sup><a href="#id-JJ7uzFpT1FL" id="id-JJ7uzFpT1FL-marker">52</a></sup> yig'indisidir.<sup><a href="#id-9vburIGTzFB" id="id-9vburIGTzFB-marker">53</a></sup></p>
+<div id="id-qVUBcNFm"> <h6 id="tip">Maslahat</h6> <p>Hisoblagich (counter) — bu monoton kamaymaydigan har qanday o'zgaruvchi, ya'ni hisoblagichlar faqat ortadi. Gauge'lar esa istalgan qiymatni olishi mumkin. Hisoblagichlar ortib boruvchi qiymatlarni o'lchaydi, masalan, bosib o'tilgan umumiy kilometrlar soni, gauge'lar esa joriy holatni ko'rsatadi, masalan, qolgan yoqilg'i miqdori yoki joriy tezlik. Borgmon uslubidagi ma'lumotlarni yig'ishda hisoblagichlardan foydalanish yaxshiroq, chunki ular namuna olish oraliqlari orasida hodisalar yuz berganda ma'nosini yo'qotmaydi. Namuna olish oraliqlari orasida har qanday faollik yoki o'zgarish sodir bo'lsa, gauge yig'ish bu faollikni o'tkazib yuborishi ehtimoli katta.</p> </div>
+<p>Misol uchun veb-server uchun, veb-server klasteri so'rovlarning foizi sifatida normal deb hisoblaganimizdan ko'proq xatolik bera boshlaganda ogohlantirishni xohlashimiz mumkin — yoki texnikroq aytganda, klasterdagi barcha vazifalarda HTTP 200 bo'lmagan qaytish kodlari tezliklarining yig'indisi, shu klasterdagi barcha vazifalarga kelgan so'rovlar tezliklarining yig'indisiga bo'lingani, qandaydir qiymatdan katta bo'lganda.</p>
+<p>Bu quyidagilar orqali amalga oshiriladi:</p>
+<ol> <li>Barcha vazifalar bo'yicha javob kodlari tezliklarini agregatsiya qilish, bu vaqt nuqtasida har bir kod uchun bittadan tezliklar vektorini chiqarish.</li> <li>Umumiy xatolik tezligini shu vektor yig'indisi sifatida hisoblash, bu vaqt nuqtasida klaster uchun bitta qiymatni chiqarish. Bu umumiy xatolik tezligi yig'indidan 200 kodni chiqarib tashlaydi, chunki u xatolik emas.</li> <li>Klaster miqyosidagi xatoliklarning so'rovlarga nisbatini hisoblash: umumiy xatolik tezligini kelgan so'rovlar tezligiga bo'lish va yana bu vaqt nuqtasida klaster uchun bitta qiymatni chiqarish.</li> </ol>
+<p>Bu chiqishlarning har biri vaqt nuqtasida o'z nomlangan o'zgaruvchi ifodasiga qo'shiladi va bu yangi vaqt qatorini yaratadi. Natijada, xatolik tezliklari va xatolik nisbatlari tarixini boshqa vaqtda tekshirish imkoniyatiga ega bo'lamiz.</p>
+<p>So'rovlar tezligi qoidalari Borgmon qoidalari tilida quyidagicha yoziladi:</p>
+<pre>rules &lt;&lt;&lt;
+      # Vazifa bo'yicha so'rovlar sonidan har bir vazifa uchun so'rovlar tezligini hisoblash
+      {var=task:http_requests:rate10m,job=webserver} =
+        rate({var=http_requests,job=webserver}[10m]);
+
+      # Tezliklarning yig'indisini olib, klaster uchun so'rovlarning umumiy tezligini olish;
+      # ‘without instance’ Borgmon'ga o'ng tomondan instance label'ini olib tashlashni buyuradi.
+      {var=dc:http_requests:rate10m,job=webserver} =
+        sum without instance({var=task:http_requests:rate10m,job=webserver})
+    &gt;&gt;&gt;</pre>
+<p><code>rate()</code> funksiyasi o'z ichidagi ifodani qabul qiladi va eng kichik va eng katta qiymatlar orasidagi umumiy vaqtga bo'lingan umumiy o'zgarishni (delta) qaytaradi.</p>
+<p>Oldingi so'rovdagi namunaviy vaqt qatori ma'lumotlari bilan, <code>task:http_requests:rate10m</code> qoidasining natijalari quyidagicha ko'rinadi:<sup><a href="#id-Pj0uxF0SlFb" id="id-Pj0uxF0SlFb-marker">54</a></sup></p>
+<pre>      {var=task:http_requests:rate10m,job=webserver,instance=host0:80, ...} 1
+      {var=task:http_requests:rate10m,job=webserver,instance=host1:80, ...} 0.9
+      {var=task:http_requests:rate10m,job=webserver,instance=host2:80, ...} 1.1
+      {var=task:http_requests:rate10m,job=webserver,instance=host3:80, ...} 0
+      {var=task:http_requests:rate10m,job=webserver,instance=host4:80, ...} 1
+    </pre>
+<p><code>dc:http_requests:rate10m</code> qoidasining natijalari esa quyidagicha bo'ladi:</p>
+<pre>      {var=dc:http_requests:rate10m,job=webserver,service=web,zone=us-west} 4</pre>
+<p>chunki ikkinchi qoida birinchisini kirish sifatida ishlatadi.</p>
+<div id="id-EkUkTVFx"> <h6 id="note">Eslatma</h6> <p><code>instance</code> label'i endi chiqishda yo'q, agregatsiya qoidasi uni tashlab yuborgan. Agar u qoidada qolganida, Borgmon beshta qatorni yig'indisini hisoblay olmagan bo'lardi.</p> </div>
+<p>Bu misollarda biz vaqt oynasidan foydalanamiz, chunki uzluksiz funksiyalar o'rniga vaqt qatoridagi diskret nuqtalar bilan ishlayapmiz. Bu tezlikni hisoblashni hisob-kitob (calculus) bajarishdan osonroq qiladi, lekin tezlikni hisoblash uchun yetarli miqdorda ma'lumot nuqtasini tanlashimiz kerakligini bildiradi. Shuningdek, ba'zi so'nggi yig'ishlar muvaffaqiyatsiz bo'lgan ehtimolini ham hisobga olishimiz kerak. Esda tutingki, tarixiy o'zgaruvchi ifodasi yozuvi yig'ish xatolari tufayli yo'qolgan ma'lumot nuqtalarining oldini olish uchun <code>[10m]</code> oralig'idan foydalanadi.</p>
+<p>Misolda, shuningdek, o'qishni osonlashtiradigan Google konventsiyasi ishlatilgan. Har bir hisoblangan o'zgaruvchi nomi agregatsiya darajasini, o'zgaruvchi nomini va shu nomni yaratgan amalni ko'rsatadigan ikki nuqta bilan ajratilgan uchlikni o'z ichiga oladi. Bu misolda chap tomondagi o'zgaruvchilar «vazifa HTTP so'rovlari 10 daqiqalik tezligi» va «datacenter HTTP so'rovlari 10 daqiqalik tezligi» dir.</p>
+<p>Endi so'rovlar rate'ini qanday hisoblashni bilganimizdan so'ng, shu asosda xatoliklar rate'ini ham hisoblashimiz, so'ngra javoblarning so'rovlarga nisbatini topib, xizmat qanchalik foydali ish bajarayotganini tushunishimiz mumkin. Xatoliklar rate'ining nisbatini xizmat darajasi maqsadi (SLO) bilan solishtirishimiz mumkin (<a href="04.html">Xizmat darajasi maqsadlariga</a> qarang) va agar bu maqsad buzilsa yoki buzilish xavfi tug'ilsa, ogohlantirish berishimiz mumkin:</p>
+<pre>rules &lt;&lt;&lt;
+      # Har bir task va har bir ‘code’ yorlig'i bo'yicha rate'ni hisoblash
+      {var=task:http_responses:rate10m,job=webserver} =
+        rate by code({var=http_responses,job=webserver}[10m]);
+
+      # Har bir ‘code’ yorlig'i bo'yicha klaster darajasidagi javob rate'ini hisoblash
+      {var=dc:http_responses:rate10m,job=webserver} =
+        sum without instance({var=task:http_responses:rate10m,job=webserver});
+
+      # 200 dan boshqa barcha kodlarni qo'shib, klaster darajasida yangi rate'ni hisoblash
+      {var=dc:http_errors:rate10m,job=webserver} =
+        sum without code({var=dc:http_responses:rate10m,job=webserver,code=!/200/});
+
+      # Xatoliklar rate'ining so'rovlar rate'iga nisbatini hisoblash
+      {var=dc:http_errors:ratio_rate10m,job=webserver} =
+        {var=dc:http_errors:rate10m,job=webserver}
+          /
+        {var=dc:http_requests:rate10m,job=webserver};
+    &gt;&gt;&gt;</pre>
+<p>Yana bir bor ta'kidlaymiz, bu hisoblash yangi vaqt qatori o'zgaruvchisi nomiga, uni yaratgan amal nomini qo'shib yozish (suffiks qilish) konventsiyasini namoyish etadi. Bu natija «datacenter HTTP xatoliklari 10 daqiqalik rate nisbati» deb o'qiladi.</p>
+<p>Ushbu qoidalar natijasi quyidagicha ko'rinishi mumkin:<sup><a href="#id-YAJuDSrs9FV" id="id-YAJuDSrs9FV-marker">55</a></sup></p>
+<p><code>{var=task:http_responses:rate10m,job=webserver}</code></p>
+<pre>      {var=task:http_responses:rate10m,job=webserver,code=200,instance=host0:80, ...} 1
+      {var=task:http_responses:rate10m,job=webserver,code=500,instance=host0:80, ...} 0
+      {var=task:http_responses:rate10m,job=webserver,code=200,instance=host1:80, ...} 0.5
+      {var=task:http_responses:rate10m,job=webserver,code=500,instance=host1:80, ...} 0.4
+      {var=task:http_responses:rate10m,job=webserver,code=200,instance=host2:80, ...} 1
+      {var=task:http_responses:rate10m,job=webserver,code=500,instance=host2:80, ...} 0.1
+      {var=task:http_responses:rate10m,job=webserver,code=200,instance=host3:80, ...} 0
+      {var=task:http_responses:rate10m,job=webserver,code=500,instance=host3:80, ...} 0
+      {var=task:http_responses:rate10m,job=webserver,code=200,instance=host4:80, ...} 0.9
+      {var=task:http_responses:rate10m,job=webserver,code=500,instance=host4:80, ...} 0.1
+    </pre>
+<p><code>{var=dc:http_responses:rate10m,job=webserver}</code></p>
+<pre>      {var=dc:http_responses:rate10m,job=webserver,code=200, ...} 3.4
+      {var=dc:http_responses:rate10m,job=webserver,code=500, ...} 0.6</pre>
+<p><code>{var=dc:http_responses:rate10m,job=webserver,code=!/200/}</code></p>
+<pre>      {var=dc:http_responses:rate10m,job=webserver,code=500, ...} 0.6</pre>
+<p><code>{var=dc:http_errors:rate10m,job=webserver}</code></p>
+<pre>      {var=dc:http_errors:rate10m,job=webserver, ...} 0.6</pre>
+<p><code>{var=dc:http_errors:ratio_rate10m,job=webserver}</code></p>
+<pre>      {var=dc:http_errors:ratio_rate10m,job=webserver} 0.15</pre>
+<div id="id-zpU2uYFO"> <h6 id="note-1">Eslatma</h6> <p>Yuqoridagi natija <code>dc:http_errors:rate10m</code> qoidasidagi, 200 dan farqli xatolik kodlarini filtrlaydigan oraliq so'rovni ko'rsatadi. Ifodalarning qiymatlari bir xil bo'lsa ham, birinchisida code yorlig'i saqlanib qolgan, ikkinchisidan esa olib tashlanganini payqang.</p> </div>
+<p>Oldin aytib o'tilganidek, Borgmon qoidalari yangi vaqt qatorlarini yaratadi, shuning uchun hisoblash natijalari vaqt qatorlari arenasida (arena) saqlanadi va xuddi manba vaqt qatorlari kabi tekshirilishi mumkin. Buning imkoniyati ad hoc so'rovlar, baholash va jadval yoki grafik ko'rinishida o'rganish imkonini beradi. Bu on-call paytida nosozliklarni topish uchun foydali xususiyat, va agar bu ad hoc so'rovlar foydali bo'lib chiqsa, ularni xizmat konsolida doimiy vizualizatsiyalarga aylantirish mumkin.</p>
+<h2 id="alerting">Ogohlantirish</h2>
+<p>Borgmon <a href="https://sre.google/workbook/alerting-on-slos/" rel="noopener" target="_blank">ogohlantirish qoidasini</a> baholaganda, natija yo'ki rost (true) bo'ladi, bu holda alert ishga tushadi, yoki yolg'on (false). Tajriba shuni ko'rsatadiki, alertlar «flap» qilishi (holatini tez-tez almashtirishi) mumkin; shu sababli qoidalar alert yuborilishidan oldin ogohlantirish qoidasi rost bo'lib turishi kerak bo'lgan minimal davomiylikni belgilashga imkon beradi. Odatda bu davomiylik kamida ikkita qoida baholash sikliga teng qilib belgilanadi, shunda o'tkazib yuborilgan yig'ishlar noto'g'ri alertga sabab bo'lmaydi.</p>
+<p>Quyidagi misolda 10 daqiqadagi xatoliklar nisbati 1% dan oshsa va xatoliklarning umumiy soni sekundiga 1 dan oshsa, alert yaratiladi</p>
+<pre>rules &lt;&lt;&lt;
+      {var=dc:http_errors:ratio_rate10m,job=webserver} &gt; 0.01
+        and by job, error
+      {var=dc:http_errors:rate10m,job=webserver} &gt; 1
+        for 2m
+        =&gt; ErrorRatioTooHigh
+          details "webserver error ratio at %trigger_value%"
+          labels { severity=page };
+    &gt;&gt;&gt;
+    </pre>
+<p>Bizning misolimizda nisbat rate'i 0.15 ga teng, bu ogohlantirish qoidasidagi 0.01 chegarasidan ancha yuqori. Biroq hozirda xatoliklar soni 1 dan katta emas, shuning uchun alert faol bo'lmaydi. Xatoliklar soni 1 dan oshgach, alert ikki daqiqa davomida <em>pending</em> (kutilmoqda) holatiga o'tadi, bu uning vaqtinchalik holat emasligiga ishonch hosil qilish uchun, va faqat shundan keyin u <em>fire</em> (ishga tushadi) bo'ladi.</p>
+<p>Alert qoidasi kontekstli ma'lumotni o'z ichiga olgan xabarni to'ldirish uchun kichik shablonga ega: alert qaysi job uchun, alertning nomi, ishga tushirgan qoidaning raqamli qiymati va hokazo. Kontekstli ma'lumotni alert ishga tushganda Borgmon to'ldiradi va u Alert RPC orqali yuboriladi.</p>
+<p>Borgmon markazlashgan holda ishlaydigan, Alertmanager nomli xizmatga ulangan. U qoida birinchi marta ishga tushganda, so'ngra alert «fire» holatiga o'tgan deb hisoblanganda yana Alert RPC'larni qabul qiladi. Alertmanager ogohlantirish xabarini to'g'ri manzilga yo'naltirish uchun javob beradi. Alertmanager quyidagilarni bajarish uchun sozlanishi mumkin:</p>
+<ul> <li>Boshqa alertlar faol bo'lganda ayrim alertlarni bostirish (inhibit)</li> <li>Bir xil labelsetga ega bo'lgan bir nechta Borgmon'dan kelgan alertlarni takrorlanishdan tozalash (deduplicate)</li> <li>Bir-biriga o'xshash labelsetli bir nechta alert ishga tushganda, ularni labelsetiga qarab birlashtirish yoki ajratish (fan-in / fan-out)</li> </ul>
+<p><a href="06.html">Taqsimlangan tizimlarni monitoring qilish</a>da tasvirlanganidek, jamoalar pager orqali chaqirishga arziydigan alertlarini on-call navbatiga, muhim, ammo kritik darajada bo'lmagan alertlarini esa chiptalar navbatiga (ticket queue) yuboradi. Qolgan barcha alertlar status dashboardlari uchun axborot ma'lumotlari sifatida saqlanishi kerak.</p>
+<p>Alert dizayni bo'yicha batafsilroq qo'llanma <a href="04.html">Xizmat darajasi maqsadlari</a> bobida topiladi.</p>
+<h2 id="sharding-the-monitoring-topology">Monitoring topologiyasini shardlash</h2>
+<p>Borgmon boshqa Borgmon'lardan ham vaqt qatori ma'lumotlarini import qila oladi. Xizmatning barcha task'laridan global miqyosda ma'lumot yig'ishga urinish mumkin, ammo bu tezda miqyoslash to'siqiga aylanadi va dizaynga yagona nosozlik nuqtasini qo'shadi. Shuning uchun Borgmonlar orasida vaqt qatori ma'lumotlarini uzatish uchun oqimli (streaming) protokol ishlatiladi; bu matnga asoslangan varz formatiga nisbatan CPU vaqtini va tarmoq baytlarini tejaydi. Odatiy joylashtirishda yuqori darajadagi agregatsiya uchun ikki yoki undan ko'p global Borgmon, va har bir datacenter'da o'sha joyda ishlayotgan barcha job'larni kuzatuvchi bitta Borgmon ishlatiladi. (Google ishlab chiqarish tarmog'ini ishlab chiqarish o'zgarishlari uchun zonalarga bo'ladi, shuning uchun ikki yoki undan ko'p global replika texnik xizmat ko'rsatish va uzilishlar paytida, aks holda yagona nosozlik nuqtasi bo'ladigan bu qism uchun, xilma-xillikni ta'minlaydi.)</p>
+<p><a href="#fig_borgmon_dataflow">10-3-rasm</a>da ko'rsatilganidek, murakkabroq joylashtirishlarda datacenter Borgmon'i yanada shardlanadi: u faqat scraping qiluvchi qatlamga (juda katta xizmatlarda bitta Borgmon'ning RAM va CPU cheklovlari tufayli ko'pincha shunday bo'ladi) va asosan agregatsiya uchun qoidalarni baholaydigan DC agregatsiya qatlamiga bo'linadi. Ba'zan global qatlam qoidalarni baholash va dashboard qurish o'rtasida bo'linadi. Yuqori darajadagi Borgmon pastki darajadagi Borgmon'dan oqim sifatida olmoqchi bo'lgan ma'lumotlarini filtrlashi mumkin, shunda global Borgmon o'z arenasini pastki darajalardagi barcha task darajasidagi vaqt qatorlari bilan to'ldirmaydi. Shunday qilib, agregatsiya ierarxiyasi kerakli vaqt qatorlarining mahalliy keshlarini quradi, zarur bo'lganda ulardan batafsilroq ma'lumotga o'tish mumkin.</p>
+<figure id="fig_borgmon_dataflow"> <img alt="Uchta klasterdagi Borgmon ierarxiyasining ma'lumot oqimi modeli." loading="lazy" src="img/28b67f3d202a.webp"/> <figcaption><span class="label">10-3-rasm. </span>Uchta klasterdagi Borgmon ierarxiyasining ma'lumot oqimi modeli</figcaption> </figure>
+<h2 id="black-box-monitoring">Black-box monitoring</h2>
+<p>Borgmon white-box monitoring (ichki holatni kuzatuvchi monitoring) tizimidir: u nazorat qilinayotgan xizmatning ichki holatini tekshiradi, qoidalar esa ichki tuzilmani hisobga olgan holda yoziladi. Bu modelning shaffofligi komponentlarning qaysi biri nosozlikka uchrayotganini, qaysi navbatlar to'lib qolganini va tor joylar qayerda paydo bo'layotganini tez aniqlash imkonini beradi, ham hodisaga javob berganda, ham yangi xususiyat deploy'ini sinab ko'rganda.</p>
+<p>Biroq white-box monitoring kuzatilayotgan tizimning to'liq manzarasini bermaydi; faqat white-box monitoringga tayanish foydalanuvchilar nimani ko'rayotganidan xabardor emasligingizni anglatadi. Siz faqat nishonga yetib kelgan so'rovlarni ko'rasiz; DNS xatosi tufayli yetib bormagan so'rovlar ko'rinmaydi, server qulashi tufayli yo'qolgan so'rovlar esa hech qanday sado chiqarmay yo'qoladi. Siz faqat kutgan nosozliklaringiz bo'yicha alert berishingiz mumkin.</p>
+<p>Google'dagi jamoalar bu qamrov muammosini Prober yordamida hal qiladi: u nishonga nisbatan protokol tekshiruvini bajaradi va muvaffaqiyat yoki nosozlik haqida xabar beradi. Prober alertlarni to'g'ridan-to'g'ri Alertmanager'ga yuborishi mumkin, yoki uning o'z varz'ini Borgmon yig'ishi mumkin. Prober protokolning javob yukini (masalan, HTTP javobining HTML mazmunini) tekshirib, mazmunning kutilganidek ekanini tasdiqlashi, hatto qiymatlarni ajratib olib vaqt qatori sifatida eksport qilishi mumkin. Jamoalar ko'pincha Prober'dan javob vaqtlarining gistogrammalarini operatsiya turi va yuk hajmi bo'yicha eksport qilish uchun foydalanadi, shunda foydalanuvchiga ko'rinadigan ishlash ko'rsatkichini turli kesimlarda tahlil qilishlari mumkin. Prober — tekshirish va sinov modelining, vaqt qatorlarini yaratish uchun boyroq o'zgaruvchilarni ajratib olish imkoniyati bilan aralashmasi.</p>
+<p>Prober'ni frontend domeniga yoki yuklamani taqsimlovchi balanser ortidagi nishonga yo'naltirish mumkin. Ikkala nishondan foydalanib, lokal nosozliklarni aniqlash va alertlarni bostirish mumkin. Masalan, biz <em>www.google.com</em> ni yuklamani taqsimlovchi balanser orqali va har bir datacenter'dagi, balanser ortidagi veb-serverlarni kuzatishimiz mumkin. Bunday sozlash bizga ikki holatdan birini bilish imkonini beradi: datacenter ishdan chiqqanda trafik hali ham xizmat ko'rsatilayotganini bilish, yoki trafik oqimi grafigida nosozlik yuz bergan chekkani tezda aniqlash.</p>
+<h2 id="maintaining-the-configuration">Konfiguratsiyani saqlab turish</h2>
+<p>Borgmon konfiguratsiyasi qoidalarning ta'rifini kuzatiladigan nishonlardan ajratadi. Bu bir xil qoidalar to'plamini bir vaqtning o'zida ko'plab nishonlarga qo'llash mumkinligini anglatadi, deyarli bir xil konfiguratsiyani qayta-qayta yozish shart emas. Bu mas'uliyatlarni ajratish dastlab tasodifiy tuyulishi mumkin, ammo nishon tizimlarini tasvirlashda ko'p takrorlanishdan qochib, monitoringni saqlash xarajatini sezilarli darajada kamaytiradi.</p>
+<p>Borgmon, shuningdek, til shablonlarini qo'llab-quvvatlaydi. Makrosimon bu tizim muhandislarga qayta ishlatilishi mumkin bo'lgan qoidalar kutubxonalarini yaratish imkonini beradi. Bu imkoniyat yana takrorlanishni kamaytiradi va shu bilan konfiguratsiyadagi xatolar ehtimolini pasaytiradi.</p>
+<p>Albatta, har qanday yuqori darajadagi dasturlash muhiti murakkablik uchun imkoniyat yaratadi, shuning uchun Borgmon vaqt qatori ma'lumotlarini sintez qilish orqali keng qamrovli unit va regressiya testlarini yaratish usulini beradi; bu qoidalarning muallif o'ylaganidek ishlashini ta'minlaydi. Production Monitoring jamoasi uzluksiz integratsiya (CI) xizmatini ishga tushiradi: u shu testlar to'plamini bajaradi, konfiguratsiyani paketlaydi va uni ishlab chiqarishdagi barcha Borgmon'larga yuboradi, ular esa konfiguratsiyani qabul qilishdan oldin uni tekshiradi.</p>
+<p>Yaratilgan keng umumiy shablonlar kutubxonasida <a href="https://sre.google/workbook/monitoring/" rel="noopener" target="_blank">monitoring konfiguratsiyasining</a> ikki sinfi paydo bo'ldi. Birinchi sinf oddiygina, ma'lum kod kutubxonasidan eksport qilinadigan o'zgaruvchilarning o'z-o'zidan shakllangan sxemasini kodlaydi, shunda kutubxonadan foydalanuvchilar uning varz shablonini qayta ishlatishlari mumkin. Bunday shablonlar HTTP server kutubxonasi, xotira ajratish, storage client kutubxonasi va umumiy RPC xizmatlari uchun mavjud, bular va boshqalar. (varz interfeysi sxemani e'lon qilmasa ham, kod kutubxonasiga bog'liq qoidalar kutubxonasi oxir-oqibat sxemani e'lon qilib qo'yadi.)</p>
+<p>Ikkinchi sinf kutubxonalar biz yagona server task'idan butun global xizmat hajmigacha bo'lgan ma'lumotlar agregatsiyasini boshqarish uchun shablonlar yaratganimizda paydo bo'ldi. Bu kutubxonalarda eksport qilinadigan o'zgaruvchilar uchun umumiy agregatsiya qoidalari mavjud bo'lib, muhandislar ulardan xizmat topologiyasini modellashtirishda foydalanishi mumkin.</p>
+<p>Masalan, xizmat yagona global API taqdim etishi, ammo ko'plab datacenter'larda joylashgan bo'lishi mumkin. Har bir datacenter ichida xizmat bir nechta shard'dan iborat, har bir shard esa turli sonli task'larga ega bir nechta job'dan iborat. Muhandis bu bo'linishni Borgmon qoidalari bilan modellashtirishi mumkin, shunda nosozliklarni tuzatishda kichik komponentlarni tizimning qolgan qismidan ajratib tekshirish mumkin bo'ladi. Bu guruhlar odatda komponentlarning umumiy taqdiriga (shared fate) mos keladi; masalan, alohida task'lar konfiguratsiya fayllari tufayli umumiy taqdirga ega, shard'dagi job'lar bir datacenter'da joylashgani uchun umumiy taqdirga ega, fizik saytlar esa tarmoq tufayli umumiy taqdirga ega.</p>
+<p>Yorliqlash (labeling) qoidalari bunday bo'linishni mumkin qiladi: Borgmon nishonning instance nomini hamda u joylashgan shard va datacenter'ni ko'rsatuvchi yorliqlarni qo'shadi; ularga qarab vaqt qatorlarini guruhlash va birlashtirish mumkin.</p>
+<p>Shunday qilib, vaqt qatoridagi yorliqlarning bir nechta vazifasi bor, garchi ularning barchasi bir xil yorliq mexanizmi bilan ifodalansa ham:</p>
+<ul> <li>Ma'lumotning o'zini taqsimlaydigan yorliqlar (masalan, <code>http_responses</code> o'zgaruvchisidagi HTTP javob kodi)</li> <li>Ma'lumot manbasini belgilaydigan yorliqlar (masalan, instance yoki job nomi)</li> <li>Ma'lumotning butun xizmat ichidagi joylashuvini yoki agregatsiyasini ko'rsatadigan yorliqlar (masalan, fizik joylashuvni tasvirlovchi zone yorlig'i, task'larning mantiqiy guruhlanishini tasvirlovchi shard yorlig'i)</li> </ul>
+<p>Bu kutubxonalarning shablonli tabiati ulardan foydalanishda moslashuvchanlikni ta'minlaydi. Bir xil shablon har bir darajadan agregatsiya qilish uchun ishlatilishi mumkin.</p>
+<h2 id="ten-years-on">O'n yil o'tib…</h2>
+<p>Borgmon har bir nishon uchun tekshirish va alert berish modelini ommaviy o'zgaruvchilarni yig'ish va ogohlantirish hamda diagnostika uchun vaqt qatorlari bo'yicha markazlashgan qoidalarni baholashga aylantirdi.</p>
+<p>Bu ajratish monitor qilinayotgan tizim hajmini ogohlantirish qoidalari hajmidan mustaqil ravishda o'sish imkonini beradi. Bu qoidalarni saqlash arzonroq, chunki ular umumiy vaqt qatori formatiga abstraksiya qilingan. Yangi ilovalar o'zi bog'langan barcha komponent va kutubxonalarda metrika eksportlari bilan, shuningdek, keng sinovdan o'tgan agregatsiya va konsol shablonlari bilan tayyor holda keladi; bu esa amalga oshirish yukini yana kamaytiradi.</p>
+<p>Texnik xizmat ko'rsatish xarajatlarining xizmat hajmiga nisbatan sublinear (chiziqli emas, sekinroq) o'sishini ta'minlash monitoringni (va barcha doimiy operatsion ishlarni) saqlab turish mumkin bo'lishining kalitidir. Bu mavzu barcha SRE ishlarida takrorlanadi, chunki SRE'lar o'z ishlarining barcha jihatlarini global miqyosgacha kengaytirishga harakat qiladi.</p>
+<p>Biroq o'n yil katta muddat, va albatta, bugungi kunda Google ichidagi monitoring manzarasi kompaniya o'sishi bilan tajribalar va o'zgarishlar orqali rivojlandi, doimiy takomillashtirishga intilgan holda.</p>
+<p>Borgmon hamon Google ichida qolsa ham, vaqt qatori ma'lumotlarini alertlar yaratish uchun ma'lumot manbai sifatida ko'rish g'oyasi endi Prometheus, Riemann, Heka va Bosun kabi ochiq kodli vositalar orqali hammaga ochiq; bu kitobni o'qiyotganingizga kelib, ehtimol, boshqalari ham paydo bo'lgan bo'ladi.</p>
+<div> <p id="id-WakuESGIBIysp"><sup><a href="#id-WakuESGIBIysp-marker">42</a></sup>Prometheus ochiq kodli monitoring va vaqt qatorlari bazasi tizimi bo'lib, <a href="https://prometheus.io" rel="noopener" target="_blank"><em>https://prometheus.io</em></a> manzilida mavjud.</p> <p id="id-D04IaFPcKsX"><sup><a href="#id-D04IaFPcKsX-marker">43</a></sup>Google AQShda tug'ilgan, shuning uchun bu so'zni <em>"var-zee"</em> deb talaffuz qilamiz.</p> <p id="id-kD2ukSmuvsW"><sup><a href="#id-kD2ukSmuvsW-marker">44</a></sup>Borgmonning ko'plik shakli ham Borgmon, xuddi «sheep» (qo'y) so'zidagi kabi.</p> <p id="id-ep2uzS2h7HQ"><sup><a href="#id-ep2uzS2h7HQ-marker">45</a></sup>Ko'plab SRE bo'lmagan jamoalar boshlang'ich boilerplate'ni va doimiy yangilanishlarni generator orqali yaratadi va generatorni qoidalarni to'g'ridan-to'g'ri tahrirlashdan ancha oson (garchi kuchi kamroq bo'lsa ham) deb topadi.</p> <p id="id-D04I1SWFGTjHG"><sup><a href="#id-D04I1SWFGTjHG-marker">46</a></sup>Boshqa ko'plab ilovalar ham o'zlarining ichki holatini eksport qilish uchun xizmat protokolidan foydalanadi. OpenLDAP uni <code>cn=Monitor</code> subtree orqali eksport qiladi; MySQL holatni <code>SHOW VARIABLES</code> so'rovi bilan hisobot berishi mumkin; Apache'da esa <code>mod_status</code> handler bor.</p> <p id="id-4DBukIYFGTqHo"><sup><a href="#id-4DBukIYFGTqHo-marker">47</a></sup><a href="https://golang.org/pkg/expvar/" rel="noopener" target="_blank"><em>https://golang.org/pkg/expvar/</em></a></p> <p id="id-WakuoFLFEfk"><sup><a href="#id-WakuoFLFEfk-marker">48</a></sup>Borg Name System (BNS) <a href="02.html">Google'ning production muhiti: SRE nuqtai nazaridan</a> bobida tasvirlangan.</p> <p id="id-JJ7umIvcZfL"><sup><a href="#id-JJ7umIvcZfL-marker">49</a></sup><a href="06.html">Taqsimlangan tizimlarni monitoring qilish</a> bobidagi simptomlar bo'yicha alert berish va sabablar bo'yicha alert berish o'rtasidagi farqni eslab qoling.</p> <p id="id-JJ7umIpTASL"><sup><a href="#id-JJ7umIpTASL-marker">50</a></sup>Bu 12 soatlik gorizont sehrli raqam (magic number) bo'lib, tez so'rovlar uchun RAM'da hodisani tuzatish uchun yetarli ma'lumot saqlashni maqsad qiladi, ammo <em>juda ko'p</em> RAM sarflamasdan.</p> <p id="id-gA2unS4IBieSg"><sup><a href="#id-gA2unS4IBieSg-marker">51</a></sup><code>service</code> va <code>zone</code> yorliqlari joy tejash uchun bu yerda qisqartirilgan, ammo qaytarilgan ifodada mavjud.</p> <p id="id-JJ7uzFpT1FL"><sup><a href="#id-JJ7uzFpT1FL-marker">52</a></sup>Rate'larning yig'indisini hisoblash, yig'indilarning rate'i o'rniga, natijani hisoblagichning qayta nolga tushishi (counter reset) yoki yo'qolgan ma'lumotlardan himoya qiladi; bu, ehtimol, task'ning qayta ishga tushishi yoki ma'lumot yig'ishning muvaffaqiyatsiz bo'lishi tufayli bo'lishi mumkin.</p> <p id="id-9vburIGTzFB"><sup><a href="#id-9vburIGTzFB-marker">53</a></sup>Turi belgilanmagan bo'lishiga qaramay, varz'larning aksariyati oddiy hisoblagichlar (counter)dir. Borgmon'ning rate funksiyasi hisoblagich qayta nolga tushishining barcha chekka holatlarini hal qiladi.</p> <p id="id-Pj0uxF0SlFb"><sup><a href="#id-Pj0uxF0SlFb-marker">54</a></sup><code>service</code> va <code>zone</code> yorliqlari joy tejash uchun qisqartirilgan.</p> <p id="id-YAJuDSrs9FV"><sup><a href="#id-YAJuDSrs9FV-marker">55</a></sup><code>service</code> va <code>zone</code> yorliqlari joy tejash uchun qisqartirilgan.</p> </div>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="09.html"><small>← Oldingi bob</small><span>9. Soddalik</span></a><a class="next" href="11.html"><small>Keyingi bob →</small><span>11. Navbatchilik (On-Call)</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

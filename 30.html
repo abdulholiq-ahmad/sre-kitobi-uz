@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30-bob. Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li class="current"><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">IV qism · Boshqaruv</div>
+<h1><span class="chnum">30-bob</span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</h1>
+<div class="orig-title">Embedding an SRE to Recover from Operational Overload · ~12 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h3"><a href="#phase-1-learn-the-service-and-get-context-4ksBuQ">1-bosqich: Xizmatni o&#x27;rganish va kontekstni tushunish</a></li><li class="h3"><a href="#phase-2-sharing-context-JMsQUZ">2-bosqich: Kontekstni ulashish</a></li><li class="h3"><a href="#phase-3-driving-change-9pskCr">3-bosqich: O&#x27;zgarishni boshqarish</a></li><li class="h3"><a href="#conclusion-ZKsdsY">Xulosa</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Randall Bosetti<br/>Muharrir: Diane Bates</p>
+<p>Google'ning SRE jamoalari o'z vaqtini loyihalar va reaktiv ops ishi o'rtasida teng taqsimlashi standart qoida hisoblanadi. Amalda bu muvozanat kunlik ticketlar hajmining oshishi tufayli bir necha oyga buzilishi mumkin. Ops ishining og'ir yuki ayniqsa xavfli, chunki SRE jamoasi charchab qolishi yoki loyiha ishida hech qanday natijaga erisha olmasligi mumkin. Jamoa xizmatni yaxshilashga vaqt ajratish o'rniga ticketlarni hal qilishga haddan tashqari ko'p vaqt sarflashga majbur bo'lsa, xizmatning masshtablanishi (scalability) va ishonchliligi zarar ko'radi.</p>
+<p>Bu yukni yengillashtirishning bir yo'li — SRE'ni vaqtincha ortiqcha yuklangan jamoaga o'tkazishdir. Jamoaga kirgach, SRE faqat jamoaga ticketlar navbatini bo'shatishda yordam berish o'rniga, jamoaning amaliyotlarini yaxshilashga e'tibor qaratadi. U jamoaning kunlik tartibini kuzatadi va amaliyotlarini yaxshilash bo'yicha tavsiyalar beradi. Bunday maslahat jamoaga o'z odatlariga yangi nigoh bilan qarash imkonini beradi, buni jamoa a'zolarining o'zlari bera olmaydi.</p>
+<p>Bu yondashuvdan foydalanganda bittadan ortiq muhandisni o'tkazish shart emas. Ikkita SRE albatta yaxshiroq natija bermaydi va agar jamoa himoyaviy munosabat bildirsa, hatto muammo keltirib chiqarishi mumkin.</p>
+<p>Agar birinchi SRE jamoangizni tashkil qilayotgan bo'lsangiz, ushbu bobda bayon etilgan yondashuv sizga faqat ticketlarni navbatma-navbat ishlashga qaratilgan operatsion jamoaga aylanib qolmaslikka yordam beradi. Agar o'zingizni yoki hisobingizdagi xodimlardan birini jamoaga biriktirishga qaror qilsangiz, SRE amaliyoti va falsafasini <a href="01.html">Ben Treynor Sloss'ning kirish qismi</a>da hamda <a data-type="xref" href="06.html">Taqsimlangan tizimlarni monitoring qilish</a> bobidagi monitoring materialini ko'rib chiqish uchun vaqt ajrating.</p>
+<p>Quyidagi bo'limlarda jamoaga biriktiriladigan SRE uchun yo'riqnoma berilgan.</p>
+<h3 id="phase-1-learn-the-service-and-get-context-4ksBuQ">1-bosqich: Xizmatni o'rganish va kontekstni tushunish</h3>
+<p>Jamoaga biriktirilgan vaqtingizdagi vazifangiz — jarayonlar va odatlar xizmatning masshtablanishiga qanday hissa qo'shishini yoki uni qanday pasaytirishini tushuntirib berish. Jamoaga eslatib qo'ying: ko'proq ticket ko'proq SRE talab qilmasligi kerak; SRE modelining maqsadi tizimga murakkablik qo'shilgandagina ko'proq odam jalb qilishdir. Buning o'rniga, sog'lom ish odatlari ticketlarga sarflanadigan vaqtni qanday kamaytirishiga e'tibor qarating. Bunday yondashuv xizmatni avtomatlashtirish yoki soddalashtirish imkoniyatlarini ko'rsatish bilan teng ahamiyatga ega.</p>
+<aside id="ops-mode-versus-nonlinear-scaling-y0SrIvuL"> <h4>Ops rejimi va chiziqli bo'lmagan masshtablash</h4> <p>Atama <em>ops rejimi</em> xizmatni ishlab turishning muayyan usulini anglatadi. Turli ish vazifalari xizmat hajmi oshgan sari ko'payadi. Masalan, xizmat o'sgan sari sozlangan virtual mashinalar (VM) sonini oshirish usuli kerak bo'ladi. Ops rejimidagi jamoa bu VM'larni boshqaradigan administratorlar sonini ko'paytirish bilan javob beradi. SRE esa dasturiy ta'minot yozishga yoki masshtablash muammolarini yo'qotishga e'tibor qaratadi, shunda xizmatni ishlatish uchun kerak bo'ladigan odamlar soni xizmatdagi yuklamaga qarab ortmaydi.</p> </aside>
+<p>Ops rejimiga o'tib qolgan jamoalar masshtab ular uchun ahamiyatga ega emas deb ishonishi mumkin («mening xizmatim juda kichik»). Bu baho to'g'ri ekanligini aniqlash uchun on-call smenasini kuzating, chunki masshtab omili sizning strategiyangizga ta'sir qiladi.</p>
+<p>Agar asosiy xizmat biznes uchun muhim bo'lsa-yu, aslida juda kichik bo'lsa (kam resurs yoki past murakkablikni talab qilsa), jamoaning hozirgi yondashuvi xizmat ishonchliligini yaxshilashga qanday to'sqinlik qilayotganiga ko'proq e'tibor bering. Esda tuting: sizning vazifangiz xizmatni ishlashini ta'minlash, dasturchilar jamoasini alertlardan himoya qilish emas.</p>
+<p>Boshqa tomondan, agar xizmat endigina boshlanayotgan bo'lsa, jamoani keskin o'sishga tayyorlashga e'tibor qarating. 100 so'rov/sekund xizmat bir yil ichida 10k so'rov/sekund xizmatga aylanishi mumkin.</p>
+<h4 id="identify-the-largest-sources-of-stress-V7srckuW">Eng katta stress manbalarini aniqlash</h4>
+<p>SRE jamoalari ba'zan ops rejimiga tushib qoladi, chunki ular favqulodda vaziyatlarga qanday tez javob berishga e'tibor qaratadi, favqulodda vaziyatlar sonini qanday kamaytirishga emas. Ops rejimiga o'tish odatda haqiqiy yoki o'ylab topilgan, lekin haddan tashqari katta bosim ostida sodir bo'ladi. Xizmatning dizayni va joriy etilishi haqida qiyin savollar berish uchun yetarli ma'lumot to'plaganingizdan keyin, turli xizmat uzilishlarini ularning jamoa stress darajasiga ta'siri bo'yicha tartiblashga vaqt ajrating. Esda tuting: jamoaning nuqtai nazari va tarixi tufayli ba'zi juda kichik muammolar yoki uzilishlar ham ortiqcha darajada stress keltirishi mumkin.</p>
+<h4 id="identify-kindling-rWsqipub">Yonuvchi materialni aniqlash</h4>
+<p><a href="../../workbook/overload/">Jamoaning eng katta mavjud muammolarini aniqlaganingizdan</a> so'ng, yaqinda yuzaga keladigan favqulodda vaziyatlarga o'ting. Ba'zan yaqinlashayotgan favqulodda vaziyatlar o'z-o'zini boshqarishga mo'ljallanmagan yangi tizim ko'rinishida bo'ladi. Boshqa manbalarga quyidagilar kiradi:</p>
+<dl> <dt>Bilim bo'shliqlari</dt> <dd>Katta jamoalarda odamlar darhol oqibatsiz haddan tashqari ixtisoslashib qolishi mumkin. Odam ixtisoslashganda, u on-call qo'llab-quvvatlashni amalga oshirish uchun zarur bo'lgan keng bilimga ega bo'lmasligi yoki jamoa a'zolariga o'zi egalik qiladigan tizimning muhim qismlarini e'tiborsiz qoldirishga ruxsat berishi xavfi bor.</dd> <dt>SRE tomonidan ishlab chiqilgan, jimgina muhimligi oshib borayotgan xizmatlar</dt> <dd>Bu xizmatlarga ko'pincha yangi funksiyalarni ishga tushirishdagidek e'tibor berilmaydi, chunki ular miqyosi kichikroq va kamida bitta SRE tomonidan jimgina ma'qullangan bo'ladi.</dd> <dt>«Keyingi katta narsa»ga kuchli bog'liqlik</dt> <dd>Odamlar muammolarni oylab e'tiborsiz qoldirishi mumkin, chunki ular ufqda paydo bo'layotgan yangi yechim vaqtinchalik tuzatishlarni keraksiz qilib qo'yadi, deb ishonadi.</dd> <dt>Dev jamoasi ham, SRE'lar ham tashxislamaydigan umumiy alertlar</dt> <dd>Bunday alertlar ko'pincha <em>vaqtinchalik</em> deb saralanadi, lekin shunga qaramay jamoadoshlaringizni haqiqiy muammolarni tuzatishdan chalg'itadi. Yo bunday alertlarni to'liq tekshiring, yo alertlash qoidalarini tuzating.</dd> <dt>Mijozlar shikoyat qiladigan va rasmiy SLI/SLO/SLA'si yo'q har qanday xizmat</dt> <dd>SLI, SLO va SLA haqida muhokama uchun <a data-type="xref" href="04.html">Xizmat darajasi maqsadlari</a> bobiga qarang.</dd> <dt>Sig'im rejasi amalda «Ko'proq server qo'shing: kecha serverlarimiz xotira yetmay qolgan edi» degan mazmunda bo'lgan har qanday xizmat</dt> <dd>Sig'im rejalari yetarlicha kelajakka qaratilgan bo'lishi kerak. Agar tizim modelingiz serverlarga 2 GB kerak bo'lishini bashorat qilsa, qisqa muddatda o'tgan yuklama testi (oxirgi ishga tushirishda 1.99 GB ko'rsatgan) tizim sig'imi yetarli holatda ekanligini anglatmaydi.</dd> <dt>Faqat uzilishga sabab bo'lgan muayyan o'zgarishlarni orqaga qaytarish bo'yicha harakat elementlariga ega postmortemlar</dt> <dd>Masalan, «Oqim vaqt chegarasini yana 60 soniyaga qaytaring» o'rniga, «Nega promo videolarimizning birinchi megabaytini olish ba'zan 60 soniya oladi, buni aniqlang» kabi harakat elementlari bo'lishi kerak.</dd> <dt>Har qanday xizmatning muhim komponenti, unga oid savollarga mavjud SRE'lar «Biz bu haqda hech narsa bilmaymiz; buni dasturchilar egallaydi» deb javob beradigan holat</dt> <dd>Komponent uchun qabul qilinadigan on-call qo'llab-quvvatlashni ta'minlash uchun siz kamida u buzilganda oqibatlarini va muammolarni tuzatish uchun zarur shoshilinchlikni bilishingiz kerak.</dd> </dl>
+<h3 id="phase-2-sharing-context-JMsQUZ">2-bosqich: Kontekstni ulashish</h3>
+<p>Jamoaning dinamikasi va og'riqli nuqtalarini aniqlaganingizdan so'ng, postmortemlar kabi eng yaxshi amaliyotlar orqali va toil manbalarini aniqlash hamda ularni eng samarali bartaraf etish yo'llarini topish orqali yaxshilanish uchun zamin yarating.</p>
+<h4 id="write-a-good-postmortem-for-the-team-ZKsnIzUg">Jamoa uchun yaxshi postmortem yozish</h4>
+<p>Postmortemlar jamoaning umumiy fikrlash tarzi haqida ko'p ma'lumot beradi. Sog'lom bo'lmagan jamoalar o'tkazadigan postmortemlar ko'pincha samarasiz bo'ladi. Ba'zi jamoa a'zolari postmortemlarni jazolovchi yoki hatto foydasiz deb hisoblashi mumkin. Postmortem arxivlarini ko'rib chiqib, yaxshilash uchun izohlar qoldirishga vasvasaga tushishingiz mumkin, lekin bunday qilish jamoaga yordam bermaydi. Aksincha, bu mashq jamoani himoyaviy holatga solib qo'yishi mumkin.</p>
+<p>Oldingi xatolarni tuzatishga urinish o'rniga, keyingi postmortemning mas'uliyatini o'z zimmangizga oling. Siz jamoada bo'lgan vaqtingizda <em>albatta</em> uzilish yuz beradi. Agar siz navbatchi bo'lmasangiz, on-call SRE bilan birgalikda ayblamaydigan (blameless), yaxshi postmortem yozing. Bu hujjat SRE modeliga o'tish jamoaga qanday foyda keltirishini namoyish etish imkoniyatidir: dasturiy xatolarni doimiyroq tuzatish uzilishlarning jamoa a'zolarining vaqtiga ta'sirini kamaytiradi.</p>
+<p>Yuqorida aytilganidek, «Nega men?» kabi javoblarga duch kelishingiz mumkin. Bu munosabat, ayniqsa, jamoa postmortem jarayonini qasoskorlik deb hisoblaganda kuchayadi. Bu qarash «Yomon olma» nazariyasiga (Bad Apple Theory) ishonishdan kelib chiqadi: tizim yaxshi ishlayapti, agar biz barcha yomon olmalarni va ularning xatolarini yo'q qilsak, tizim yaxshi ishlashda davom etadi. «Yomon olma» nazariyasi bir necha soha, jumladan aviatsiya xavfsizligi bo'yicha dalillar <a data-type="xref" href="https://sre.google/sre-book/bibliography/#Dek14" rel="noopener" target="_blank">[Dek14]</a> bilan isbotlanganidek, asossizdir. Siz bu noto'g'riligini ta'kidlashingiz kerak. Postmortem uchun eng samarali ifoda: «Bir nechta nozik o'zaro ta'sirga ega har qanday tizimda xatolar muqarrar. Siz navbatchi edingiz va men sizga to'g'ri ma'lumot bilan to'g'ri qaror qabul qilishingizga ishonaman. Iltimos, har bir vaqt nuqtasida nima o'ylaganingizni yozib qoldiring, shunda tizim sizni qayerda chalg'itganini va kognitiv talablar qayerda haddan tashqari yuqori bo'lganini bilib olishimiz mumkin», deyish.</p>
+<h4 id="sort-fires-according-to-type-zVsbtDU7">Yong'inlarni turiga ko'ra saralash</h4>
+<p>Bu soddalashtirilgan modelda ikki turdagi yong'in bor:</p>
+<ul> <li>Ba'zi yong'inlar bo'lmasligi kerak. Ular odatda ops ishi yoki toil deb ataladigan narsani keltirib chiqaradi (qarang: <a data-type="xref" href="05.html">Toil'ni bartaraf etish</a>).</li> <li>Stress va/yoki shiddatli yozishni keltirib chiqaradigan boshqa yong'inlar aslida ishning bir qismidir.</li> </ul>
+<p>Ikkala holatda ham jamoa yong'inni nazorat qilish uchun vositalar yaratishi kerak.</p>
+<p>Jamoaning yong'inlarini toil va toil bo'lmaganlarga saralang. Tugatgach, ro'yxatni jamoaga taqdim eting va har bir yong'in nima uchun avtomatlashtirilishi kerak bo'lgan ish yoki xizmatni ishlatishning maqbul xarajati ekanligini aniq tushuntiring.</p>
+<h3 id="phase-3-driving-change-9pskCr">3-bosqich: O'zgarishni boshqarish</h3>
+<p>Jamoa salomatligi — bu jarayon. Shu sababli uni qahramonona harakatlar bilan hal qilib bo'lmaydi. Jamoaning o'zini o'zi boshqarishini ta'minlash uchun siz ularga ideal SRE hamkorligi haqida to'g'ri tasavvur shakllantirishda yordam berishingiz mumkin.</p>
+<div data-type="note" id="id-7MUEIMC7"> <h6>Eslatma</h6> <p>Odamlar gomeostazni yaxshi saqlay oladi, shuning uchun <em>to'g'ri boshlang'ich sharoitlarni yaratishga (yoki tiklashga) va sog'lom tanlovlar qilish uchun zarur bo'lgan kichik tamoyillar to'plamini o'rgatishga e'tibor qarating</em>.</p> </div>
+<h4 id="start-with-the-basics-yDsgtoCL">Asoslardan boshlang</h4>
+<p>SRE va an'anaviy ops modeli o'rtasidagi farqni tushunishda qiynalayotgan jamoalar odatda jamoaning kodi, jarayonlari yoki madaniyatining ayrim jihatlari nima uchun ularni bezovta qilayotganini ifodalay olmaydi. Bu masalalarni birma-bir hal qilishga urinish o'rniga, <a data-type="xref" href="01.html">Kirish</a> va <a data-type="xref" href="06.html">Taqsimlangan tizimlarni monitoring qilish</a> boblarida bayon etilgan tamoyillardan boshlab ishlang.</p>
+<p>Jamoa uchun birinchi maqsadingiz, agar u hali mavjud bo'lmasa, xizmat darajasi maqsadini (SLO) yozish bo'lishi kerak. SLO muhim, chunki u uzilishlarning ta'sirini, shuningdek, jarayon o'zgarishi qanchalik muhim bo'lishi mumkinligini miqdoriy jihatdan o'lchaydi. SLO jamoani reaktiv ops ishidan sog'lom, uzoq muddatli SRE yo'nalishiga o'tkazishdagi, ehtimol, eng muhim vosita hisoblanadi. Agar bu kelishuv yo'q bo'lsa, ushbu bobdagi boshqa maslahatlarning hech biri foydali bo'lmaydi. <em>Agar SLO'siz jamoada o'zingizni topsangiz, avval <a data-type="xref" href="04.html">Xizmat darajasi maqsadlari</a> bobini o'qing, so'ng texnik rahbarlar va menejmentni bir xonaga yig'ib, hakamlik qilishni boshlang.</em></p>
+<h4 id="get-help-clearing-kindling-V7sohnCW">Yonuvchi materialni tozalashda yordam so'rash</h4>
+<p>Aniqlangan muammolarni o'zingiz darhol tuzatish istagi kuchli bo'lishi mumkin. Iltimos, bu istakka qarshi turing, chunki buni qilish «o'zgarishlar kiritish boshqalarning ishi» degan qarashni mustahkamlaydi. Buning o'rniga quyidagi qadamlarni bajaring:</p>
+<ol> <li>Bitta jamoa a'zosi bajarishi mumkin bo'lgan foydali ishni toping.</li> <li>Bu ishning postmortemdagi muammoni <em>doimiy ravishda</em> qanday hal qilishini aniq tushuntiring. Hatto sog'lom jamoalar ham qisqa muddatli harakat elementlarini yaratishi mumkin.</li> <li>Kod o'zgarishlari va hujjat tahrirlari uchun reviewer bo'ling.</li> <li>Ikki-uchta muammo uchun takrorlang.</li> </ol>
+<p>Qo'shimcha muammoni aniqlaganingizda, uni jamoa ko'rib chiqishi uchun bug report yoki hujjatga joylashtiring. Bu ikki maqsadga xizmat qiladi: ma'lumotni tarqatadi va jamoa a'zolarini hujjat yozishga undaydi (hujjatlar ko'pincha deadline bosimining birinchi qurboni bo'ladi). Har doim o'z fikrlashingizni tushuntiring va yaxshi hujjatlar jamoaning eski xatolarni biroz boshqacha kontekstda takrorlamasligini ta'minlashini ta'kidlang.</p>
+<h4 id="explain-your-reasoning-rWsJT0Cb">Fikrlashingizni tushuntiring</h4>
+<p>Jamoa o'z ruhini tiklab, taklif qilgan o'zgarishlaringizning asoslarini tushunib olgach, dastlab <a href="29.html">ops overload</a>ga olib kelgan kundalik qarorlarni hal qilishga o'ting. Bu harakatga qarshi chiqishlarga tayyor bo'ling. Omad kulsa, qarshilik shunday bo'ladi: «Tushuntiring. Hozir. Haftalik production yig'ilishining o'rtasida».</p>
+<p>Omadsizlik bo'lsa, hech kim tushuntirish talab qilmaydi. Bu muammodan butunlay qochish uchun, kimdir so'ramasa ham, barcha qarorlaringizni tushuntiring. Takliflaringizni asoslab turgan tamoyillarga murojaat qiling. Bu jamoaning mental modelini shakllantirishga yordam beradi. <em>Siz ketganingizdan keyin jamoa dizayn yoki changelist bo'yicha sizning izohingiz qanday bo'lishini oldindan aytib bera olishi kerak.</em> Agar fikrlashingizni tushuntirmasangiz yoki yomon tushuntirsangiz, jamoa o'sha befarq xulq-atvorga taqlid qilish xavfi bor, shuning uchun aniq bo'ling.</p>
+<p>Qaror haqida to'liq tushuntirishga misollar:</p>
+<ul> <li>«Men so'nggi relizni tests yomon bo'lgani uchun to'xtatmayapman. To'xtatayotganimning sababi — biz relizlar uchun belgilagan xatolik byudjeti (error budget) tugagan».</li> <li>«Relizlar rollback-xavfsiz bo'lishi kerak, chunki bizning SLO'miz qattiq. Bu SLO'ga erishish uchun tiklanishgacha bo'lgan o'rtacha vaqt (mean time to recovery) qisqa bo'lishi kerak, shuning uchun rollbackdan oldin chuqur tashxis qo'yish realistik emas».</li> </ul>
+<p>Qaror haqida yetarli bo'lmagan tushuntirishga misollar:</p>
+<ul> <li>«Har bir server o'zining routing konfiguratsiyasini yaratishi xavfsiz deb o'ylamayman, chunki uni ko'ra olmaymiz».</li> </ul>
+<p>Bu qaror, ehtimol, to'g'ri, lekin asoslash yomon (yoki yomon tushuntirilgan). Jamoa fikringizni o'qiy olmaydi, shuning uchun ular kuzatilgan yomon fikrlashga taqlid qilishi juda mumkin. Buning o'rniga shunday deng: «[…] xavfli, chunki o'sha koddagi xato butun xizmatda korrelyatsiyalangan nosozlikka olib kelishi mumkin, va qo'shimcha kod rollbackni sekinlashtirishi mumkin bo'lgan xatolar manbai hisoblanadi».</p>
+<ul> <li>«Avtomatlashtirish konfliktli deploy uchraganda to'xtab qolishi kerak».</li> </ul>
+<p>Oldingi misol kabi, bu tushuntirish ehtimol to'g'ri, lekin yetarli emas. Buning o'rniga shunday deng: «[…] chunki biz barcha o'zgarishlar avtomatlashtirish orqali o'tadi, degan soddalashtirilgan taxminni qabul qilganmiz, va kimdir aniq bu qoidani buzgan. Agar bu tez-tez yuz bersa, tartibsiz o'zgarish manbalarini aniqlab, ularni yo'q qilishimiz kerak».</p>
+<h4 id="ask-leading-questions-wPs1c0Cj">Yo'naltiruvchi savollar bering</h4>
+<p>Yo'naltiruvchi savollar — bu tuzoqli savollar emas. SRE jamoasi bilan gaplashganda, odamlarni asosiy tamoyillar haqida o'ylashga undaydigan savollar bering. Bu xatti-harakatni <em>siz</em> namoyish etishingiz ayniqsa qimmatli, chunki ta'rifga ko'ra, ops rejimidagi jamoa o'z a'zolaridan kelgan bunday fikrlashni rad etadi. Siz turli siyosat masalalari bo'yicha fikrlashingizni bir muncha vaqt tushuntirganingizdan keyin, bu amaliyot jamoaning SRE falsafasini tushunishini mustahkamlaydi.</p>
+<p>Yo'naltiruvchi savollarga misollar:</p>
+<ul> <li>«TaskFailures alerti tez-tez ishga tushishini ko'ryapman, lekin on-call muhandislar odatda bu alertga javob berish uchun hech narsa qilmaydi. Bu SLO'ga qanday ta'sir qiladi?»</li> <li>«Bu turnup protsedurasi juda murakkab ko'rinadi. Nega xizmatning yangi instansiyasini yaratishda yangilanishi kerak bo'lgan shuncha ko'p konfiguratsiya fayllari borligini bilasizmi?»</li> </ul>
+<p>Yo'naltiruvchi bo'lmagan savollarga misollar:</p>
+<ul> <li>«Bu eski, to'xtab qolgan relizlarning hammasi nima bo'ldi?»</li> <li>«Nega Frobnitzer shuncha ko'p ish qiladi?»</li> </ul>
+<h3 id="conclusion-ZKsdsY">Xulosa</h3>
+<p>Ushbu bobda bayon etilgan tamoyillarga amal qilish SRE jamoasiga quyidagilarni beradi:</p>
+<ul> <li>Nima uchun o'zgarish kerakligi haqida texnik, ehtimol miqdoriy nuqtai nazar.</li> <li>O'zgarish qanday ko'rinishga ega bo'lishi haqida kuchli namuna.</li> <li>SRE tomonidan qo'llaniladigan «xalq donoligi» (folk wisdom) ko'pchiligi uchun mantiqiy tushuntirish.</li> <li>Yangi vaziyatlarni masshtablanadigan tarzda hal qilish uchun zarur bo'lgan asosiy tamoyillar.</li> </ul>
+<p>Sizning yakuniy vazifangiz — harakatdan keyingi hisobot (after-action report) yozish. Bu hisobot sizning nuqtai nazaringizni, misollaringizni va tushuntirishlaringizni takrorlashi kerak. Shuningdek, jamoa siz o'rgatganlarni amalda qo'llashi uchun ularga bir qancha harakat elementlarini taqdim etishi kerak. Hisobotni postvitam<sup><a data-type="noteref" href="#id-p8BuzSWtjs2" id="id-p8BuzSWtjs2-marker">145</a></sup> sifatida tuzishingiz mumkin: muvaffaqiyatga olib kelgan har bir bosqichdagi muhim qarorlarni tushuntirish orqali.<a data-type="indexterm" id="id-KnCdFat7s8"></a></p>
+<p>Hamkorlikning asosiy qismi endi yakunlandi. Hamkorlik topshirig'i tugagach, dizayn va kod reviewlarida ishtirok etishga tayyor bo'lib turing. Keyingi bir necha oy davomida jamoani kuzatib boring, toki ular sig'imni rejalashtirish, favqulodda javob berish va relizni bosqichma-bosqich joriy etish jarayonlarini asta-sekin yaxshilayotganiga ishonch hosil qiling.</p>
+<p data-type="footnote" id="id-p8BuzSWtjs2"><sup><a href="#id-p8BuzSWtjs2-marker">145</a></sup>Postmortemdan farqli o'laroq.</p>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="29.html"><small>← Oldingi bob</small><span>29. Uzilishlar (interrupts) bilan ishlash</span></a><a class="next" href="31.html"><small>Keyingi bob →</small><span>31. SRE&#x27;da muloqot va hamkorlik</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

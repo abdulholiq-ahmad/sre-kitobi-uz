@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9-bob. Soddalik — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li class="current"><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">II qism · Tamoyillar</div>
+<h1><span class="chnum">9-bob</span>Soddalik</h1>
+<div class="orig-title">Simplicity · ~7 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h2"><a href="#system-stability-versus-agility">Tizim barqarorligi va chaqqonlik</a></li><li class="h2"><a href="#the-virtue-of-boring">Zerikarli bo&#x27;lishning fazilati</a></li><li class="h2"><a href="#i-won-t-give-up-my-code">Kodimdan voz kechmayman!</a></li><li class="h2"><a href="#the-negative-lines-of-code-metric">«Manfiy kod qatorlari» ko&#x27;rsatkichi</a></li><li class="h2"><a href="#minimal-apis">Minimal API&#x27;lar</a></li><li class="h2"><a href="#modularity">Modulyarlik</a></li><li class="h2"><a href="#release-simplicity">Release soddaligi</a></li><li class="h2"><a href="#a-simple-conclusion">Oddiy xulosa</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Max Luebbe<br/>Muharrir: Tim Harvey</p>
+<blockquote> <p class="quote">Ishonchlilikning narxi — bu eng yuqori darajadagi soddalikka intilishdir.</p> <p class="quote-author">C.A.R. Hoare, Tyuring mukofoti ma'ruzasi</p> </blockquote>
+<p>Dasturiy tizimlar tabiatan dinamik va barqaror emas.<sup><a href="#id-BWDujIehq" id="id-BWDujIehq-marker">38</a></sup> Dasturiy tizim faqat bo'shliqda mukammal barqaror bo'lishi mumkin. Kod bazasini o'zgartirishni to'xtatsak, yangi xatolar kiritishni ham to'xtatamiz. Agar pastki qatlamdagi apparat yoki kutubxonalar hech qachon o'zgarmasa, bu komponentlar ham xato kiritmaydi. Agar joriy foydalanuvchilar bazasini muzlatib qo'ysak, tizimni hech qachon kengaytirishimizga to'g'ri kelmaydi. Aslida, tizimlarni boshqarishga SRE yondashuvining qisqacha xulosasi shu: «Kun oxirida bizning vazifamiz tizimda chaqqonlik va barqarorlikni muvozanatda saqlashdir.»<sup><a href="#id-MJbuJtOhb" id="id-MJbuJtOhb-marker">39</a></sup></p>
+<h2 id="system-stability-versus-agility">Tizim barqarorligi va chaqqonlik</h2>
+<p>Ba'zan barqarorlikni chaqqonlik uchun qurbon qilish oqilona bo'ladi. Men ko'pincha noma'lum muammo sohasiga «exploratory coding» (tajribaviy kodlash) orqali yondashganman — ya'ni men yozadigan har bir kodga aniq muddat belgilab, bajarayotgan vazifamni haqiqatan tushunish uchun bir marta urinib, muvaffaqiyatsizlikka uchrashga tayyor bo'lib ishlayman. Muddati tugaydigan kod test qamrovi va release boshqaruvida ancha erkin bo'lishi mumkin, chunki u hech qachon production'ga chiqarilmaydi va foydalanuvchilar uni ko'rmaydi.</p>
+<p>Production dasturiy tizimlarining aksariyati uchun biz barqarorlik va chaqqonlikning muvozanatli aralashmasini istaymiz. SRE'lar dasturiy ta'minotni ishonchliroq qiladigan protseduralar, amaliyotlar va vositalar yaratish ustida ishlaydi. Shu bilan birga, SRE'lar bu ishning dasturchilar chaqqonligiga imkon qadar kam ta'sir qilishini ta'minlaydi. Aslida, SRE tajribasi shuni ko'rsatdiki, ishonchli jarayonlar dasturchilar chaqqonligini oshiradi: tez va ishonchli <a href="02.html">production dasturiy tizimlari</a>dagi rollout'lar production'dagi o'zgarishlarni ko'rishni osonlashtiradi. Natijada, xato yuzaga chiqqanda, uni topib tuzatish kamroq vaqt oladi. Ishonchlilikni dasturlash jarayoniga o'rnatish dasturchilarga e'tiborini eng muhim narsaga — o'z dasturi va tizimlarining funksionalligi va ishlashiga qaratish imkonini beradi.</p>
+<h2 id="the-virtue-of-boring">Zerikarli bo'lishning fazilati</h2>
+<p>Hayotdagi deyarli hamma narsadan farqli o'laroq, dasturiy ta'minotda «zerikarli» bo'lish aslida ijobiy xususiyat! Biz dasturlarimiz spontan va qiziqarli bo'lishini istamaymiz; ular ssenariyga rioya qilib, biznes maqsadlarini bashorat qilinadigan tarzda bajarishini istaymiz. Google muhandisi Robert Muth so'zlari bilan aytganda: «Detektiv hikoyadan farqli o'laroq, hayajon, shubha va topishmoqlarning yo'qligi aslida manba kodining istalgan xususiyatidir.» Production'dagi kutilmagan holatlar SRE'ning eng katta dushmanidir.</p>
+<p>Fred Brooks o'zining «No Silver Bullet» essesida <a href="https://sre.google/sre-book/bibliography/#Bro95" rel="noopener" target="_blank">[Bro95]</a> taklif qilganidek, asosiy (essential) murakkablik va tasodifiy (accidental) murakkablik o'rtasidagi farqni hisobga olish juda muhim. Essential complexity — berilgan vaziyatda muammo ta'rifidan olib tashlab bo'lmaydigan, vaziyatga xos murakkablik. Accidental complexity esa ancha moslashuvchan bo'lib, muhandislik mehnati bilan bartaraf etilishi mumkin. Masalan, veb-server yozish sahifalarni tez xizmat qilishning asosiy murakkabligi bilan bog'liq. Ammo veb-serverni Java'da yozsak, garbage collection'ning ish faoliyatiga ta'sirini kamaytirishga harakat qilganimizda tasodifiy murakkablik kiritishimiz mumkin.</p>
+<p>Tasodifiy murakkablikni kamaytirishga intilib, SRE jamoalari quyidagilarni qilishi kerak:</p>
+<ul> <li>Tizimlarida tasodifiy murakkablik paydo bo'lganda, unga qarshi chiqish</li> <li>O'zlari qabul qilgan va operatsion mas'uliyatini o'z zimmalariga olgan tizimlardagi murakkablikni doimiy ravishda yo'q qilishga intilish</li> </ul>
+<h2 id="i-won-t-give-up-my-code">Kodimdan voz kechmayman!</h2>
+<p>Muhandislar o'z yaratmalariga ko'pincha hissiy bog'lanib qolgan insonlar bo'lgani uchun, manba daraxtini katta hajmda tozalash bo'yicha to'qnashuvlar kamdan-kam emas. Ba'zilar e'tiroz bildiradi: «Kod keyinroq kerak bo'lib qolsa-chi?» «Nega kodni shunchaki izohga olib qo'ymaymiz, keyinchalik osongina qayta qo'shish uchun?» yoki «Nega kodni o'chirish o'rniga bayroqcha (flag) bilan cheklamaymiz?» Bular barchasi yomon takliflar. Source control tizimlari o'zgarishlarni qaytarishni osonlashtiradi, yuzlab qator izohlangan kod esa chalg'ituvchi va chalkashlik keltirib chiqaradi (ayniqsa manba fayllari rivojlanishda davom etganda). Hech qachon bajarilmaydigan, doim o'chirilgan bayroq bilan cheklangan kod esa metaforik vaqt bombasi bo'lib, uning portlashi, masalan, Knight Capital'da og'riqli tajriba bilan isbotlangani kabi, kutib turadi (qarang: «Order In the Matter of Knight Capital Americas LLC» <a href="https://sre.google/sre-book/bibliography/#Sec13" rel="noopener" target="_blank">[Sec13]</a>).</p>
+<p>Haddan oshib ketgan bo'lib tuyulsa ham, 24/7 mavjud bo'lishi kutilayotgan veb-xizmatni ko'z oldimizga keltiring: ma'lum darajada, yozilgan har bir yangi kod qatori — bu javobgarlik (liability). SRE shunday amaliyotlarni targ'ib qiladiki, ular kodning barchasi aniq maqsadga ega bo'lishiga ko'proq imkon beradi. Masalan: kod biznes maqsadlarini haqiqatan ham qo'llab-quvvatlashini tekshirish, o'lik kodni muntazam olib tashlash va barcha test darajalariga ortiqcha (bloat) kodni aniqlashni kiritish.</p>
+<h2 id="the-negative-lines-of-code-metric">«Manfiy kod qatorlari» ko'rsatkichi</h2>
+<p>«Software bloat» (dasturiy ta'minotning shishib ketishi) atamasi dasturiy ta'minotning doimiy qo'shimcha funksiyalar oqimi tufayli vaqt o'tishi bilan sekinroq va kattaroq bo'lib borish tendensiyasini tavsiflash uchun ishlatilgan. Shishib ketgan dasturiy ta'minot intuitiv ravishda istalmagan ko'rinsa-da, uning salbiy tomonlari SRE nuqtai nazaridan qaralganda yanada aniqroq ko'rinadi: loyihada o'zgartirilgan yoki qo'shilgan har bir kod qatori yangi nuqsonlar va xatolar kiritish imkoniyatini yaratadi. Kichik loyiha tushunish va test qilish osonroq, ko'pincha esa kamroq nuqsonga ega bo'ladi. Shu nuqtai nazarni nazarda tutib, loyihaga yangi funksiyalar qo'shish istagi paydo bo'lganda, ehtiyotkorlik bilan yondashishimiz kerak. Men hayotimdagi eng qoniqarli kodlash ishlarimdan ba'zilari — endi foydali bo'lmay qolgan minglab qator kodni bir vaqtda o'chirish bo'lgan.</p>
+<h2 id="minimal-apis">Minimal API'lar</h2>
+<p>Fransuz shoiri Antuan de Sent-Ekzyuperi yozgan: «Kamolotga erishiladi, qo'shadigan narsa qolmagan paytda emas, balki olib tashlaydigan narsa qolmagan paytda» <a href="https://sre.google/sre-book/bibliography/#Sai39" rel="noopener" target="_blank">[Sai39]</a>. Bu tamoyil dasturiy ta'minotni loyihalash va qurishga ham tegishli. API'lar bu qoidaga nima uchun amal qilish kerakligini ayniqsa aniq ko'rsatadi.</p>
+<p>Aniq, minimal API'lar yozish dasturiy tizimda soddalikni boshqarishning muhim jihatidir. API iste'molchilariga qancha kam metod va argument taqdim etsak, bu API shuncha tushunarli bo'ladi va biz shu metodlarni imkon qadar yaxshi qilishga ko'proq kuch sarflay olamiz. Yana bir takrorlanuvchi mavzu paydo bo'ladi: ma'lum muammolarni o'z zimmamizga olmaslikka ongli qaror qilish asosiy muammoimizga e'tibor qaratish va aniq yaratmoqchi bo'lgan yechimlarni sezilarli darajada yaxshilash imkonini beradi. Dasturiy ta'minotda kam — ko'proqdir! Kichik, sodda API odatda yaxshi tushunilgan muammoning belgisi hamdir.</p>
+<h2 id="modularity">Modulyarlik</h2>
+<p>API'lar va yagona binary'lardan tashqariga kengayganda, ob'ektga yo'naltirilgan dasturlashga tegishli ko'plab amaliy qoidalar taqsimlangan tizimlarni loyihalashga ham tegishli bo'ladi. Tizimning qismlarini alohida o'zgartira olish qobiliyati qo'llab-quvvatlanadigan tizim yaratish uchun muhimdir. Xususan, binary'lar orasidagi yoki binary va konfiguratsiya orasidagi kuchsiz bog'liqlik (loose coupling) — bu ham dasturchilar chaqqonligini, ham tizim barqarorligini bir vaqtda oshiradigan soddalik naqshidir. Agar katta tizimning komponenti bo'lgan dasturda xato topilsa, bu xatoni tizimning qolgan qismidan mustaqil ravishda tuzatib, production'ga chiqarish mumkin.</p>
+<p>API'lar taqdim etadigan modulyarlik oddiy tuyulishi mumkin, ammo modulyarlik tushunchasi API'larga kiritiladigan o'zgarishlarga ham tegishli ekani unchalik sezilmaydi. Hatto bitta API o'zgarishi dasturchilarni butun tizimni qayta qurishga va yangi xatolar kiritish xavfiga majbur qilishi mumkin. API'larni versiyalash dasturchilarga, tizim bog'liq bo'lgan versiyadan foydalanishni davom ettirgan holda, yangi versiyaga xavfsiz va o'ylangan tarzda o'tish imkonini beradi. Release ritmi tizim bo'ylab turlicha bo'lishi mumkin — har safar yangi funksiya qo'shilganda yoki yaxshilanganda butun tizimni production'ga to'liq chiqarish shart emas.</p>
+<p>Tizim murakkablashgani sari, API'lar va binary'lar o'rtasidagi mas'uliyatlarni ajratish tobora muhimroq bo'ladi. Bu ob'ektga yo'naltirilgan class dizayni bilan to'g'ridan-to'g'ri o'xshashlik: bog'liq bo'lmagan funksiyalarni o'z ichiga olgan «grab bag» (aralash) class yozish yomon amaliyot bo'lgani kabi, «util» yoki «misc» binary yaratib production'ga qo'yish ham yomon amaliyotdir. Yaxshi loyihalangan taqsimlangan tizim har biri aniq va chegaralangan maqsadga ega bo'lgan komponentlardan iborat bo'ladi.</p>
+<p>Modulyarlik tushunchasi ma'lumot formatlariga ham tegishli. Google'ning protocol buffers<sup><a href="#id-0vYuXSLhXCk" id="id-0vYuXSLhXCk-marker">40</a></sup> dizaynining markaziy kuchli tomonlaridan va maqsadlaridan biri orqaga va oldinga moslashuvchan wire format (uzatish formati) yaratish edi.</p>
+<h2 id="release-simplicity">Release soddaligi</h2>
+<p>Oddiy release'lar odatda murakkab release'lardan yaxshiroq. Bir vaqtning o'zida chiqarilgan o'zgarishlar to'plamidan ko'ra bitta o'zgarishning ta'sirini o'lchash va tushunish ancha osonroq. Agar tizimga bir vaqtda 100 ta bog'liq bo'lmagan o'zgarish chiqarilsa va ishlash yomonlashsa, qaysi o'zgarishlar ishlashga ta'sir qilganini va qanday ta'sir qilganini aniqlash katta harakat yoki qo'shimcha instrumentatsiyani talab qiladi. Agar release kichikroq to'plamlarda amalga oshirilsa, katta tizim ichida har bir kod o'zgarishini alohida tushuna olganimiz uchun tezroq va ishonchliroq harakat qilishimiz mumkin. Bu release yondashuvini mashinaviy o'qitishdagi gradient descent (gradiyentli tushish) bilan solishtirish mumkin: unda optimal yechimni kichik qadamlar bilan topamiz va har bir o'zgarish yaxshilanishga yoki pasayishga olib kelishini tekshiramiz.</p>
+<h2 id="a-simple-conclusion">Oddiy xulosa</h2>
+<p>Bu bob bir mavzuni qayta-qayta takrorladi: <a href="https://sre.google/workbook/simplicity/" rel="noopener" target="_blank">dasturiy ta'minot soddaligi</a> ishonchlilikning zaruriy shartidir. Berilgan vazifaning har bir bosqichini soddalashtirishni o'ylaganimizda, biz dangasalik qilayotganimiz yo'q. Aksincha, aslida nimaga erishmoqchi ekanimizni va buni eng oson qanday qilish mumkinligini aniqlashtiramiz. Har safar «yo'q» deganimizda, innovatsiyani cheklamayapmiz; biz muhitni chalg'ituvchi narsalardan tozalab, diqqatni innovatsiyaga qaratib turamiz va haqiqiy muhandislik davom etadi.</p>
+<div> <p id="id-BWDujIehq"><sup><a href="#id-BWDujIehq-marker">38</a></sup>Bu umuman olganda murakkab tizimlar uchun ko'pincha to'g'ri keladi; qarang: <a href="https://sre.google/sre-book/bibliography/#Per99" rel="noopener" target="_blank">[Per99]</a> va <a href="https://sre.google/sre-book/bibliography/#Coo00" rel="noopener" target="_blank">[Coo00]</a>.</p> <p id="id-MJbuJtOhb"><sup><a href="#id-MJbuJtOhb-marker">39</a></sup>Men SRE bo'lgan vaqtlarda, mening sobiq menejerim Johan Anderson tomonidan o'ylab topilgan.</p> <p id="id-0vYuXSLhXCk"><sup><a href="#id-0vYuXSLhXCk-marker">40</a></sup>Protocol buffers, shuningdek «protobufs» deb ham ataladi, bu strukturalangan ma'lumotlarni serializatsiya qilishning tilga va platformaga bog'liq bo'lmagan, kengaytiriladigan mexanizmidir. Batafsil ma'lumot uchun qarang: <a href="https://developers.google.com/protocol-buffers/docs/overview#a-bit-of-history" rel="noopener" target="_blank"><em>https://developers.google.com/protocol-buffers/docs/overview#a-bit-of-history</em></a>.</p> </div>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="08.html"><small>← Oldingi bob</small><span>8. Release muhandisligi</span></a><a class="next" href="10.html"><small>Keyingi bob →</small><span>10. Amaliy ogohlantirish tizimi</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SRE kitobi — o&#x27;zbekcha tarjima</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="home">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<section class="hero">
+<h1>Site Reliability Engineering</h1>
+<p class="sub">Google SRE muhandislari qanday qilib production tizimlarini ishlatishadi</p>
+<p class="lead">Bu — Betsy Beyer, Chris Jones, Jennifer Petoff va Niall Richard Murphy tahriri ostida chiqqan Google SRE kitobining <b>1-bobdan 33-bobgacha</b> bo'lgan qismining o'zbekcha tarjimasi. Hamma boblar to'liq tarjima qilingan: rasmlar, jadvallar, izohlar va yon-yoqdagi maxsus bloklar (sidebar) ham joyida.</p>
+<p class="meta">33 bob · ~134,158 so'z · taxminan 12.4 soatlik o'qish</p>
+<p><a class="btn" href="01.html">1-bobdan boshlash →</a></p>
+</section>
+<section class="part-block"><h2><span>I qism</span> Kirish</h2><div class="cards"><a class="card" href="01.html"><span class="cnum">1</span><span class="ctext"><b>Kirish</b><small>Introduction</small></span><span class="cmin">19 daq.</span></a><a class="card" href="02.html"><span class="cnum">2</span><span class="ctext"><b>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</b><small>The Production Environment at Google, from the Viewpoint of an SRE</small></span><span class="cmin">15 daq.</span></a></div></section><section class="part-block"><h2><span>II qism</span> Tamoyillar</h2><div class="cards"><a class="card" href="03.html"><span class="cnum">3</span><span class="ctext"><b>Xatarni qabul qilish</b><small>Embracing Risk</small></span><span class="cmin">20 daq.</span></a><a class="card" href="04.html"><span class="cnum">4</span><span class="ctext"><b>Xizmat darajasi maqsadlari</b><small>Service Level Objectives</small></span><span class="cmin">18 daq.</span></a><a class="card" href="05.html"><span class="cnum">5</span><span class="ctext"><b>Toil&#x27;ni bartaraf etish</b><small>Eliminating Toil</small></span><span class="cmin">10 daq.</span></a><a class="card" href="06.html"><span class="cnum">6</span><span class="ctext"><b>Taqsimlangan tizimlarni monitoring qilish</b><small>Monitoring Distributed Systems</small></span><span class="cmin">21 daq.</span></a><a class="card" href="07.html"><span class="cnum">7</span><span class="ctext"><b>Google&#x27;da avtomatlashtirishning evolyutsiyasi</b><small>The Evolution of Automation at Google</small></span><span class="cmin">33 daq.</span></a><a class="card" href="08.html"><span class="cnum">8</span><span class="ctext"><b>Release muhandisligi</b><small>Release Engineering</small></span><span class="cmin">15 daq.</span></a><a class="card" href="09.html"><span class="cnum">9</span><span class="ctext"><b>Soddalik</b><small>Simplicity</small></span><span class="cmin">7 daq.</span></a></div></section><section class="part-block"><h2><span>III qism</span> Amaliyotlar</h2><div class="cards"><a class="card" href="10.html"><span class="cnum">10</span><span class="ctext"><b>Amaliy ogohlantirish tizimi</b><small>Practical Alerting</small></span><span class="cmin">25 daq.</span></a><a class="card" href="11.html"><span class="cnum">11</span><span class="ctext"><b>Navbatchilik (On-Call)</b><small>Being On-Call</small></span><span class="cmin">15 daq.</span></a><a class="card" href="12.html"><span class="cnum">12</span><span class="ctext"><b>Samarali nosozliklarni topish va bartaraf etish</b><small>Effective Troubleshooting</small></span><span class="cmin">28 daq.</span></a><a class="card" href="13.html"><span class="cnum">13</span><span class="ctext"><b>Favqulodda vaziyatlarga javob berish</b><small>Emergency Response</small></span><span class="cmin">16 daq.</span></a><a class="card" href="14.html"><span class="cnum">14</span><span class="ctext"><b>Hodisalarni boshqarish</b><small>Managing Incidents</small></span><span class="cmin">11 daq.</span></a><a class="card" href="15.html"><span class="cnum">15</span><span class="ctext"><b>Postmortem madaniyati: xatolardan o&#x27;rganish</b><small>Postmortem Culture: Learning from Failure</small></span><span class="cmin">10 daq.</span></a><a class="card" href="16.html"><span class="cnum">16</span><span class="ctext"><b>Uzilishlarni kuzatib borish</b><small>Tracking Outages</small></span><span class="cmin">8 daq.</span></a><a class="card" href="17.html"><span class="cnum">17</span><span class="ctext"><b>Ishonchlilikni sinash</b><small>Testing for Reliability</small></span><span class="cmin">39 daq.</span></a><a class="card" href="18.html"><span class="cnum">18</span><span class="ctext"><b>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</b><small>Software Engineering in SRE</small></span><span class="cmin">32 daq.</span></a><a class="card" href="19.html"><span class="cnum">19</span><span class="ctext"><b>Frontend darajasida yuklamani taqsimlash</b><small>Load Balancing at the Frontend</small></span><span class="cmin">12 daq.</span></a><a class="card" href="20.html"><span class="cnum">20</span><span class="ctext"><b>Ma&#x27;lumotlar markazida yuklamani taqsimlash</b><small>Load Balancing in the Datacenter</small></span><span class="cmin">26 daq.</span></a><a class="card" href="21.html"><span class="cnum">21</span><span class="ctext"><b>Ortiqcha yuklanishni boshqarish</b><small>Handling Overload</small></span><span class="cmin">21 daq.</span></a><a class="card" href="22.html"><span class="cnum">22</span><span class="ctext"><b>Zanjirli nosozliklarni bartaraf etish</b><small>Addressing Cascading Failures</small></span><span class="cmin">43 daq.</span></a><a class="card" href="23.html"><span class="cnum">23</span><span class="ctext"><b>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</b><small>Managing Critical State: Distributed Consensus for Reliability</small></span><span class="cmin">44 daq.</span></a><a class="card" href="24.html"><span class="cnum">24</span><span class="ctext"><b>Cron bilan taqsimlangan davriy rejalashtirish</b><small>Distributed Periodic Scheduling with Cron</small></span><span class="cmin">21 daq.</span></a><a class="card" href="25.html"><span class="cnum">25</span><span class="ctext"><b>Ma&#x27;lumotlarni qayta ishlash konveyerlari</b><small>Data Processing Pipelines</small></span><span class="cmin">17 daq.</span></a><a class="card" href="26.html"><span class="cnum">26</span><span class="ctext"><b>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</b><small>Data Integrity: What You Read Is What You Wrote</small></span><span class="cmin">57 daq.</span></a><a class="card" href="27.html"><span class="cnum">27</span><span class="ctext"><b>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</b><small>Reliable Product Launches at Scale</small></span><span class="cmin">33 daq.</span></a></div></section><section class="part-block"><h2><span>IV qism</span> Boshqaruv</h2><div class="cards"><a class="card" href="28.html"><span class="cnum">28</span><span class="ctext"><b>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</b><small>Accelerating SREs to On-Call and Beyond</small></span><span class="cmin">28 daq.</span></a><a class="card" href="29.html"><span class="cnum">29</span><span class="ctext"><b>Uzilishlar (interrupts) bilan ishlash</b><small>Dealing with Interrupts</small></span><span class="cmin">16 daq.</span></a><a class="card" href="30.html"><span class="cnum">30</span><span class="ctext"><b>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</b><small>Embedding an SRE to Recover from Operational Overload</small></span><span class="cmin">12 daq.</span></a><a class="card" href="31.html"><span class="cnum">31</span><span class="ctext"><b>SRE&#x27;da muloqot va hamkorlik</b><small>Communication and Collaboration in SRE</small></span><span class="cmin">29 daq.</span></a><a class="card" href="32.html"><span class="cnum">32</span><span class="ctext"><b>SRE hamkorlik modelining evolyutsiyasi</b><small>The Evolving SRE Engagement Model</small></span><span class="cmin">25 daq.</span></a></div></section><section class="part-block"><h2><span>V qism</span> Xulosalar</h2><div class="cards"><a class="card" href="33.html"><span class="cnum">33</span><span class="ctext"><b>Boshqa sohalardan olingan saboqlar</b><small>Lessons Learned from Other Industries</small></span><span class="cmin">21 daq.</span></a></div></section>
+<section class="notice">
+<h2>Muhim eslatma</h2>
+<p>Bu norasmiy tarjima bo'lib, <b>shaxsiy o'qish uchun</b> tayyorlangan. Asl kitob © 2017 Google, Inc. tomonidan <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> litsenziyasi ostida tarqatilgan (muallif ko'rsatilishi shart, tijoriy bo'lmagan maqsadda, o'zgartirilmagan holda). Tarjima — o'zgartirilgan nusxa hisoblanadi, shuning uchun uni internetda ommaga joylashtirmang yoki boshqalarga tarqatmang. Eng aniq va rasmiy matn uchun asl nusxaga qarang: <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a>.</p>
+<p>Foreword, Preface, 34-bob (Conclusion), ilovalar (Appendix A–F) va adabiyotlar ro'yxati bu tarjimaga kirmagan; ularga havolalar asl saytga olib boradi.</p>
+</section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

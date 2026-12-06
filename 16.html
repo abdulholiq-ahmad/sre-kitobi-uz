@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16-bob. Uzilishlarni kuzatib borish — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li class="current"><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">III qism · Amaliyotlar</div>
+<h1><span class="chnum">16-bob</span>Uzilishlarni kuzatib borish</h1>
+<div class="orig-title">Tracking Outages · ~8 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h3"><a href="#escalator-dbsncQ">Escalator</a></li><li class="h3"><a href="#outalator-BVsqiK">Outalator</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Gabe Krabbe <br/> Muharrir: Lisa Carey</p>
+<p>Ishonchlilikni vaqt o'tishi bilan oshirish faqat boshlang'ich holatni bilgan va progressni kuzata olganingizdagina mumkin. «Outalator» — bizning uzilishlarni kuzatish vositamiz — aynan shu ishni bajarish uchun ishlatadigan vositalardan biri. Outalator — monitoring tizimlarimiz yuborgan barcha alertlarni passiv qabul qiladigan, bu ma'lumotlarni izohlash, guruhlash va tahlil qilish imkonini beradigan tizim.</p>
+<p>O'tgan muammolardan tizimli o'rganish samarali xizmat boshqaruvining muhim qismidir. Postmortemlar (qarang: <a data-type="xref" href="15.html">Postmortem madaniyati: xatolardan o'rganish</a>) alohida uzilishlar bo'yicha batafsil ma'lumot beradi, ammo ular javobning faqat bir qismi xolos. Ular faqat katta ta'sirga ega hodisalar uchun yoziladi, shuning uchun har biri alohida kichik ta'sir ko'rsatadigan, lekin tez-tez va keng tarqalgan muammolar ularning doirasiga kirmaydi. Shuningdek, postmortemlar odatda bitta xizmat yoki xizmatlar to'plamini yaxshilash uchun foydali tushunchalar beradi, ammo ular alohida holatlarda kichik samara beradigan yoki xarajat/foyda nisbati past, lekin keng gorizontal ta'sirga ega bo'lishi mumkin bo'lgan imkoniyatlarni o'tkazib yuborishi mumkin.<sup><a data-type="noteref" href="#id-a82udFOhV" id="id-a82udFOhV-marker">84</a></sup> </p>
+<p>Bu savollardan ham foydali ma'lumot olishimiz mumkin: «Bu jamoa har bir on-call (navbatchilik) smenasida nechta alert oladi?», «So'nggi chorakda amalga oshirilishi kerak bo'lgan va bo'lmagan alertlarning nisbati qanday?» yoki hatto oddiygina «Bu jamoa boshqaradigan xizmatlardan qaysi biri eng ko'p toil (takroriy operatsion mehnat) yaratadi?»</p>
+<h3 id="escalator-dbsncQ">Escalator</h3>
+<p>Google'da SRE uchun barcha alert bildirishnomalari bitta markaziy, replikatsiyalangan tizim orqali o'tadi. Bu tizim inson bildirishnomani qabul qilganini tasdiqlaganmi yo'qmi, kuzatib boradi. Belgilangan vaqt ichida tasdiqlash kelmasa, tizim keyingi belgilangan manzil(lar)ga eskalatsiya qiladi — masalan, primary on-call'dan secondary'ga. «Escalator» deb ataladigan bu tizim dastlab on-call aliaslariga yuborilgan emaillar nusxalarini qabul qiladigan, asosan shaffof vosita sifatida yaratilgan edi. Bu funksiya Escalator'ga mavjud ish jarayonlariga foydalanuvchi xulq-atvorini (yoki o'sha paytda, monitoring tizimi xulq-atvorini) hech qanday o'zgartirmasdan osongina ulanish imkonini berdi.</p>
+<h3 id="outalator-BVsqiK">Outalator</h3>
+<p>Escalator'ning namunasiga ergashib, mavjud infratuzilmaga foydali imkoniyatlar qo'shganimizdek, biz nafaqat alohida eskalatsiya qilinadigan bildirishnomalar bilan, balki keyingi abstraksiya darajasi — uzilishlar bilan ishlaydigan tizim yaratdik.</p>
+<p>Outalator foydalanuvchiga bir vaqtning o'zida bir nechta navbat uchun vaqt bo'yicha aralashtirilgan bildirishnomalar ro'yxatini ko'rish imkonini beradi — foydalanuvchi navbatlar orasida qo'lda almashtirishi shart emas. <a data-type="xref" href="#outalator_queue">16-1-rasm</a> Outalator'ning navbat ko'rinishida bir nechta navbat qanday ko'rinishini ko'rsatadi. Bu funksiya juda qulay, chunki ko'pincha bitta SRE jamoasi turli ikkilamchi eskalatsiya manzillariga (odatda dasturchi jamoalari) ega xizmatlar uchun asosiy aloqa nuqtasi bo'ladi.</p>
+<figure id="outalator_queue"><img alt="srle 1601" loading="lazy" src="img/28a621010f16.webp"/> <figcaption><span class="label">16-1-rasm. </span>Outalator navbat ko'rinishi</figcaption> </figure>
+<p>Outalator asl bildirishnoma nusxasini saqlaydi va uzilishlarga izohlar qoldirish imkonini beradi. Qulaylik uchun u email javoblarining nusxalarini ham jim qabul qilib saqlaydi. Ba'zi follow-uplar boshqalarga qaraganda kamroq foydali bo'lgani uchun (masalan, faqat cc ro'yxatiga qo'shimcha qabul qiluvchilar qo'shish maqsadida yuborilgan reply-all), izohlarni «muhim» deb belgilash mumkin. Agar izoh muhim bo'lsa, xabarning boshqa qismlari interfeysda yig'ilib, chalkashlikni kamaytiradi. Birgalikda bu, tarqoq email zanjiridan ko'ra, uzilishga murojaat qilganda ko'proq kontekst beradi.</p>
+<p>Bir nechta eskalatsiya qilinadigan bildirishnoma («alertlar») Outalator'da bitta obyektga («hodisa» — incident) birlashtirilishi mumkin. Bu bildirishnomalar bitta uzilishga tegishli bo'lishi, yoki boshqacha bog'liq bo'lmagan va qiziq bo'lmagan audit hodisalari (masalan, imtiyozli ma'lumotlar bazasiga kirish) bo'lishi, yoki soxta monitoring xatolari bo'lishi mumkin. <a data-type="xref" href="#outalator_view_outage">16-2-rasm</a> da ko'rsatilgan bu guruhlash funksiyasi umumiy ko'rinishni tartibga soladi va «kuniga hodisalar» hamda «kuniga alertlar» ko'rsatkichlarini alohida tahlil qilish imkonini beradi.</p>
+<figure id="outalator_view_outage"><img alt="srle 1602" loading="lazy" src="img/90d154fbece0.webp"/> <figcaption><span class="label">16-2-rasm. </span>Outalator'da hodisaning ko'rinishi</figcaption> </figure>
+<aside id="building-your-own-outalator-AlSQi2i7"> <h4>O'zingizning Outalatoringizni yaratish</h4> <p>Ko'p tashkilotlar ichki aloqa uchun va/yoki status dashboardlarini yangilash uchun Slack, Hipchat yoki hatto IRC kabi xabar almashish tizimlaridan foydalanadi. Bu tizimlar Outalator kabi tizim bilan ulanish uchun juda yaxshi joylardir.</p> </aside>
+<h4 id="aggregation-00sOu4io">Agregatsiya</h4>
+<p>Bitta voqea ko'pincha bir nechta alertni keltirib chiqaradi. Masalan, tarmoq nosozliklari hamma uchun timeoutlar va yetib bo'lmaydigan backend xizmatlarini keltirib chiqaradi, shuning uchun ta'sirlangan barcha jamoalar, shu jumladan backend xizmatlari egalari, o'z alertlarini oladi; shu paytda tarmoq operatsiyalari markazi ham o'z signallarini chalyapti. Lekin hatto bitta xizmatga ta'sir qiladigan kichik muammolar ham, bir nechta xatolik sharti aniqlangani uchun, bir nechta alert keltirib chiqarishi mumkin. Bitta voqea keltirib chiqaradigan alertlar sonini kamaytirishga harakat qilish foydali bo'lsa-da, soxta musbat va soxta manfiy natijalar o'rtasidagi murosa hisob-kitoblarining ko'pchiligida bir nechta alert paydo bo'lishi muqarrardir.</p>
+<p>Bir nechta alertni bitta *hodisa* (incident) ga guruhlash bu takrorlanishni boshqarishda juda muhim. «Bu boshqa narsaning o'zi, ular bir xil hodisaning belgilari» deb email yuborish bitta alert uchun ishlaydi: u takroriy debugging yoki vahimaning oldini oladi. Ammo har bir alert uchun email yuborish jamoa ichida takroriy alertlarni boshqarishning amaliy yoki masshtablanadigan yechimi emas, jamoalar o'rtasida yoki uzoqroq vaqt davomida esa undan ham.</p>
+<h4 id="tagging-LEs9UviB">Teglash</h4>
+<p>Albatta, har bir alert hodisa bo'lavermaydi. Soxta musbat alertlar, shuningdek test hodisalari yoki odamlardan noto'g'ri manzillangan emaillar ham uchraydi. Outalator o'zi bu hodisalarni farqlamaydi, lekin istalgan darajada bildirishnomalarga metama'lumot qo'shish uchun umumiy maqsadli *teglash* (tagging) imkonini beradi. Teglar asosan erkin shakldagi, bitta «so'z» bo'ladi. Ikki nuqta esa semantik ajratgich sifatida talqin qilinadi, bu ierarxik nom bo'shliqlaridan foydalanishni nozik tarzda rag'batlantiradi va ba'zi avtomatik ishlov berishga imkon beradi. Bu nom bo'shlig'i tavsiya etilgan teg prefikslari orqali qo'llab-quvvatlanadi — asosan «cause» va «action» — lekin ro'yxat jamoaga xos bo'lib, tarixiy foydalanishga qarab yaratiladi. Masalan, ba'zi jamoalar uchun «cause:network» yetarli ma'lumot bo'lishi mumkin, boshqa jamoa esa «cause:network:switch» va «cause:network:cable» kabi aniqroq teglarni tanlashi mumkin. Ba'zi jamoalar tez-tez «customer:132456» uslubidagi teglardan foydalanadi, shuning uchun bu jamoalar uchun «customer» taklif qilinadi, boshqalar uchun esa yo'q.</p>
+<p>Teglarni tahlil qilib, qulay havolaga aylantirish mumkin («bug:76543» bug-tracking tizimiga havola beradi). Boshqa teglar faqat bitta so'z bo'ladi («bogus» soxta musbatlar uchun keng ishlatiladi). Albatta, ba'zi teglar imloviy xatolar («cause:netwrok») bo'ladi, ba'zilari esa unchalik foydali bo'lmaydi («problem-went-away»). Ammo oldindan belgilangan ro'yxatdan voz kechib, jamoalarga o'zlarining afzalliklarini va standartlarini topish imkonini berish foydaliroq vosita va yaxshiroq ma'lumotlarga olib keladi. Umuman olganda, teglar jamoalar uchun xizmatning og'riqli nuqtalarini olish va umumiy ko'rinishini berishda, hatto rasmiy tahlil bo'lmasa ham, ajoyib vosita bo'ldi. Teg qo'yish oddiy ko'rinsa ham, bu, ehtimol, Outalatorning eng foydali noyob xususiyatlaridan biridir.</p>
+<h4 id="analysis-AVsAC2i7">Tahlil</h4>
+<p>Albatta, SRE faqat hodisalarga reaksiya bildirish bilan cheklanmaydi. Tarixiy ma'lumotlar hodisaga javob berayotganda foydali — «oxirgi safar nima qilgan edik?» degan savol doim yaxshi boshlanish nuqtasi. Lekin tarixiy ma'lumot tizimli, davriy yoki boshqa kengroq muammolar haqida bo'lganda ancha foydaliroq bo'ladi. Bunday tahlilni yoqish uzilishlarni kuzatish vositasining eng muhim funksiyalaridan biridir.</p>
+<p>Tahlilning eng quyi qatlami hisobot uchun sanash va asosiy aggregat statistikalarni o'z ichiga oladi. Tafsilotlar jamoaga bog'liq, lekin masalan, haftalik/oylik/choraklik hodisalar soni va hodisaga to'g'ri keladigan alertlar sonini o'z ichiga oladi. Keyingi qatlam muhimroq va taqdim etish oson: birinchi naqshlar va tendensiyalarni aniqlash uchun jamoalar/xizmatlar o'rtasida va vaqt bo'yicha solishtirish. Bu qatlam jamoalarga berilgan alert yuklamasi o'z tajribasi va boshqa xizmatlar tajribasiga nisbatan «normal»mi yoki yo'qligini aniqlash imkonini beradi. «Bu bu haftadagi uchinchi marta» yaxshi yoki yomon bo'lishi mumkin, ammo «bu» kuniga besh marta yoki oyiga besh marta sodir bo'lganini bilish, uni to'g'ri talqin qilish imkonini beradi.</p>
+<p>Ma'lumot tahlilining keyingi qadami kengroq muammolarni topishdir. Bular oddiy sanash emas, balki semantik tahlilni talab qiladi. Masalan, ko'pchilik hodisalarni keltirib chiqaradigan infratuzilma komponentini aniqlash va shu sababli bu komponentning barqarorligi yoki ishlashini oshirishdan kutiladigan foydani baholash<sup><a data-type="noteref" href="#id-VjDuPSjtACQiL" id="id-VjDuPSjtACQiL-marker">85</a></sup> hodisa yozuvlari yoniga bu ma'lumotni berishning oddiy usuli borligini taxmin qiladi. Oddiy misol: turli jamoalarda xizmatga xos alert shartlari, masalan «eskirgan ma'lumot» yoki «yuqori kechikish» bor. Ikkalasi ham tarmoqdagi tirbandlik tufayli ma'lumotlar bazasi replikatsiyasi kechikishiga olib kelishi va aralashuvni talab qilishi mumkin. Yoki ular ruxsat etilgan xizmat darajasi maqsadi doirasida bo'lishi, lekin foydalanuvchilarning yuqoriroq kutishlariga javob bermasligi mumkin. Bu ma'lumotni bir nechta jamoalar bo'yicha ko'rib chiqish tizimli muammolarni aniqlash va to'g'ri yechimni tanlash imkonini beradi, ayniqsa yechim ortiqcha samarali ishlayotgan tizimni to'xtatish uchun ko'proq sun'iy nosozliklarni kiritish bo'lishi mumkin bo'lsa.</p>
+<h5 id="reporting-and-communication-DVsGhpC1iJ">Hisobot berish va muloqot</h5>
+<p>Frontline SRE'lar uchun ko'proq darhol foydali bo'lgani — nol yoki undan ko'p uzilish yozuvini (outalation) tanlash va ularning mavzulari, teglari hamda «muhim» izohlarini keyingi on-call muhandisga (va ixtiyoriy cc ro'yxatiga) email orqali yuborish, smenalar orasida so'nggi holatni uzatish uchun. Ishlab chiqarish xizmatlarini davriy ko'rib chiqish uchun (ko'pchilik jamoalar uchun haftalik), Outalator «hisobot rejimi»ni ham qo'llab-quvvatlaydi: bu rejimda muhim izohlar asosiy ro'yxat bilan birga qatorda kengaytiriladi, shu bilan eng yomon holatlarning tez umumiy ko'rinishi beriladi.</p>
+<h4 id="unexpected-benefits-WEsksriM">Kutilmagan foydalar</h4>
+<p>Alert yoki alertlar to'lqini ma'lum boshqa uzilish bilan mos kelishini aniqlash ravshan foyda beradi: diagnostika tezroq bo'ladi va boshqa jamoalarning yuklamasi kamayadi, chunki hodisa haqiqatan borligi tan olinadi. Qo'shimcha, kutilmagan foydalari ham bor. Misol uchun Bigtable'dan foydalanaylik: agar xizmatda aniq Bigtable hodisasi tufayli uzilish yuz bersa, lekin Bigtable SRE jamoasi alert olmaganini ko'rsangiz, jamoani qo'lda ogohlantirish, ehtimol, yaxshi fikr. Jamoalararo ko'rinuvchanlikni yaxshilash hodisani hal qilishda, yoki hech bo'lmaganda uni yumshatishda katta farq qila oladi va qilmoqda.</p>
+<p>Kompaniyaning ba'zi jamoalari hatto soxta Escalator konfiguratsiyalarini sozlashgacha borishdi: bu manzillarga hech bir inson bildirishnoma olmaydi, lekin bildirishnomalar Outalator'da paydo bo'ladi va teglanishi, izohlanishi hamda ko'rib chiqilishi mumkin. Bu «yozuvlar tizimi» foydalanishining bir misoli — imtiyozli yoki rol hisoblarining foydalanilishini jurnalga yozish va audit qilish (shuni ta'kidlash kerakki, bu funksiya oddiy bo'lib, yuridik emas, balki texnik audit uchun ishlatiladi). Yana bir foydalanish — idempotent bo'lmasligi mumkin bo'lgan davriy job ishlarini yozib borish va avtomatik izohlash, masalan, versiya nazoratidagi sxema o'zgarishlarini ma'lumotlar bazasi tizimlariga avtomatik qo'llash.</p>
+<p data-type="footnote" id="id-a82udFOhV"><sup><a href="#id-a82udFOhV-marker">84</a></sup>Masalan, Bigtable'ga shunday o'zgartirish kiritish uchun sezilarli muhandislik kuchi kerak bo'lishi mumkin, u esa bitta uzilish uchun faqat kichik yumshatuvchi ta'sir beradi. Ammo xuddi shu yumshatish ko'plab hodisalarda mavjud bo'lsa, bunday muhandislik kuchi ehtimol o'zini oqlaydi.</p>
+<p data-type="footnote" id="id-VjDuPSjtACQiL"><sup><a href="#id-VjDuPSjtACQiL-marker">85</a></sup>Bir tomondan, «eng ko'p hodisa keltirib chiqargan» ko'rsatkich alertlar sonini kamaytirish va umumiy tizimni yaxshilash uchun yaxshi boshlanish nuqtasi. Boshqa tomondan, bu ko'rsatkich shunchaki juda sezgir monitoring yoki kelishilgan xizmat darajasidan tashqarida ishlayotgan yoki noto'g'ri ishlayotgan kichik mijoz tizimlarining artefakti bo'lishi mumkin. Va yana bir muhim jihat: faqat hodisalar soni tuzatish qiyinligi yoki ta'sir jiddiyligi haqida hech narsa aytmaydi.</p>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="15.html"><small>← Oldingi bob</small><span>15. Postmortem madaniyati: xatolardan o&#x27;rganish</span></a><a class="next" href="17.html"><small>Keyingi bob →</small><span>17. Ishonchlilikni sinash</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

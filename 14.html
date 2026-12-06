@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14-bob. Hodisalarni boshqarish — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li class="current"><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">III qism · Amaliyotlar</div>
+<h1><span class="chnum">14-bob</span>Hodisalarni boshqarish</h1>
+<div class="orig-title">Managing Incidents · ~11 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h2"><a href="#unmanaged-incidents">Boshqarilmagan hodisalar</a></li><li class="h2"><a href="#the-anatomy-of-an-unmanaged-incident">Boshqarilmagan hodisaning anatomiyasi</a></li><li class="h2"><a href="#sharp-focus-on-the-technical-problem">Texnik muammoga to&#x27;liq e&#x27;tibor</a></li><li class="h2"><a href="#poor-communication">Yomon muloqot</a></li><li class="h2"><a href="#freelancing">Mustaqil harakat qilish (freelancing)</a></li><li class="h2"><a href="#elements-of-incident-management-process">Hodisalarni boshqarish jarayonining elementlari</a></li><li class="h2"><a href="#recursive-separation-of-responsibilities">Mas&#x27;uliyatlarni rekursiv ajratish</a></li><li class="h2"><a href="#a-recognized-command-post">Tan olingan boshqaruv punkti</a></li><li class="h2"><a href="#live-incident-state-document">Jonli hodisa holati hujjati</a></li><li class="h2"><a href="#clear-live-handoff">Aniq, jonli topshirish</a></li><li class="h2"><a href="#a-managed-incident">Boshqariladigan hodisa</a></li><li class="h2"><a href="#when-to-declare-an-incident">Hodisani qachon e&#x27;lon qilish kerak</a></li><li class="h2"><a href="#in-summary">Xulosa</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Andrew Stribblehill<sup><a href="#id-MJbuNS0Fd" id="id-MJbuNS0Fd-marker">78</a></sup><br/>Muharrir: Kavita Guliani</p>
+<p>Samarali hodisalarni boshqarish hodisa keltirib chiqaradigan uzilishni cheklash va odatdagi biznes-jarayonlarni iloji boricha tezroq tiklashning kalitidir. Agar siz <a href="/resources/practices-and-processes/anatomy-of-an-incident/">potensial hodisalarga javob rejasini</a> oldindan ishlab chiqmagan bo'lsangiz, tartibli hodisalarni boshqarish haqiqiy vaziyatlarda osongina chetga surilib qolishi mumkin.</p>
+<p>Ushbu bobda ad hoc hodisalarni boshqarish amaliyotlari tufayli nazoratdan chiqib ketayotgan hodisa portreti ko'rib chiqiladi, hodisaga yaxshi boshqariladigan yondashuv tavsiflanadi va xuddi shu hodisa yaxshi ishlaydigan hodisalarni boshqarish bilan qanday kechishi mumkinligi tahlil qilinadi.</p>
+<h2 id="unmanaged-incidents">Boshqarilmagan hodisalar</h2>
+<p>Mary'ning o'rnida o'zingizni tasavvur qiling — u The Firm kompaniyasining on-call muhandisi. Payshanba kuni soat 14:00, pageringiz hozirgina portlab ketdi. Black-box monitoring xabar beradi: xizmatingiz butun ma'lumotlar markazida <em>hech qanday</em> trafikni qabul qilishni to'xtatgan. Xo'rsinib, qahvangizni qo'yasiz va uni tuzatishga kirishasiz. Vazifa boshlanganidan bir necha daqiqa o'tib, yana bir alert ikkinchi ma'lumotlar markazi ham ishlamayotganini aytadi. Keyin beshta ma'lumotlar markazidan uchinchisi ham nosoz bo'ladi. Vaziyatni yanada og'irlashtirib, qolgan ma'lumotlar markazlari bajara oladigan darajadan ko'proq trafik keladi va ular ortiqcha yuklanib qoladi. Shunday qilib, bir zumda xizmat ortiqcha yuklanadi va hech qanday so'rovga javob bera olmay qoladi.</p>
+<p>Loglarga bir daqiqadan ko'proq qarab turasiz — tuyulishicha, bu cheksiz vaqt. Minglab qator logda yaqinda yangilangan modullardan birida xatolik borligi ko'rinadi, shuning uchun serverlarni oldingi relizga qaytarishga qaror qilasiz. Rollback yordam bermaganini ko'rib, hozir qulab borayotgan xizmatning kodini ko'p qismini yozgan Josephine'ni chaqirasiz. Uning vaqt mintaqasida hozir tungi soat 3:30 ekanini eslatgan holda, u ko'zini zo'rg'a ochib, kirib ko'rishga rozi bo'ladi. Hamkasblaringiz Sabrina va Robin o'z terminallaridan tekshirishni boshlaydilar. «Shunchaki qarab turibmiz», deyishadi ular.</p>
+<p>Endi biznes uchun muhim bu xizmatning «to'liq halokati» haqida katta boshliqlardan biri boshlig'ingizga qo'ng'iroq qilib, nega unga xabar berilmaganini g'azab bilan so'rayapti. Shu bilan birga, vitse-prezidentlar ETA so'rab sizni bezovta qilmoqda va qayta-qayta so'rashmoqda: «Bu qanday sodir bo'lishi mumkin edi?» Sizga hamdardlik bildirish mumkin edi, lekin bu ish uchun saqlab qo'yilgan aqliy kuchni talab qilardi. Vitse-prezidentlar esa oldingi muhandislik tajribasiga tayanib, «Sahifa hajmini oshiring!» kabi ahamiyatsiz, lekin rad etish qiyin bo'lgan gaplarni aytadi.</p>
+<p>Vaqt o'tadi; qolgan ikki ma'lumotlar markazi to'liq ishdan chiqadi. Siz bilmagan holda, uyqusizlikdan charchagan Josephine Malcolm'ga qo'ng'iroq qilgan edi. Uning miyasiga birdan fikr keldi: CPU affinity haqida nimadir. U agar shu bitta oddiy o'zgarishni production (ishlab turgan muhit) ga joriy qila olsa, qolgan server jarayonlarini optimallashtirish mumkinligiga qat'iy ishongan, shuning uchun uni joriy qildi. Bir necha soniyadan keyin serverlar qayta ishga tushib, o'zgarishni qabul qildi. Va keyin hammasi qulab tushdi.</p>
+<h2 id="the-anatomy-of-an-unmanaged-incident">Boshqarilmagan hodisaning anatomiyasi</h2>
+<p>Yuqoridagi stsenariydagi har bir odam o'z tushunchasiga ko'ra vazifasini bajarayotganini e'tibor bilan qayd eting. Xo'sh, hamma narsa qanday qilib bunchalik yomon ketdi? Bu hodisani nazoratdan chiqarib yuborgan bir necha keng tarqalgan xavf bor.</p>
+<h2 id="sharp-focus-on-the-technical-problem">Texnik muammoga to'liq e'tibor</h2>
+<p>Biz Mary kabi odamlarni texnik mahoratiga qarab ishga olamiz. Shuning uchun u tizimga operatsion o'zgarishlar kiritish bilan band bo'lib, muammoni hal qilish uchun jon-jahdi bilan harakat qilgani ajablanarli emas. Qo'lidagi texnik vazifa juda og'ir bo'lgani uchun u muammoni yumshatishning kengroq rasmini o'ylab ko'ra olmagan edi.</p>
+<h2 id="poor-communication">Yomon muloqot</h2>
+<p>Xuddi shu sababga ko'ra, Mary aniq muloqot qilishga juda band edi. Hech kim hamkasblari qanday harakatlar qilayotganini bilmasdi. Biznes rahbarlari g'azablangan, mijozlar norozi edi, xatolikni topish yoki tuzatishda yordam bera oladigan boshqa muhandislar esa samarali jalb qilinmadi.</p>
+<h2 id="freelancing">Mustaqil harakat qilish (freelancing)</h2>
+<p>Malcolm tizimga eng yaxshi niyatlar bilan o'zgartirishlar kiritayotgan edi. Biroq u hamkasblari bilan, hatto texnik jihatdan muammolarni bartaraf etishga mas'ul bo'lgan Mary bilan ham kelishmadi. Uning o'zgarishlari yomon vaziyatni yanada yomonlashtirdi.</p>
+<h2 id="elements-of-incident-management-process">Hodisalarni boshqarish jarayonining elementlari</h2>
+<p>Hodisalarni boshqarish ko'nikmalari va amaliyotlari g'ayratli odamlarning kuchini to'g'ri yo'naltirish uchun mavjud. Google'ning hodisalarni boshqarish tizimi aniqligi va kengayuvchanligi bilan mashhur bo'lgan <a href="/resources/practices-and-processes/incident-management-guide/">Hodisalarni boshqarish tizimi (Incident Command System),</a><sup><a href="#id-LvQubFGFqip" id="id-LvQubFGFqip-marker">79</a></sup> asosiga qurilgan.</p>
+<p>Yaxshi loyihalashtirilgan hodisalarni boshqarish jarayoni quyidagi xususiyatlarga ega.</p>
+<h2 id="recursive-separation-of-responsibilities">Mas'uliyatlarni rekursiv ajratish</h2>
+<p>Hodisada ishtirok etgan har bir kishi o'z rolini bilishi va boshqa birovning hududiga o'tib ketmasligi muhim. Kutilmagan bo'lsa-da, mas'uliyatlarning aniq ajratilishi har bir shaxsga ko'proq mustaqillik beradi, chunki ular hamkasblarining har bir qadamiga shubha bilan qarab o'tirishi shart emas.</p>
+<p>Agar ma'lum bir a'zoning yuklamasi haddan tashqari oshsa, u shaxs rejalashtirish rahbaridan qo'shimcha xodim so'rashi kerak. Keyin u ishni boshqalarga topshirishi kerak; bu kichik hodisalar (subincident) yaratishni talab qilishi mumkin. Yoki rol rahbari tizim komponentlarini hamkasblariga topshirishi mumkin, ular esa yuqori darajadagi ma'lumotni rahbarlarga qaytarib beradi.</p>
+<p>Bir nechta alohida rollar aniq shaxslarga topshirilishi kerak:</p>
+<dl> <dt>Hodisani boshqarish (Incident Command)</dt> <dd>Hodisa rahbari hodisa haqidagi yuqori darajadagi holatni saqlaydi. U hodisaga javob berish vazifa guruhini tuzadi va mas'uliyatlarni ehtiyoj hamda ustuvorlikka ko'ra taqsimlaydi. <em>De facto</em>, rahbar o'zi topshirmagan barcha lavozimlarni egallaydi. Zarur bo'lsa, u operatsiyalar jamoasi (Ops) ning eng samarali ishlashiga to'sqinlik qiladigan to'siqlarni bartaraf etishi mumkin.</dd> <dt>Operatsion ish</dt> <dd>Ops rahbari hodisa rahbari bilan birgalikda, qo'lda turgan vazifaga operatsion vositalarni qo'llash orqali hodisaga javob beradi. Hodisa davomida tizimni faqat operatsiyalar jamoasi o'zgartirishi kerak.</dd> <dt>Aloqa (Communication)</dt> <dd>Bu shaxs hodisani bartaraf etish vazifa guruhining ommaviy yuzi hisoblanadi. Uning vazifalari albatta hodisa bartaraf etish jamoasi va manfaatdor tomonlarga muntazam yangilanishlar yuborishni (odatda email orqali) o'z ichiga oladi, shuningdek, hodisa hujjatini aniq va dolzarb holda saqlash kabi vazifalarga ham kengayishi mumkin.</dd> <dt>Rejalashtirish</dt> <dd>Rejalashtirish roli Ops'ni uzoq muddatli masalalar bilan shug'ullanib qo'llab-quvvatlaydi: xato haqida hisobot berish (bug), ovqat buyurtma qilish, topshiriqlarni (handoff) tashkil etish va tizimning odatdagi holatdan qanday chetga chiqqanini kuzatib borish kabi ishlarni bajaradi, shunda hodisa hal bo'lgach, uni qaytarish mumkin bo'ladi.</dd> </dl>
+<h2 id="a-recognized-command-post">Tan olingan boshqaruv punkti</h2>
+<p>Manfaatdor tomonlar hodisa rahbari bilan qayerda muloqot qilish mumkinligini bilishlari kerak. Ko'pgina vaziyatlarda hodisa vazifa guruhi a'zolarini markaziy belgilangan «Urush xonasi» (War Room) ga joylashtirish to'g'ri keladi. Boshqa jamoalar esa o'z stollarida ishlashni afzal ko'rishi mumkin, email va IRC orqali hodisa yangilanishlaridan xabardor bo'lib turadi.</p>
+<p>Google IRC'ni hodisalarga javob berishda katta yordam deb topdi. IRC juda ishonchli va bu voqea bo'yicha muloqotlar logi sifatida ishlatilishi mumkin. Bunday yozuv holat o'zgarishlarini aniq eslab qolish uchun beqiyos qimmatga ega. Biz shuningdek hodisaga oid trafikni loglaydigan (bu postmortem tahlil uchun foydali) botlar va kanalga alertlar kabi voqealarni loglaydigan boshqa botlar ham yozganmiz. IRC, shuningdek, geografik jihatdan tarqoq jamoalar muvofiqlashtirishi uchun qulay vosita.</p>
+<h2 id="live-incident-state-document">Jonli hodisa holati hujjati</h2>
+<p>Hodisa rahbarining eng muhim vazifasi jonli hodisa hujjatini yuritishdir. Bu hujjat wikida saqlanishi mumkin, lekin ideal holda bir vaqtning o'zida bir nechta kishi tomonidan tahrirlanishi kerak. Ko'pgina jamoalarimiz Google Docs'dan foydalanadi, Google Docs SRE'lari esa Google Sites'dan foydalanadi: axir, hodisani boshqarish tizimining bir qismi sifatida tuzatmoqchi bo'lgan dasturiy ta'minot orqali hodisa hujjatlarini yuritish yaxshi yakunlanishi ehtimoldan yiroq.</p>
+<p>Namunaviy hodisa holati hujjati uchun <a href="https://sre.google/sre-book/incident-document/" rel="noopener" target="_blank">Hodisa holati hujjatining namunasi</a> ga qarang. Bu jonli hujjat tartibsiz bo'lishi mumkin, lekin ishlaydigan bo'lishi shart. Shablondan foydalanish bu hujjatni tayyorlashni osonlashtiradi, eng muhim ma'lumotni yuqorida saqlash esa uni yanada qulay qiladi. Bu hujjatni postmortem tahlil va zarur bo'lsa, meta-tahlil uchun saqlab qo'ying.</p>
+<h2 id="clear-live-handoff">Aniq, jonli topshirish</h2>
+<p>Ish kuni oxirida hodisa rahbari lavozimini aniq topshirish juda muhim. Agar rahbarlikni boshqa joyda ishlaydigan kishiga topshirayotgan bo'lsangiz, uni telefon yoki video qo'ng'iroq orqali oddiy va xavfsiz tarzda yangilashingiz mumkin. Yangi hodisa rahbari to'liq xabardor bo'lgach, chiqib ketayotgan rahbar aniq aytishi kerak: «Endi siz hodisa rahbarisiz, tushunarlimi?» Va topshiriq bo'yicha aniq tasdiq olmaguncha qo'ng'iroqdan chiqmasligi kerak. Topshiriq hodisada ishlayotgan boshqalarga ham aytilishi kerak, shunda har doim hodisani boshqarishga kim rahbarlik qilayotgani aniq bo'lsin.</p>
+<h2 id="a-managed-incident">Boshqariladigan hodisa</h2>
+<p>Endi hodisa hodisalarni boshqarish printsiplaridan foydalanib boshqarilganida qanday kechishi mumkinligini ko'rib chiqaylik.</p>
+<p>Soat 14:00. Mary kunning uchinchi qahvasini ichayotgan edi. Pager signalining keskin ovozi uni hayratga soladi va u ichimlikni bir ko'tarishda ichib yuboradi. Muammo: ma'lumotlar markazi trafikka xizmat ko'rsatishni to'xtatgan. U tekshirishni boshlaydi. Ko'p o'tmay yana bir alert ishlaydi: beshtadan ikkinchi ma'lumotlar markazi ham ishdan chiqqan. Bu tez o'sayotgan muammo ekanini bilgani uchun u hodisani boshqarish tuzilmasining afzalliklaridan foydalanishi kerakligini tushunadi.</p>
+<p>Mary Sabrina'ni chaqiradi. «Rahbarlikni o'z zimmangizga ola olasizmi?» Rozilik belgisi sifatida bosh irg'agan Sabrina tezda Mary'dan bugungacha bo'lgan voqealar haqida qisqacha ma'lumot oladi. U bu tafsilotlarni oldindan belgilangan mailing list'ga yuboriladigan emailda yozib qo'yadi. Sabrina hodisaning ta'sirini hali aniqlay olmasligini biladi, shuning uchun Mary'dan baholashni so'raydi. Mary javob beradi: «Foydalanuvchilarga hali ta'sir qilmagan; uchinchi ma'lumotlar markazini yo'qotmaslik uchun umid qilaylik.» Sabrina bu javobni jonli hodisa hujjatiga yozib qo'yadi.</p>
+<p>Uchinchi alert ishlaganida, Sabrina uni IRC'dagi debugging suhbatlari orasida ko'radi va tezda email zanjiriga yangilanish yuboradi. Bu zanjir VP'larni mayda-chuyda tafsilotlarga botirmasdan, yuqori darajadagi holatdan xabardor qilib turadi. Sabrina tashqi kommunikatsiya vakilidan foydalanuvchilar uchun xabar loyihasini tayyorlashni so'raydi. Keyin u Mary bilan bog'lanib, navbatchi dasturchi (on-call, hozir Josephine) bilan muloqot qilish kerakmi, deb so'raydi. Mary ma'qullagach, Sabrina Josephine'ni jalb qiladi.</p>
+<p>Josephine tizimga kirganda, Robin allaqachon yordam berishga tayyor bo'lgan edi. Sabrina Robin va Josephine'ga eslatadi: ular Mary tomonidan topshirilgan har qanday vazifaga ustuvorlik berishlari, shuningdek, bajargan har bir qo'shimcha harakati haqida Mary'ni xabardor qilib turishlari kerak. Robin va Josephine jonli hodisa hujjatini o'qib, hozirgi vaziyat bilan tezda tanishib chiqadilar.</p>
+<p>Shu vaqtga kelib, Mary eski binar relizni sinab ko'rgan va uni yaroqsiz deb topgan: u buni Robin'ga pichirlaydi, Robin esa IRC'da bu urinish ishlamaganini yozib qo'yadi. Sabrina bu yangilanishni jonli hodisa boshqaruvi hujjatiga qo'shib qo'yadi.</p>
+<p>Soat 17:00 da Sabrina o'zi va hamkasblari uyiga ketishga tayyorlanayotganda, hodisani qabul qilish uchun o'rinbosar xodimlarni topa boshlaydi. U hodisa hujjatini yangilaydi. Barcha vaziyatdan xabardor bo'lishi uchun soat 17:45 da qisqa telefon konferensiyasi o'tkaziladi. Soat 18:00 da ular o'z vazifalarini sherik ofisdagi hamkasblariga topshiradilar.</p>
+<p>Ertasi kuni ertalab Mary ishga qaytib, Atlantika ortidagi hamkasblari muammo uchun javobgarlikni o'z zimmalariga olganini, muammoni yumshatganini, hodisani yopganini va postmortem ustida ishlay boshlaganini ko'radi. Muammo hal qilindi. U yangi qahva damlaydi va bu turdagi muammolar jamoani yana bezovta qilmasligi uchun tuzilmaviy yaxshilanishlarni rejalashtirishga kirishadi.</p>
+<h2 id="when-to-declare-an-incident">Hodisani qachon e'lon qilish kerak</h2>
+<p>Hodisani erta e'lon qilib, keyin oddiy tuzatish topib, hodisani yopish yaxshiroq — muammo soatlar o'tib kengayganidan keyin hodisani boshqarish tuzilmasini ishga tushirishdan ko'ra. Hodisani e'lon qilish uchun aniq shartlarni belgilang. Jamoamiz quyidagi keng yo'riqnomalarga amal qiladi — quyidagilardan biri to'g'ri bo'lsa, voqea hodisa hisoblanadi:</p>
+<ul> <li>Muammoni tuzatish uchun ikkinchi jamoani jalb qilishingiz kerakmi?</li> <li>Uzilish mijozlarga ko'rinadimi?</li> <li>Bir soatlik jiddiy tahlildan keyin ham muammo hal bo'lmayaptimi?</li> </ul>
+<p>Hodisalarni boshqarish mahorati doimiy ishlatilmasa, tez so'na boshlaydi. Xo'sh, muhandislar hodisalarni boshqarish ko'nikmalarini qanday yangilab turishlari mumkin — ko'proq hodisalarni boshqarib? Yaxshiyamki, hodisalarni boshqarish tuzilmasini vaqt mintaqalari va/yoki jamoalar o'rtasida kengaytirilishi kerak bo'lgan boshqa operatsion o'zgarishlarga ham qo'llash mumkin. Agar siz bu tuzilmadan o'zgarishlarni boshqarish protseduralarining muntazam qismi sifatida tez-tez foydalansangiz, haqiqiy hodisa yuz berganda unga osongina amal qilishingiz mumkin. Agar tashkilotingiz disaster recovery testlarini o'tkazsa (o'tkazishi kerak, chunki bu <em>qiziqarli</em>: <a href="https://sre.google/sre-book/bibliography/#Kri12" rel="noopener" target="_blank">[Kri12]</a> ga qarang), hodisalarni boshqarish ushbu test jarayonining bir qismi bo'lishi kerak. Biz ko'pincha allaqachon hal qilingan navbatchilik muammosiga javobni, balki boshqa joydagi hamkasblarimiz tomonidan hal qilingan bo'lishi mumkin bo'lgan muammoni, hodisalarni boshqarish bilan yanada tanish bo'lish uchun rol o'ynab ko'ramiz.</p>
+<h2 id="in-summary">Xulosa</h2>
+<p>Biz shuni aniqladikki, hodisalarni boshqarish strategiyasini oldindan shakllantirib, bu rejani silliq kengayadigan qilib tuzib va muntazam ravishda qo'llab, mean time to recovery (o'rtacha tiklanish vaqti, MTTR) ni kamaytira oldik hamda xodimlarga yangi paydo bo'ladigan muammolar ustida ishlash uchun kamroq stressli sharoit yaratdik. Ishonchlilik bilan qiziqadigan har qanday tashkilot shunga o'xshash strategiyadan foyda ko'radi.</p>
+<h5 id="best-practices-for-incident-management">Hodisalarni boshqarish bo'yicha eng yaxshi amaliyotlar</h5>
+<p><strong>Ustuvorlik bering.</strong>Zararni to'xtating, xizmatni tiklang va asosiy sabab (root cause) uchun dalillarni saqlang.</p>
+<p><strong>Tayyorlaning.</strong>Hodisani boshqarish protseduralarini hodisada ishtirok etuvchilar bilan maslahatlashib, oldindan ishlab chiqing va hujjatlashtiring.</p>
+<p><strong>Ishonch bildiring.</strong>Tayinlangan rol doirasida barcha hodisa ishtirokchilariga to'liq mustaqillik bering.</p>
+<p><strong>O'z holatingizni kuzating.</strong>Hodisaga javob berayotganda hissiy holatingizga e'tibor bering. Agar vahimaga tushsangiz yoki haddan tashqari bosim ostida qolsangiz, qo'shimcha yordam so'rang.</p>
+<p><strong>Muqobillarni ko'rib chiqing.</strong>Vaqti-vaqti bilan imkoniyatlaringizni ko'rib chiqing va hozirgi ishni davom ettirish hali ham maqsadga muvofiqmi yoki hodisaga javob berishda boshqa yo'nalishni tanlash kerakmi, qayta baholang.</p>
+<p><strong>Amaliyot qiling.</strong>Jarayonni muntazam ishlating, shunda u ikkinchi tabiatga aylanadi.</p>
+<p><strong>Rollarni almashtiring.</strong>Oxirgi safar hodisa rahbari bo'lgan edingizmi? Bu safar boshqa rolni oling. Har bir jamoa a'zosini har bir rol bilan tanishib chiqishga undang.</p>
+<div><p id="id-MJbuNS0Fd"><sup><a href="#id-MJbuNS0Fd-marker">78</a></sup>Bu bobning oldingi versiyasi <em>;login:</em> jurnalida maqola sifatida chop etilgan (April 2015, vol. 40, no. 2).</p><p id="id-LvQubFGFqip"><sup><a href="#id-LvQubFGFqip-marker">79</a></sup>Batafsil ma'lumot uchun <a href="https://www.fema.gov/national-incident-management-system" rel="noopener" target="_blank"><em>https://www.fema.gov/national-incident-management-system</em></a> ga qarang.</p></div>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="13.html"><small>← Oldingi bob</small><span>13. Favqulodda vaziyatlarga javob berish</span></a><a class="next" href="15.html"><small>Keyingi bob →</small><span>15. Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

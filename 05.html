@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5-bob. Toil&#x27;ni bartaraf etish — SRE kitobi</title>
+<meta name="color-scheme" content="light dark">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body class="">
+<div class="progress" id="progress"></div>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="Mundarija" aria-expanded="false">☰</button>
+  <a class="brand" href="index.html"><b>SRE</b> kitobi <span class="muted">o'zbekcha</span></a>
+  <div class="search-box"><input id="q" type="search" placeholder="Kitob bo'yicha qidirish…" autocomplete="off" aria-label="Qidirish"><div id="results" class="results" hidden></div></div>
+  <button class="icon-btn" id="themeBtn" aria-label="Mavzuni almashtirish" title="Yorug' / qorong'i">◐</button>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+<nav class="side-nav" aria-label="Boblar">
+<div class="part"><div class="part-title">I qism · Kirish</div><ol>
+<li><a href="01.html"><span class="num">1</span><span>Kirish</span></a></li>
+<li><a href="02.html"><span class="num">2</span><span>Google&#x27;ning production muhiti: SRE nuqtai nazaridan</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">II qism · Tamoyillar</div><ol>
+<li><a href="03.html"><span class="num">3</span><span>Xatarni qabul qilish</span></a></li>
+<li><a href="04.html"><span class="num">4</span><span>Xizmat darajasi maqsadlari</span></a></li>
+<li class="current"><a href="05.html"><span class="num">5</span><span>Toil&#x27;ni bartaraf etish</span></a></li>
+<li><a href="06.html"><span class="num">6</span><span>Taqsimlangan tizimlarni monitoring qilish</span></a></li>
+<li><a href="07.html"><span class="num">7</span><span>Google&#x27;da avtomatlashtirishning evolyutsiyasi</span></a></li>
+<li><a href="08.html"><span class="num">8</span><span>Release muhandisligi</span></a></li>
+<li><a href="09.html"><span class="num">9</span><span>Soddalik</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">III qism · Amaliyotlar</div><ol>
+<li><a href="10.html"><span class="num">10</span><span>Amaliy ogohlantirish tizimi</span></a></li>
+<li><a href="11.html"><span class="num">11</span><span>Navbatchilik (On-Call)</span></a></li>
+<li><a href="12.html"><span class="num">12</span><span>Samarali nosozliklarni topish va bartaraf etish</span></a></li>
+<li><a href="13.html"><span class="num">13</span><span>Favqulodda vaziyatlarga javob berish</span></a></li>
+<li><a href="14.html"><span class="num">14</span><span>Hodisalarni boshqarish</span></a></li>
+<li><a href="15.html"><span class="num">15</span><span>Postmortem madaniyati: xatolardan o&#x27;rganish</span></a></li>
+<li><a href="16.html"><span class="num">16</span><span>Uzilishlarni kuzatib borish</span></a></li>
+<li><a href="17.html"><span class="num">17</span><span>Ishonchlilikni sinash</span></a></li>
+<li><a href="18.html"><span class="num">18</span><span>SRE&#x27;da dasturiy ta&#x27;minot muhandisligi</span></a></li>
+<li><a href="19.html"><span class="num">19</span><span>Frontend darajasida yuklamani taqsimlash</span></a></li>
+<li><a href="20.html"><span class="num">20</span><span>Ma&#x27;lumotlar markazida yuklamani taqsimlash</span></a></li>
+<li><a href="21.html"><span class="num">21</span><span>Ortiqcha yuklanishni boshqarish</span></a></li>
+<li><a href="22.html"><span class="num">22</span><span>Zanjirli nosozliklarni bartaraf etish</span></a></li>
+<li><a href="23.html"><span class="num">23</span><span>Muhim holatni boshqarish: ishonchlilik uchun taqsimlangan konsensus</span></a></li>
+<li><a href="24.html"><span class="num">24</span><span>Cron bilan taqsimlangan davriy rejalashtirish</span></a></li>
+<li><a href="25.html"><span class="num">25</span><span>Ma&#x27;lumotlarni qayta ishlash konveyerlari</span></a></li>
+<li><a href="26.html"><span class="num">26</span><span>Ma&#x27;lumotlar yaxlitligi: o&#x27;qiganingiz — yozganingiz</span></a></li>
+<li><a href="27.html"><span class="num">27</span><span>Keng ko&#x27;lamda ishonchli mahsulot ishga tushirishlari</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">IV qism · Boshqaruv</div><ol>
+<li><a href="28.html"><span class="num">28</span><span>SRE&#x27;larni on-call va undan keyingi bosqichga tezlashtirish</span></a></li>
+<li><a href="29.html"><span class="num">29</span><span>Uzilishlar (interrupts) bilan ishlash</span></a></li>
+<li><a href="30.html"><span class="num">30</span><span>Operatsion ortiqcha yuklanishdan chiqish uchun SRE&#x27;ni jamoaga qo&#x27;shish</span></a></li>
+<li><a href="31.html"><span class="num">31</span><span>SRE&#x27;da muloqot va hamkorlik</span></a></li>
+<li><a href="32.html"><span class="num">32</span><span>SRE hamkorlik modelining evolyutsiyasi</span></a></li>
+</ol></div>
+<div class="part"><div class="part-title">V qism · Xulosalar</div><ol>
+<li><a href="33.html"><span class="num">33</span><span>Boshqa sohalardan olingan saboqlar</span></a></li>
+</ol></div>
+</nav>
+</aside>
+<main class="content" id="main">
+<article class="chapter">
+<div class="kicker">II qism · Tamoyillar</div>
+<h1><span class="chnum">5-bob</span>Toil&#x27;ni bartaraf etish</h1>
+<div class="orig-title">Eliminating Toil · ~10 daqiqalik o'qish</div>
+<details class="onpage"><summary>Shu bob bo'limlari</summary><ul><li class="h2"><a href="#toil-defined">Toil ta&#x27;rifi</a></li><li class="h2"><a href="#why-less-toil-is-better">Nima uchun toil kamroq bo&#x27;lishi yaxshi</a></li><li class="h2"><a href="#what-qualifies-as-engineering">Muhandislik nimaga kiradi?</a></li><li class="h2"><a href="#is-toil-always-bad">Toil har doim yomonmi?</a></li><li class="h2"><a href="#conclusion">Xulosa</a></li></ul></details>
+<div class="prose">
+<p class="byline author">Muallif: Vivek Rau<br/>Muharrir: Betsy Beyer</p>
+<blockquote> <p class="quote">Agar inson operatori normal ish jarayonida tizimingizga tegishi kerak bo'lsa, sizda xato bor. Normal degan tushuncha tizimlaringiz o'sgan sari o'zgaradi.</p> <p class="quote-author">Carla Geisser, Google SRE muhandisi</p> </blockquote>
+<p>SRE'da biz vaqtimizni operatsion ish o'rniga uzoq muddatli muhandislik loyihalariga sarflashni xohlaymiz. <em>Operatsion ish</em> degan ibora noto'g'ri tushunilishi mumkin bo'lgani uchun, biz aniq so'zdan foydalanamiz: <em>toil</em> (takroriy operatsion mehnat).</p>
+<h2 id="toil-defined">Toil ta'rifi</h2>
+<p>Toil bu shunchaki «men qilishni yoqtirmaydigan ish» emas. U ma'muriy ishlar yoki zerikarli, mashaqqatli ishga ham teng emas. Qanday ishlar yoqimli va qoniqarli ekanligi odamdan odamga qarab farq qiladi, ba'zi odamlar hatto qo'lda bajariladigan, takroriy ishdan ham zavqlanishadi. Shuningdek, bajarilishi shart bo'lgan ma'muriy ishlar ham bor, lekin ularni toil deb atash kerak emas: bu <em>overhead</em> (ma'muriy ortiqcha ish). Overhead odatda <a href="https://sre.google/sre-book/service-best-practices/" rel="noopener" target="_blank">production xizmati</a>ni ishlatish bilan bevosita bog'liq bo'lmagan ishlar bo'lib, jamoa yig'ilishlari, maqsadlarni belgilash va baholash,<sup><a data-type="noteref" href="#id-dA2uXtyF9Tk" id="id-dA2uXtyF9Tk-marker">19</a></sup> snippet'lar,<sup><a data-type="noteref" href="#id-BWDu1hjFGTg" id="id-BWDu1hjFGTg-marker">20</a></sup> va HR hujjatlari kabi vazifalarni o'z ichiga oladi. Zerikarli ish ba'zan uzoq muddatli qiymatga ega bo'lishi mumkin, bunday holatda u ham toil emas. Xizmatingiz uchun butun ogohlantirish konfiguratsiyasini tozalash va ortiqcha narsalarni olib tashlash zerikarli bo'lishi mumkin, lekin bu toil emas.</p>
+<p>Xo'sh, toil <em>nima</em>? Toil — production xizmatini ishlatish bilan bog'liq, odatda qo'lda bajariladigan, takroriy, avtomatlashtirish mumkin bo'lgan, taktik, doimiy qiymatga ega bo'lmagan va xizmat o'sgan sari chiziqli ravishda oshadigan ish turi. Toil deb topilgan har bir vazifada bu xususiyatlarning hammasi ham bo'lmaydi, lekin ish quyidagi tavsiflardan qanchalik ko'p biriga mos kelsa, u toil bo'lish ehtimoli shunchalik katta:</p>
+<dl> <dt>Qo'lda bajariladigan</dt> <dd>Bunga, masalan, qandaydir vazifani avtomatlashtiradigan skriptni qo'lda ishga tushirish kiradi. Skriptni ishga tushirish uning har bir qadamini qo'lda bajarishdan tezroq bo'lishi mumkin, lekin inson skriptni ishga tushirishga sarflaydigan <em>qo'l bilan</em> ishlash vaqti (o'tgan vaqt emas) baribir toil vaqti hisoblanadi.</dd> <dt>Takroriy</dt> <dd>Agar siz vazifani hayotingizda birinchi yoki hatto ikkinchi marta bajarayotgan bo'lsangiz, bu ish toil emas. Toil — siz takror-takror bajaradigan ish. Agar siz yangi muammoni yechayotgan yoki yangi yechim ixtiro qilayotgan bo'lsangiz, bu ish toil emas.</dd> <dt>Avtomatlashtiriladigan</dt> <dd>Agar mashina vazifani inson kabi yaxshi bajara olsa yoki vazifaga bo'lgan ehtiyojni loyihani o'zgartirish orqali yo'qotish mumkin bo'lsa, bu vazifa toil hisoblanadi. Agar vazifa uchun inson mulohazasi muhim bo'lsa, u toil bo'lmasligi ehtimoli katta.<sup><a data-type="noteref" href="#id-EYJuMSqSwTgtKTk" id="id-EYJuMSqSwTgtKTk-marker">21</a></sup></dd> <dt>Taktik</dt> <dd>Toil chalg'itadigan ishlar bilan boshqariladi va reaktiv bo'ladi, strategiyaga asoslangan va proaktiv emas. Pager ogohlantirishlariga javob berish — toil. Biz bu turdagi ishni butunlay yo'qota olmasligimiz mumkin, lekin uni kamaytirish uchun doimiy harakat qilishimiz kerak.</dd> <dt>Doimiy qiymatga ega emas</dt> <dd>Agar vazifani tugatganingizdan keyin xizmatingiz o'sha holatda qolsa, vazifa ehtimol toil bo'lgan. Agar vazifa xizmatda doimiy yaxshilanish yaratgan bo'lsa, u ehtimol toil emas, hatto eski kod va konfiguratsiyalarni qazish va ularni tartibga keltirish kabi qandaydir zerikarli ish talab qilingan bo'lsa ham.</dd> <dt>Xizmat o'sishi bilan O(n)</dt> <dd>Agar vazifani bajarish uchun zarur bo'lgan ish xizmat hajmi, trafik yoki foydalanuvchilar soniga chiziqli ravishda oshsa, bu vazifa ehtimol toil. Yaxshi boshqariladigan va loyihalashtirilgan xizmat, resurs qo'shish uchun bir martalik harakatlardan tashqari, qo'shimcha ishsiz kamida bir tartibga (o'n barobarga) o'sishi mumkin.</dd> </dl>
+<h2 id="why-less-toil-is-better">Nima uchun toil kamroq bo'lishi yaxshi</h2>
+<p>Bizning SRE tashkilotimiz har bir SRE vaqtining 50% dan kamini operatsion ish (ya'ni toil) ga sarflash maqsadini e'lon qilgan. Har bir SRE vaqtining kamida 50% i kelajakdagi toil'ni kamaytiradigan yoki xizmat funksiyalarini qo'shadigan muhandislik loyihalariga sarflanishi kerak. Yangi funksiyalarni ishlab chiqish odatda ishonchlilik, unumdorlik yoki resurslardan foydalanishni yaxshilashga qaratiladi, bu esa ikkinchi darajali ta'sir sifatida ko'pincha toil'ni kamaytiradi.</p>
+<p>Biz bu 50% maqsadini ulashamiz, chunki nazoratsiz qoldirilsa, toil kengayib ketadi va tez orada hammaning vaqtining 100% ini egallashi mumkin. Toil'ni kamaytirish va xizmatlarni kengaytirish ishi — Sayt ishonchliligi muhandisligidagi «Engineering» ning o'zi. Muhandislik ishi SRE tashkilotiga xizmat hajmiga nisbatan chiziqdan kamroq (sublinear) o'sish va xizmatlarni sof dasturchilar jamoasi (Dev) yoki sof operatsiyalar jamoasi (Ops) ga qaraganda samaraliroq boshqarish imkonini beradi.</p>
+<p>Bundan tashqari, yangi SRE'larni yollaganimizda, ularga SRE odatdagi Ops tashkiloti emasligini va'da qilamiz, yuqorida aytilgan 50% qoidasini keltirgan holda. Bu va'dani bajarish uchun SRE tashkilotiga yoki uning ichidagi hech qanday kichik jamoaga Ops jamoasiga aylanib qolishiga yo'l qo'ymasligimiz kerak.</p>
+<h5 id="calculating-toil">Toil'ni hisoblash</h5>
+<p>Agar SRE sarflaydigan toil vaqtini 50% bilan cheklashga intilsak, bu vaqt qanday sarflanadi?</p>
+<p>Agar SRE on-call navbatida bo'lsa, u ko'radigan toil'ning pastki chegarasi mavjud. Odatiy SRE har bir siklda bir hafta asosiy (primary) on-call va bir hafta ikkilamchi (secondary) on-call navbatida bo'ladi (asosiy va ikkilamchi on-call smenalari haqida batafsil ma'lumot uchun qarang: <a href="11.html">On-call navbatchilik</a>). Demak, 6 kishilik rotatsiyada har 6 haftaning kamida 2 tasi on-call smenalari va <a href="29.html">uzilishlar bilan ishlash</a>ga bag'ishlanadi, bu esa toil'ning potentsial pastki chegarasi SRE vaqtining 2/6 = 33% ekanini anglatadi. 8 kishilik rotatsiyada pastki chegara 2/8 = 25% ga teng.</p>
+<p>Bu ma'lumotlarga mos ravishda, SRE'lar o'zlarining toil'ining asosiy manbai uzilishlar ekanini aytishadi (ya'ni shoshilinch bo'lmagan xizmatga oid xabarlar va elektron pochtalar). Keyingi yetakchi manba — on-call (shoshilinch) javob berish, undan keyin relizlar va push'lar. Relizlar va push jarayonlari odatda ancha avtomatlashtirilgan bo'lsa ham, bu sohada yaxshilanish uchun hali ko'p imkoniyat bor.</p>
+<p>Google SRE'larining choraklik so'rovlari shuni ko'rsatadiki, toil bilan o'tkaziladigan o'rtacha vaqt taxminan 33% ni tashkil qiladi, shuning uchun biz umumiy 50% maqsadimizdan ancha yaxshi natija ko'rsatmoqdamiz. Biroq, o'rtacha ko'rsatkich chetga chiqishlarni aks ettirmaydi: ba'zi SRE'lar 0% toil (on-call ishisiz, sof dasturiy loyihalar) deb ko'rsatadi, boshqalari esa 80% toil ekanini aytadi. Alohida SRE'lar haddan tashqari toil haqida xabar berganda, bu ko'pincha menejerlarga toil yukini jamoa bo'ylab teng taqsimlash va o'sha SRE'larni qoniqarli muhandislik loyihalarini topishga undash zarurligini bildiradi.</p>
+<h2 id="what-qualifies-as-engineering">Muhandislik nimaga kiradi?</h2>
+<p>Muhandislik ishi yangi va mohiyatan inson mulohazasini talab qiladi. U xizmatda doimiy yaxshilanish yaratadi va strategiya bilan yo'naltiriladi. U ko'pincha ijodiy va innovatsion bo'ladi, muammoni yechishda loyihaga asoslangan yondashuvni qo'llaydi — qanchalik umumlashtirilgan bo'lsa, shunchalik yaxshi. Muhandislik ishi jamoangiz yoki SRE tashkilotiga xuddi shu xodimlar darajasi bilan kattaroq xizmatni yoki ko'proq xizmatlarni boshqarishga yordam beradi.</p>
+<p>Odatiy SRE faoliyatlari quyidagi taxminiy toifalarga bo'linadi:</p>
+<dl> <dt>Dasturiy ta'minot muhandisligi</dt> <dd>Kodni yozish yoki o'zgartirish, shuningdek, unga tegishli dizayn va hujjatlashtirish ishlarini o'z ichiga oladi. Misollar: avtomatlashtirish skriptlarini yozish, vositalar yoki freymvorklar yaratish, kengayuvchanlik va ishonchlilik uchun xizmat funksiyalarini qo'shish yoki infratuzilma kodini mustahkamroq qilish uchun uni o'zgartirish.</dd> <dt>Tizim muhandisligi</dt> <dd>Ishlab turgan tizimlarni sozlash, konfiguratsiyalarni o'zgartirish yoki tizimlarni bir martalik harakat bilan doimiy yaxshilanish beradigan tarzda hujjatlashtirishni o'z ichiga oladi. Misollar: monitoring sozlamalari va yangilanishlari, yuklamani taqsimlash konfiguratsiyasi, server konfiguratsiyasi, OS parametrlarini sozlash va load balancer o'rnatish. Tizim muhandisligi, shuningdek, dasturchi jamoalari uchun arxitektura, dizayn va productionga tayyorlash bo'yicha maslahat berishni ham o'z ichiga oladi.</dd> <dt>Toil</dt> <dd>Xizmatni ishlatish bilan bevosita bog'liq, takroriy, qo'lda bajariladigan va shunga o'xshash ish.</dd> <dt>Overhead</dt> <dd>Xizmatni ishlatish bilan to'g'ridan-to'g'ri bog'liq bo'lmagan ma'muriy ish. Misollar: xodimlarni yollash, HR hujjatlari, jamoa va kompaniya yig'ilishlari, bug navbatini tartibga solish, snippet'lar, peer review va o'z-o'zini baholash, hamda o'quv kurslari.</dd> </dl>
+<p>Har bir SRE bir necha chorak yoki yil davomida o'rtacha hisobda vaqtining kamida 50% ini muhandislik ishiga sarflashi kerak. Toil notekis bo'ladi, shuning uchun ba'zi SRE jamoalari uchun muhandislikka doimiy 50% vaqt sarflash realistik bo'lmasligi mumkin va ular ba'zi choraklarda bu maqsaddan pastga tushishi mumkin. Lekin loyihalarga sarflanadigan vaqt uzoq muddatda sezilarli darajada 50% dan past o'rtacha ko'rsatkichga ega bo'lsa, ta'sirlangan jamoa to'xtab, nima noto'g'ri ekanini aniqlashi kerak.</p>
+<h2 id="is-toil-always-bad">Toil har doim yomonmi?</h2>
+<p>Toil, ayniqsa kam miqdorda bo'lganda, hamma vaqt hamma odamni g'amgin qilmaydi. Oldindan aytish mumkin bo'lgan va takroriy vazifalar juda tinchlantiruvchi bo'lishi mumkin. Ular yutuq hissi va tezkor g'alabalar beradi. Ular past xavfli va kam stressli faoliyat bo'lishi mumkin. Ba'zi odamlar toil bilan bog'liq vazifalarga moyil bo'lib, bunday ishdan hatto zavq olishlari mumkin.</p>
+<p>Toil doim va har qanday holatda yomon emas. Har kim SRE rolida (va deyarli har qanday muhandislik rolida) ma'lum miqdordagi toil'dan qochib bo'lmasligini aniq tushunishi kerak. Kam dozalarda u muammo emas, agar siz bunday kam dozalardan mamnun bo'lsangiz, toil muammo bo'lmaydi. Toil ko'p miqdorda boshdan kechirilganda zaharli bo'ladi. Agar siz juda ko'p toil yuki ostida qolgan bo'lsangiz, juda xavotirga tushishingiz va ovozingizni baland ko'tarib shikoyat qilishingiz kerak. Juda ko'p toil nima uchun yomon ekanligining ko'plab sabablari orasida quyidagilarni ko'rib chiqing:</p>
+<dl> <dt>Karyera turg'unligi</dt> <dd>Agar loyihalarga kam vaqt ajratsangiz, karyerangiz sekinlashadi yoki butunlay to'xtab qolishi mumkin. Google muqarrar bo'lgan va katta ijobiy ta'sirga ega zerikarli ishni mukofotlaydi, lekin siz faqat zerikarli ishdan karyera qura olmaysiz.</dd> <dt>Past ruhiy holat</dt> <dd>Odamlarning toil'ni qanchalik ko'tara olishi chegaralari turlicha, lekin har kimning chegarasi bor. Juda ko'p toil charchashga (burnout), zerikishga va norozilikka olib keladi.</dd> </dl>
+<p>Bundan tashqari, muhandislikka sarflanadigan vaqt evaziga toil'ga juda ko'p vaqt sarflash SRE tashkilotiga quyidagi usullar bilan zarar yetkazadi:</p>
+<dl> <dt>Chalkashlik keltirib chiqaradi</dt> <dd>Biz SRE tashkiloti bilan yoki u bilan ishlaydigan har bir kishi biz muhandislik tashkiloti ekanimizni tushunishiga intilamiz. SRE ichidagi haddan tashqari toil bilan shug'ullanadigan shaxslar yoki jamoalar bu aloqaning aniqligini buzadi va odamlarni bizning rolimiz haqida chalkashtiradi.</dd> <dt>Progressni sekinlashtiradi</dt> <dd>Haddan tashqari toil jamoaning unumdorligini pasaytiradi. Agar SRE jamoasi qo'lda bajariladigan ish va o't o'chirish (firefighting) bilan juda band bo'lsa, mahsulotning funksiya tezligi sekinlashadi va yangi funksiyalar o'z vaqtida ishga tushirilmaydi.</dd> <dt>Yomon presedent yaratadi</dt> <dd>Agar siz toil'ni olishga juda tayyor bo'lsangiz, Dev hamkasblaringiz sizga yana ko'proq toil yuklashga rag'batlantiriladi va ba'zan Dev tomonidan bajarilishi kerak bo'lgan operatsion vazifalarni SRE'ga o'tkazishadi. Boshqa jamoalar ham SRE'lardan bunday ishni kutishni boshlashi mumkin, bu esa aniq sabablarga ko'ra yomon.</dd> <dt>Xodimlarning ketishiga olib keladi</dt> <dd>Siz shaxsan toil'dan norozi bo'lmasangiz ham, hozirgi yoki kelajakdagi jamoadoshlaringiz unga ancha kamroq yoqishi mumkin. Agar jamoangiz tartiblariga juda ko'p toil kiritsangiz, jamoaning eng yaxshi muhandislarini yanada qoniqarli ish izlashga undaysiz.</dd> <dt>Ishonchni buzadi</dt> <dd>SRE'ga loyihalar ishi va'dasi bilan qo'shilgan yoki o'tkazilgan yangi xodimlar aldangan his qiladi, bu esa ruhiyatga zarar beradi.</dd> </dl>
+<h2 id="conclusion">Xulosa</h2>
+<p>Agar biz hammamiz har hafta yaxshi muhandislik orqali bir oz toil'ni bartaraf etishga kelishsak, xizmatlarimizni barqaror ravishda tartibga solamiz va jamoaviy kuchimizni kengayish uchun muhandislikka, keyingi avlod xizmatlarini loyihalashga va SRE'lararo asboblar zanjirini qurishga yo'naltira olamiz. Keling, ko'proq ixtiro qilaylik va toil'ni kamaytiraylik.</p>
+<div><p data-type="footnote" id="id-dA2uXtyF9Tk"><sup><a href="#id-dA2uXtyF9Tk-marker">19</a></sup>Biz Intel'da Andy Grove tomonidan ilgari surilgan Objectives and Key Results (maqsadlar va asosiy natijalar) tizimidan foydalanamiz; qarang: <a href="https://sre.google/sre-book/bibliography/#Kla12" rel="noopener" target="_blank">[Kla12]</a>.</p><p data-type="footnote" id="id-BWDu1hjFGTg"><sup><a href="#id-BWDu1hjFGTg-marker">20</a></sup>Google xodimlari har hafta nima ustida ishlaganlari haqida qisqa, erkin shakldagi xulosalar, ya'ni «snippet'lar» yozib boradi.</p><p data-type="footnote" id="id-EYJuMSqSwTgtKTk"><sup><a href="#id-EYJuMSqSwTgtKTk-marker">21</a></sup>Vazifa «inson mulohazasini talab qilgani uchun toil emas» deyishda ehtiyot bo'lishimiz kerak. Vazifaning tabiati haqiqatan ham inson mulohazasini talab qilishini va uni yaxshiroq dizayn bilan hal qilib bo'lmasligini diqqat bilan o'ylashimiz kerak. Masalan, kun davomida SRE'larini bir necha marta ogohlantiradigan va har bir ogohlantirish ko'p inson mulohazasini talab qiladigan murakkab javobni talab qiladigan xizmatni qurish mumkin (va ba'zilar qurgan). Bunday xizmat keraksiz murakkablik bilan yomon loyihalashtirilgan. Tizimni asosiy nosozlik sharoitlarini bartaraf etish yoki bu sharoitlarni avtomatik ravishda hal qilish uchun soddalashtirish va qayta qurish kerak. Qayta loyihalash va qayta amalga oshirish tugamaguncha hamda yaxshilangan xizmat joriy etilmaguncha, har bir ogohlantirishga javob berish uchun inson mulohazasini qo'llash ishi albatta toil hisoblanadi.</p></div>
+</div>
+</article>
+<nav class="pager"><a class="prev" href="04.html"><small>← Oldingi bob</small><span>4. Xizmat darajasi maqsadlari</span></a><a class="next" href="06.html"><small>Keyingi bob →</small><span>6. Taqsimlangan tizimlarni monitoring qilish</span></a></nav>
+<footer class="foot">«Site Reliability Engineering: How Google Runs Production Systems» kitobining norasmiy o'zbekcha tarjimasi (shaxsiy o'qish uchun). Asl matn: © 2017 Google, Inc. · <a href="https://sre.google/sre-book/table-of-contents/" target="_blank" rel="noopener">sre.google/sre-book</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</footer>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
